@@ -1,15 +1,13 @@
 # BeeStack
 
-A collection of agent skills for building software with intention, engineering rigour and personal taste.
+A toolkit for giving coding agents a narrow, verifiable path from a product decision to a working change.
 
-*Software as a creative practice.*
-
-I want an agent to notice when a request can be credited twice. I also want it to recognise when I’m still deciding how a feature should feel. These require different kinds of help. BeeStack is an experiment in making both kinds reliable.
+The owner decides what the product should do and which choices to keep. A skill translates that intent into a bounded task. The project supplies the tools to perform it and the checks that can catch a convincing mistake.
 
 ## Start here
 
-- [Philosophy](PHILOSOPHY.md) describes which decisions I want to keep and what I’m happy to delegate.
-- [Architecture](ARCHITECTURE.md) follows a change from an idea to evidence that it works. It separates personal preferences, project rules, optional skills and permission to act.
-- [Roadmap](ROADMAP.md) sets out experiments that could change the design.
+- [Architecture](ARCHITECTURE.md) traces a change through the worker, product and verifier. The example shows how a correct screen can hide a broken contract.
+- [Roadmap](ROADMAP.md) starts with an experiment. Can a fresh agent distinguish the broken implementation from a valid alternative?
+- [Philosophy](PHILOSOPHY.md) explains why I want to delegate more engineering work and keep making creative decisions.
 
-This is an early design. There are no installable skills yet. These documents describe the intended behaviour and grant no permissions.
+BeeStack is in design. There are no installable skills or active delivery controls yet.

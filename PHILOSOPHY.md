@@ -14,6 +14,18 @@ Before we write a spec, we should be able to describe a moment in somebody’s l
 
 Sometimes we’re still exploring. Follow a promising tangent. Save the half-formed idea. Let a conversation end without a ticket. When we are ready to build, resolve the decisions we can see coming. Say what remains uncertain and which of those uncertainties can wait.
 
+## Give the agent a narrow path
+
+I should be able to hand a fresh agent a goal and get back a result I can check. Give it the project’s working commands, a safe place to make the change and a concrete way to prove the result. If the proof is missing, the work is still open.
+
+When a player reconnects, it’s easy to draw an opponent’s tiles face down. I want to know whether the server sent those tiles in the first place. Make the safe response easy to construct. Then check the message the player actually received.
+
+Choose a design that fits the language and the problem. A little repetition can be cheaper than the wrong abstraction. When two places are making the same business decision, find its owner. Make the dangerous state hard to express.
+
+A useful check can tell a convincing mistake from a working solution. Show me one such mistake. Run it against the mistake and a working alternative. I want to see both results.
+
+Give agents room to act where the intent is clear, the evidence is credible and the consequences are understood. A new product promise is mine to make. A permission is mine to give.
+
 ## Bring judgement to the conversation
 
 If I ask whether we need a permanent coordinator, show me what the next agent would lose if this conversation disappeared. Try handing it the ticket and the branch. If it gets stuck, we’ll know where to look.
@@ -31,14 +43,6 @@ I want an interactive article to let the reader try the idea. In a lesson about 
 Answer the question I asked. Assume I know some things very well and have surprising gaps in others. Show me the missing step with a small, honest example. If I can learn faster by changing a value or breaking something, give me the controls.
 
 When I come back to finished work, tell me what changed, how you know and what still needs my judgement. Keep the evidence close. I shouldn’t have to read your whole afternoon to understand mine.
-
-## Take care with the work
-
-Choose a design that fits the language and the problem. A little repetition can be cheaper than the wrong abstraction. When two places are making the same business decision, find its owner. Make the dangerous state hard to express.
-
-A useful check can tell a convincing mistake from a working solution. Show me one such mistake. If a test stays green when a player gets credited twice, we’ve learned something about the test.
-
-Give agents room to act where the intent is clear, the evidence is credible and the consequences are understood. A new product promise is mine to make. A permission is mine to give.
 
 ## Learn without accumulating rules
 
