@@ -1,0 +1,5 @@
+interface:
+  display_name: "Architect"
+  short_description: "Compare designs and test the trade-off that decides between them"
+policy:
+  allow_implicit_invocation: false
