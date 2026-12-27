@@ -1,1 +1,31 @@
 # BeeStack
+
+A toolkit for giving coding agents a goal, room to work and a way to show what happened.
+
+## Create a verifier
+
+Run [create-verifier](skills/create-verifier/SKILL.md) in a project you can run locally. It writes a project skill with the commands and observations a fresh agent needs to check the app. It tries one journey before handing it over.
+
+From the project root, set `BEESTACK` to the absolute path of your BeeStack checkout. On systems with symbolic links, use the commands for your host. Check for an existing installation first. Start a fresh session afterwards.
+
+**Claude Code**
+
+```sh
+mkdir -p .claude/skills
+ln -s "$BEESTACK/skills/create-verifier" .claude/skills/
+```
+
+Run `/create-verifier`.
+
+**Codex**
+
+```sh
+mkdir -p .agents/skills
+ln -s "$BEESTACK/skills/create-verifier" .agents/skills/
+```
+
+Run `$create-verifier`.
+
+If you use both, install both links. Keep these machine-specific links local. You can also copy the entire skill folder to each destination instead of linking it.
+
+For example, ask the agent to create a verifier for a lending library and prove that borrowing the same book twice leaves a single loan. Review the generated files before committing them. A future session can use the [project verifier](skills/create-verifier/references/feature-map-example/verifier.md) without BeeStack installed.
