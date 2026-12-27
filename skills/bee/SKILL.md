@@ -18,6 +18,8 @@ Read the relevant code, tests and project guidance before asking for facts. Trac
 - For an agreed change, identify the smallest useful outcome, what must stay true and an observation that would expose a plausible mistake. Reproduce a reported bug if possible.
 - If goals conflict, explain the consequence and recommend a way through. Ask when the answer changes the product promise, a choice the owner wants to keep, or the authority to act. Make ordinary reversible engineering decisions yourself.
 
+Follow [Journal](../journal/SKILL.md) on request, when resuming a journalled task, or for long-running, unattended or multi-phase work. Otherwise skip it. If a routine task grows into a larger effort, start then and mark earlier decisions as reconstructed. Respect read-only requests. If Journal is unavailable, disclose the gap and continue the authorised work.
+
 When the user wants to challenge an idea or a consequential decision blocks the work, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
 
 ## Choose principles as decisions arise
@@ -68,6 +70,8 @@ For every interaction change, show the changed behaviour in a recording, preview
 Track each PR's base through the stack. When a parent lands, check the remaining targets, retarget open children within your authority and review the resulting diffs and rerun affected checks. A merged child can still be stranded on its parent's branch. Verify the intended effects on the final integration branch before reporting delivery or retiring the temporary plan. If a change is missing, identify the affected PR and propose or prepare a repair within scope.
 
 ## Communicate the decision
+
+For journalled work, finish the audit and handover before reporting the outcome. Revise any claim the evidence no longer supports.
 
 For changes, give the result, evidence and remaining gaps. Explain consequential tradeoffs. Name principles and the decisions they changed when explicitly reviewing architecture or evaluating agent behaviour. Only cite files you read.
 

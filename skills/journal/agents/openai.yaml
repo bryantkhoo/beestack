@@ -1,0 +1,5 @@
+interface:
+  display_name: "Journal"
+  short_description: "Record decisions across runs and audit the evidence"
+policy:
+  allow_implicit_invocation: false

@@ -32,6 +32,19 @@ Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .ag
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
+## Pick up work across sessions
+
+Bee keeps a [Journal](journal/SKILL.md) for long-running, unattended or multi-phase tasks. It records decisions as they happen and asks a fresh reviewer to check the evidence before handing back. Bee flags anything that needs your attention and tells you if independent review was unavailable.
+
+| Claude Code | Codex |
+| --- | --- |
+| `/journal Start a journal for issue #42, player reconnection.` | `$journal Start a journal for issue #42, player reconnection.` |
+| `/journal Catch me up on #42. What remains unverified?` | `$journal Catch me up on #42. What remains unverified?` |
+
+A catch-up leaves the journal and project unchanged. To continue the work, ask Bee to resume the task. See the [example across two runs](journal/references/example.md).
+
+By default, linked worktrees share a directory under `~/.local/state/beestack/`. Fresh clones and other machines need an explicit path to the same journal. For standalone use, install `journal` and `prose` side by side.
+
 ## Challenge an idea
 
 Use [Poke holes](poke-holes/SKILL.md) directly with `/poke-holes` in Claude Code or `$poke-holes` in Codex. Try “Challenge my plan to let players reconnect during a ranked match.” The discussion stays in chat. For this workflow alone, install the `poke-holes` and `prose` folders side by side.
