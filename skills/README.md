@@ -14,7 +14,7 @@ install_bee_skills() (
   set -eu
   : "${BEESTACK:?Set BEESTACK to the absolute checkout path}"
   mkdir -p "$1"
-  for skill in bee poke-holes prose simplicity deep-modules domain-modelling prove-it-works; do
+  for skill in bee poke-holes pollinate prose simplicity deep-modules domain-modelling prove-it-works; do
     test -f "$BEESTACK/skills/$skill/SKILL.md" || exit 1
     if test -e "$1/$skill" || test -L "$1/$skill"; then
       echo "Existing entry left untouched: $1/$skill" >&2
@@ -25,7 +25,7 @@ install_bee_skills() (
 )
 ```
 
-Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the seven folders side by side. Start a fresh session.
+Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the listed folders side by side. Start a fresh session.
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
@@ -34,6 +34,15 @@ Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .ag
 Use [Poke holes](poke-holes/SKILL.md) directly with `/poke-holes` in Claude Code or `$poke-holes` in Codex. Try “Challenge my plan to let players reconnect during a ranked match.” The discussion stays in chat. For this workflow alone, install the `poke-holes` and `prose` folders side by side.
 
 Bee can also use it when a decision blocks a task. After the discussion, Bee resumes the work you asked for.
+
+## Compare independent attempts
+
+Use [Pollinate](pollinate/SKILL.md) with `/pollinate` in Claude Code or `$pollinate` in Codex. For this workflow alone, install `pollinate`, `prose` and `prove-it-works` side by side.
+
+- “Compare designs for making a second checkout request return the original receipt. Leave the code alone.”
+- “Try three openings for a tutorial about retries. Keep the clearest version in my voice.”
+
+Bee also uses Pollinate when an implementation has competing approaches. Expect three agents and a separate judge when the host supports them. This costs more than a single attempt. The coordinator reports missing roles and needs at least two independent attempts to compare.
 
 ## Edit writing directly
 
