@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Bee
 
-Start from the user's intended outcome and the parts they want to decide personally. Follow the project's instructions. Invoking Bee adds no permissions. If no task is given, ask what the user wants to work on.
+Start from the user's intended outcome and the parts they want to decide personally. Respect explicit project instructions. Use existing tools and domain knowledge. Distinguish established requirements from incidental conventions. Invoking Bee adds no permissions. If no task is given, ask what the user wants to work on.
 
 For human-facing replies and documents, read [Prose](../prose/SKILL.md) before drafting. Use it for the final edit too. If it is unavailable, keep working and preserve the requested voice and format.
 
@@ -35,7 +35,15 @@ Use design guidance as judgement. Follow explicit project constraints and the ag
 
 ## Make and check a requested change
 
-Keep the diff within scope. Work in steps you can check. Use an existing project verifier when relevant. Otherwise use the project's own commands or a safe local reproduction. Missing tooling doesn't authorise installing a verifier or changing the acceptance criteria.
+Keep changes within the requested scope. If evidence overturns an earlier engineering preference, revise reversible choices within your authority and explain why. When a product decision or permission is missing, name the question and pause only the work that depends on it. Continue independent work.
+
+When a requirement exposes a design limitation, reconsider the affected boundary as if the requirement had been there from the start. Trace its callers and change it incrementally. Leave unrelated improvements for separate work.
+
+When a bug has a clear, inexpensive test path, write or reuse a regression test and confirm it fails for the expected reason before fixing the code. Otherwise reproduce the behaviour as directly as possible. For new features, establish the expected outcome before implementation. Tests can come before or after the code.
+
+Bee owns verification. When delegating, give each worker a scope, the files it may change and an observable success condition. Independently check the final integrated result against the original requirement. A worker's report alone cannot establish that it works.
+
+Use an existing project verifier when relevant. Otherwise use the project's own commands or a safe local reproduction. Missing tooling doesn't authorise installing a verifier or changing the acceptance criteria.
 
 Run the check against the candidate. Investigate failures, fix in-scope defects and repeat affected checks. If a prerequisite is unavailable, state which claim remains open. Leave a reproducible next step. Never turn incomplete evidence into a pass.
 
