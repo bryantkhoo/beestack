@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pollinate"
+  short_description: "Compare independent attempts and verify a coherent result"
+policy:
+  allow_implicit_invocation: false

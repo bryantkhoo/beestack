@@ -6,6 +6,10 @@ A toolkit for giving coding agents a goal, room to work and a way to show what h
 
 [Install Bee and its skills](skills/README.md) to investigate a question or make and verify a change. Use [Poke holes](skills/poke-holes/SKILL.md) to work through an idea one question at a time. Bee uses [Prose](skills/prose/SKILL.md) for human-facing writing. You can also use Prose directly to edit a draft.
 
+## Compare alternatives
+
+[Pollinate](skills/pollinate/SKILL.md) gives independent agents the same brief, compares their work and verifies the combined result. Try it on a design, an implementation or a piece of writing. See the [setup and examples](skills/README.md).
+
 ## Create a verifier
 
 Run [create-verifier](skills/create-verifier/SKILL.md) in a project you can run locally. It writes a project skill with the commands and observations a fresh agent needs to check the app. It tries one journey before handing it over.

@@ -33,6 +33,12 @@ Read each relevant file directly using the paths relative to this SKILL.md. Seve
 
 Use design guidance as judgement. Follow explicit project constraints and the agreed behaviour. When guidance pulls in different directions, compare the designs on the same concrete change. Prefer the simplest idiomatic design that protects the required behaviour.
 
+## Compare competing approaches
+
+Follow [Pollinate](../pollinate/SKILL.md) when the user requests independent alternatives, a design is large or contested, or an implementation has materially different valid approaches. Skip it for a straightforward change with one clear path. Candidates and judges must never start a nested competition.
+
+If comparison is unavailable, state the limitation. Continue independent work and leave any required comparison open. Resume the original task after selection and verify the integrated result yourself.
+
 ## Make and check a requested change
 
 Keep the diff within scope. Work in steps you can check. Use an existing project verifier when relevant. Otherwise use the project's own commands or a safe local reproduction. Missing tooling doesn't authorise installing a verifier or changing the acceptance criteria.
