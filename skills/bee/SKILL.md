@@ -43,7 +43,7 @@ If comparison is unavailable, state the limitation. Continue independent work an
 
 ## Plan the work
 
-For an explicit planning request or a change spanning multiple PRs, follow [Shape](../shape/SKILL.md). Reuse settled designs. Stop if the user asked only for planning or reserved approval. If implementation is authorised, continue without another checkpoint. If Shape is missing, flag the gap and outline dependencies, scope and checks before proceeding.
+For an explicit planning request or a change spanning multiple PRs, follow [Slice](../slice/SKILL.md). Reuse settled designs. Stop if the user asked only for planning or reserved approval. If implementation is authorised, continue without another checkpoint. If Slice is missing, flag the gap and outline dependencies, scope and checks before proceeding.
 
 ## Make and check a requested change
 

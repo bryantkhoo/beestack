@@ -1,10 +1,10 @@
 ---
-name: shape
+name: slice
 description: Plan independently verifiable PRs on request or when Bee needs multiple PRs.
 disable-model-invocation: true
 ---
 
-# Shape
+# Slice
 
 Read [Prose](../prose/SKILL.md). On direct invocation, return the plan in chat and stop. Leave the checkout unchanged and publish nothing. For one PR, give a short brief. When Bee calls, hand back the plan without changing its authority.
 

@@ -46,9 +46,9 @@ Bee uses Architect when a change crosses a function boundary. For a small change
 
 ## Plan a change
 
-Use [Shape](shape/SKILL.md) with `/shape` in Claude Code or `$shape` in Codex. Try “Plan a retry-safe checkout and a receipt screen. Show what each PR proves.”
+Use [Slice](slice/SKILL.md) with `/slice` in Claude Code or `$slice` in Codex. Try “Plan a retry-safe checkout and a receipt screen. Show what each PR proves.”
 
-Shape stops at the plan. Bee uses it for multi-PR work and continues when you asked for implementation. See the [worked plan](shape/references/example.md).
+Slice stops at the plan. Bee uses it for multi-PR work and continues when you asked for implementation. See the [worked plan](slice/references/example.md).
 
 ## Compare independent attempts
 
