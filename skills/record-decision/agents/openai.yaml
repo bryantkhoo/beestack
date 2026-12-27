@@ -1,0 +1,5 @@
+interface:
+  display_name: "Record Decision"
+  short_description: "Capture an architectural trade-off or propose a successor"
+policy:
+  allow_implicit_invocation: false
