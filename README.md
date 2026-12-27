@@ -2,6 +2,10 @@
 
 A toolkit for giving coding agents a goal, room to work and a way to show what happened.
 
+## Work with Bee
+
+[Install Bee and its skills](skills/README.md) to investigate a question or make and verify a change. Bee uses [Prose](skills/prose/SKILL.md) for human-facing writing. You can also use Prose directly to edit a draft.
+
 ## Create a verifier
 
 Run [create-verifier](skills/create-verifier/SKILL.md) in a project you can run locally. It writes a project skill with the commands and observations a fresh agent needs to check the app. It tries one journey before handing it over.

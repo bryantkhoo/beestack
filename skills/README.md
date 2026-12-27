@@ -14,7 +14,7 @@ install_bee_skills() (
   set -eu
   : "${BEESTACK:?Set BEESTACK to the absolute checkout path}"
   mkdir -p "$1"
-  for skill in bee simplicity deep-modules domain-modelling prove-it-works; do
+  for skill in bee prose simplicity deep-modules domain-modelling prove-it-works; do
     test -f "$BEESTACK/skills/$skill/SKILL.md" || exit 1
     if test -e "$1/$skill" || test -L "$1/$skill"; then
       echo "Existing entry left untouched: $1/$skill" >&2
@@ -25,6 +25,12 @@ install_bee_skills() (
 )
 ```
 
-Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the five folders side by side. Start a fresh session.
+Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the six folders side by side. Start a fresh session.
 
-[Bee](bee/SKILL.md) reads the relevant principles directly. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
+[Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
+
+## Edit writing directly
+
+Use `/prose` in Claude Code or `$prose` in Codex. Supply the text and, if useful, the reader and purpose. For example, “Rewrite this for someone debugging their first failed retry. Keep the error codes.”
+
+For Prose alone, install just the `prose` folder in your host’s skills directory. It has no dependency on Bee.
