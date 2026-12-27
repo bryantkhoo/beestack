@@ -38,6 +38,12 @@ Use [Poke holes](poke-holes/SKILL.md) directly with `/poke-holes` in Claude Code
 
 Bee can also use it when a decision blocks a task. After the discussion, Bee resumes the work you asked for.
 
+## Compare designs
+
+Use [Architect](architect/SKILL.md) with `/architect` in Claude Code or `$architect` in Codex. Try “Where should we prevent duplicate loans? Compare two designs and leave the project unchanged.”
+
+Bee uses Architect when a change crosses a function boundary. For a small change, a few sentences can settle the design.
+
 ## Compare independent attempts
 
 Use [Pollinate](pollinate/SKILL.md) with `/pollinate` in Claude Code or `$pollinate` in Codex. For this workflow alone, install `pollinate`, `prose` and `prove-it-works` side by side.

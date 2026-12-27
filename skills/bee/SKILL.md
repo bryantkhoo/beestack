@@ -33,9 +33,11 @@ Read each relevant file directly using the paths relative to this SKILL.md. Seve
 
 Use design guidance as judgement. Follow explicit project constraints and the agreed behaviour. When guidance pulls in different directions, compare the designs on the same concrete change. Prefer the simplest idiomatic design that protects the required behaviour.
 
-## Compare competing approaches
+## Choose the design
 
-Follow [Pollinate](../pollinate/SKILL.md) when the user requests independent alternatives, a design is large or contested, or an implementation has materially different valid approaches. Skip it for a straightforward change with one clear path. Candidates and judges must never start a nested competition.
+When a code change crosses a function boundary, follow [Architect](../architect/SKILL.md) before implementation. A small comparison can take two sentences. If the skill is missing, flag the gap and compare two plausible designs directly.
+
+Use [Pollinate](../pollinate/SKILL.md) for requested independent attempts, large or contested designs, or materially different ways to implement the chosen design. Two design sketches alone don't trigger a competition. Reuse any comparison that already settled the question. Candidates and judges must never start another competition.
 
 If comparison is unavailable, state the limitation. Continue independent work and leave any required comparison open. Resume the original task after selection and verify the integrated result yourself.
 
