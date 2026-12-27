@@ -33,6 +33,12 @@ Read each relevant file directly using the paths relative to this SKILL.md. Seve
 
 Use design guidance as judgement. Follow explicit project constraints and the agreed behaviour. When guidance pulls in different directions, compare the designs on the same concrete change. Prefer the simplest idiomatic design that protects the required behaviour.
 
+## Compare competing approaches
+
+Follow [Pollinate](../pollinate/SKILL.md) when the user requests independent alternatives, a design is large or contested, or an implementation has materially different valid approaches. Skip it for a straightforward change with one clear path. Candidates and judges must never start a nested competition.
+
+If comparison is unavailable, state the limitation. Continue independent work and leave any required comparison open. Resume the original task after selection and verify the integrated result yourself.
+
 ## Make and check a requested change
 
 Keep changes within the requested scope. If evidence overturns an earlier engineering preference, revise reversible choices within your authority and explain why. When a product decision or permission is missing, name the question and pause only the work that depends on it. Continue independent work.
