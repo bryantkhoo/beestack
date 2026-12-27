@@ -7,25 +7,28 @@ Choose a task in a project you can run locally. Start with a question if you wan
 | `/bee Why does a repeat request create two loans?` | `$bee Why does a repeat request create two loans?` |
 | `/bee Fix duplicate loans and verify the stored result.` | `$bee Fix duplicate loans and verify the stored result.` |
 
-For a local install, run the following from the project root in a POSIX shell. Set `BEESTACK` to the absolute path of this checkout. Keep machine-specific links out of version control.
+This installs all skills in the checkout except the separate verifier generator. Run it from the project root in a POSIX shell. Set `BEESTACK` to the absolute path of this checkout. Keep machine-specific links out of version control.
 
 ```sh
 install_bee_skills() (
   set -eu
   : "${BEESTACK:?Set BEESTACK to the absolute checkout path}"
+  test -f "$BEESTACK/skills/bee/SKILL.md" || exit 1
   mkdir -p "$1"
-  for skill in bee poke-holes pollinate prose simplicity deep-modules domain-modelling prove-it-works; do
-    test -f "$BEESTACK/skills/$skill/SKILL.md" || exit 1
+  for entry in "$BEESTACK"/skills/*/SKILL.md; do
+    folder=${entry%/*}
+    skill=${folder##*/}
+    [ "$skill" = create-verifier ] && continue
     if test -e "$1/$skill" || test -L "$1/$skill"; then
       echo "Existing entry left untouched: $1/$skill" >&2
       continue
     fi
-    ln -s "$BEESTACK/skills/$skill" "$1/$skill"
+    ln -s "$folder" "$1/$skill"
   done
 )
 ```
 
-Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the listed folders side by side. Start a fresh session.
+Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the same folders side by side. Start a fresh session.
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
@@ -49,3 +52,7 @@ Bee also uses Pollinate when an implementation has competing approaches. Expect 
 Use `/prose` in Claude Code or `$prose` in Codex. Supply the text and, if useful, the reader and purpose. For example, “Rewrite this for someone debugging their first failed retry. Keep the error codes.”
 
 For Prose alone, install just the `prose` folder in your host’s skills directory. It has no dependency on Bee.
+
+## Record an architectural decision
+
+Use [Record decision](record-decision/SKILL.md) with `/record-decision` in Claude Code or `$record-decision` in Codex. Try “Record why we chose an append-only ledger over balance updates, using the trade-offs we discussed.” For this workflow alone, install `record-decision` and `prose` side by side.
