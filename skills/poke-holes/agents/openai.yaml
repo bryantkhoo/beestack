@@ -1,0 +1,5 @@
+interface:
+  display_name: "Poke Holes"
+  short_description: "Challenge an idea or plan one question at a time"
+policy:
+  allow_implicit_invocation: false
