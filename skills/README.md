@@ -14,7 +14,7 @@ install_bee_skills() (
   set -eu
   : "${BEESTACK:?Set BEESTACK to the absolute checkout path}"
   mkdir -p "$1"
-  for skill in bee prose simplicity deep-modules domain-modelling prove-it-works; do
+  for skill in bee poke-holes prose simplicity deep-modules domain-modelling prove-it-works; do
     test -f "$BEESTACK/skills/$skill/SKILL.md" || exit 1
     if test -e "$1/$skill" || test -L "$1/$skill"; then
       echo "Existing entry left untouched: $1/$skill" >&2
@@ -25,9 +25,15 @@ install_bee_skills() (
 )
 ```
 
-Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the six folders side by side. Start a fresh session.
+Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the seven folders side by side. Start a fresh session.
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
+
+## Challenge an idea
+
+Use [Poke holes](poke-holes/SKILL.md) directly with `/poke-holes` in Claude Code or `$poke-holes` in Codex. Try “Challenge my plan to let players reconnect during a ranked match.” The discussion stays in chat. For this workflow alone, install the `poke-holes` and `prose` folders side by side.
+
+Bee can also use it when a decision blocks a task. After the discussion, Bee resumes the work you asked for.
 
 ## Edit writing directly
 

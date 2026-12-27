@@ -4,7 +4,7 @@ A toolkit for giving coding agents a goal, room to work and a way to show what h
 
 ## Work with Bee
 
-[Install Bee and its skills](skills/README.md) to investigate a question or make and verify a change. Bee uses [Prose](skills/prose/SKILL.md) for human-facing writing. You can also use Prose directly to edit a draft.
+[Install Bee and its skills](skills/README.md) to investigate a question or make and verify a change. Use [Poke holes](skills/poke-holes/SKILL.md) to work through an idea one question at a time. Bee uses [Prose](skills/prose/SKILL.md) for human-facing writing. You can also use Prose directly to edit a draft.
 
 ## Create a verifier
 

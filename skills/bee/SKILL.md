@@ -18,6 +18,8 @@ Read the relevant code, tests and project guidance before asking for facts. Trac
 - For an agreed change, identify the smallest useful outcome, what must stay true and an observation that would expose a plausible mistake. Reproduce a reported bug if possible.
 - If goals conflict, explain the consequence and recommend a way through. Ask when the answer changes the product promise, a choice the owner wants to keep, or the authority to act. Make ordinary reversible engineering decisions yourself.
 
+When the user wants to challenge an idea or a consequential decision blocks the work, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
+
 ## Choose principles as decisions arise
 
 Read each relevant file directly using the paths relative to this SKILL.md. Several can apply. Skip unrelated files. If a file is missing, identify the gap and continue work that doesn't depend on it.
