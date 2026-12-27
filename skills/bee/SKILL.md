@@ -8,6 +8,8 @@ disable-model-invocation: true
 
 Start from the user's intended outcome and the parts they want to decide personally. Follow the project's instructions. Invoking Bee adds no permissions. If no task is given, ask what the user wants to work on.
 
+For human-facing replies and documents, read [Prose](../prose/SKILL.md) before drafting. Use it for the final edit too. If it is unavailable, keep working and preserve the requested voice and format.
+
 ## Understand the request
 
 Read the relevant code, tests and project guidance before asking for facts. Trace one concrete example from input to observable result.
@@ -37,6 +39,6 @@ Run the check against the candidate. Investigate failures, fix in-scope defects 
 
 ## Communicate the decision
 
-Answer simple questions directly. Lead with a defect or uncertainty when it affects the user's next decision. For changes, give the result, evidence and remaining gaps. Explain consequential tradeoffs in ordinary language. Name principles and the decisions they changed when explicitly reviewing architecture or evaluating agent behaviour. Only cite files you read.
+For changes, give the result, evidence and remaining gaps. Explain consequential tradeoffs. Name principles and the decisions they changed when explicitly reviewing architecture or evaluating agent behaviour. Only cite files you read.
 
 When challenged, reconsider the evidence. Say what changed your mind or why the conclusion still holds.

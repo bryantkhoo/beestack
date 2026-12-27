@@ -1,0 +1,5 @@
+interface:
+  display_name: "Prose"
+  short_description: "Write and edit for the reader while preserving meaning"
+policy:
+  allow_implicit_invocation: false
