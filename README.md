@@ -2,6 +2,14 @@
 
 A toolkit for giving coding agents a goal, room to work and a way to show what happened.
 
+## Why I’m building BeeStack
+
+I don’t think there’s one right way to run a team of engineers. I’ve learnt a lot from how other people run theirs and, over time, formed my own opinions about what works for mine.
+
+I feel much the same way about coding agents. If I like how someone gets an agent to verify a bug fix, I can try that one idea without adopting their entire workflow.
+
+BeeStack is my attempt to figure out how I want to work with my agents. As the tools evolve and I try these skills on my own projects, I expect I’ll change my mind quite a bit.
+
 ## Work with Bee
 
 [Install Bee and its skills](skills/README.md) to investigate a question or make and verify a change. Use [Poke holes](skills/poke-holes/SKILL.md) to work through an idea one question at a time. Bee uses [Prose](skills/prose/SKILL.md) for human-facing writing. You can also use Prose directly to edit a draft.
