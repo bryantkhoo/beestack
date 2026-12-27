@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deep Modules"
+  short_description: "Design interfaces that reduce what callers need to know"
+policy:
+  allow_implicit_invocation: false

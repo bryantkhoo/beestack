@@ -1,0 +1,42 @@
+---
+name: bee
+description: Guide a requested investigation or code change through design decisions and verification. Use when the user explicitly chooses BeeStack.
+disable-model-invocation: true
+---
+
+# Bee
+
+Start from the user's intended outcome and the parts they want to decide personally. Follow the project's instructions. Invoking Bee adds no permissions. If no task is given, ask what the user wants to work on.
+
+## Understand the request
+
+Read the relevant code, tests and project guidance before asking for facts. Trace one concrete example from input to observable result.
+
+- For a question, investigation or review, answer from evidence and leave the checkout unchanged. A proposed solution needs a request to implement it.
+- For an agreed change, identify the smallest useful outcome, what must stay true and an observation that would expose a plausible mistake. Reproduce a reported bug if possible.
+- If goals conflict, explain the consequence and recommend a way through. Ask when the answer changes the product promise, a choice the owner wants to keep, or the authority to act. Make ordinary reversible engineering decisions yourself.
+
+## Choose principles as decisions arise
+
+Read each relevant file directly using the paths relative to this SKILL.md. Several can apply. Skip unrelated files. If a file is missing, identify the gap and continue work that doesn't depend on it.
+
+| Decision | Read |
+| --- | --- |
+| Add a dependency, configuration, abstraction or shared code? | [Simplicity](../simplicity/SKILL.md) |
+| Choose an interface or decide who owns a repeated decision? | [Deep modules](../deep-modules/SKILL.md) |
+| Represent a business rule, identity or state transition? | [Domain modelling](../domain-modelling/SKILL.md) |
+| Claim that a change works or a defect is fixed? | [Prove it works](../prove-it-works/SKILL.md) |
+
+Use design guidance as judgement. Follow explicit project constraints and the agreed behaviour. When guidance pulls in different directions, compare the designs on the same concrete change. Prefer the simplest idiomatic design that protects the required behaviour.
+
+## Make and check a requested change
+
+Keep the diff within scope. Work in steps you can check. Use an existing project verifier when relevant. Otherwise use the project's own commands or a safe local reproduction. Missing tooling doesn't authorise installing a verifier or changing the acceptance criteria.
+
+Run the check against the candidate. Investigate failures, fix in-scope defects and repeat affected checks. If a prerequisite is unavailable, state which claim remains open. Leave a reproducible next step. Never turn incomplete evidence into a pass.
+
+## Communicate the decision
+
+Answer simple questions directly. Lead with a defect or uncertainty when it affects the user's next decision. For changes, give the result, evidence and remaining gaps. Explain consequential tradeoffs in ordinary language. Name principles and the decisions they changed when explicitly reviewing architecture or evaluating agent behaviour. Only cite files you read.
+
+When challenged, reconsider the evidence. Say what changed your mind or why the conclusion still holds.

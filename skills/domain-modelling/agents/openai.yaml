@@ -1,0 +1,5 @@
+interface:
+  display_name: "Domain Modelling"
+  short_description: "Express domain rules and protect valid transitions"
+policy:
+  allow_implicit_invocation: false
