@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shape"
+  short_description: "Plan independently verifiable changes and their landing order"
+policy:
+  allow_implicit_invocation: false

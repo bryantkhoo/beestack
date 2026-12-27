@@ -41,6 +41,10 @@ Use [Pollinate](../pollinate/SKILL.md) for requested independent attempts, large
 
 If comparison is unavailable, state the limitation. Continue independent work and leave any required comparison open. Resume the original task after selection and verify the integrated result yourself.
 
+## Plan the work
+
+For an explicit planning request or a change spanning multiple PRs, follow [Shape](../shape/SKILL.md). Reuse settled designs. Stop if the user asked only for planning or reserved approval. If implementation is authorised, continue without another checkpoint. If Shape is missing, flag the gap and outline dependencies, scope and checks before proceeding.
+
 ## Make and check a requested change
 
 Keep changes within the requested scope. If evidence overturns an earlier engineering preference, revise reversible choices within your authority and explain why. When a product decision or permission is missing, name the question and pause only the work that depends on it. Continue independent work.
@@ -56,6 +60,12 @@ Use an existing project verifier when relevant. Otherwise use the project's own 
 Run the check against the candidate. Investigate failures, fix in-scope defects and repeat affected checks. If a prerequisite is unavailable, state which claim remains open. Leave a reproducible next step. Never turn incomplete evidence into a pass.
 
 When an architectural choice settles or conflicts with an accepted decision, follow [Record decision](../record-decision/SKILL.md). Leave adoption of a replacement to human review. Keep read-only work in the conversation.
+
+## Check delivery
+
+For every interaction change, show the changed behaviour in a recording, preview or before-and-after comparison and wait for human review before merge. Continue independent work.
+
+Track each PR's base through the stack. When a parent lands, check the remaining targets, retarget open children within your authority and review the resulting diffs and rerun affected checks. A merged child can still be stranded on its parent's branch. Verify the intended effects on the final integration branch before reporting delivery or retiring the temporary plan. If a change is missing, identify the affected PR and propose or prepare a repair within scope.
 
 ## Communicate the decision
 
