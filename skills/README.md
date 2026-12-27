@@ -44,6 +44,12 @@ Use [Architect](architect/SKILL.md) with `/architect` in Claude Code or `$archit
 
 Bee uses Architect when a change crosses a function boundary. For a small change, a few sentences can settle the design.
 
+## Plan a change
+
+Use [Slice](slice/SKILL.md) with `/slice` in Claude Code or `$slice` in Codex. Try “Plan a retry-safe checkout and a receipt screen. Show what each PR proves.”
+
+Slice stops at the plan. Bee uses it for multi-PR work and continues when you asked for implementation. See the [worked plan](slice/references/example.md).
+
 ## Compare independent attempts
 
 Use [Pollinate](pollinate/SKILL.md) with `/pollinate` in Claude Code or `$pollinate` in Codex. For this workflow alone, install `pollinate`, `prose` and `prove-it-works` side by side.
