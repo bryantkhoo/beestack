@@ -1,0 +1,5 @@
+interface:
+  display_name: "Simplicity"
+  short_description: "Weigh the cost of a new abstraction or dependency"
+policy:
+  allow_implicit_invocation: false
