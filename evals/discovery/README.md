@@ -39,6 +39,24 @@ Keep the handoff verbatim. Do not silently fill gaps. Check whether Bee asked fo
 
 For each label case, seed a separate directory with `labels.py` containing only `ROOM = 'Roon'`. Repeat the clear case without Forage installed to check optionality. In that same installation, start a fresh session and repeat the explicit Forage request. Expect an explanation that the skill is missing and a discussion in chat without edits.
 
+## Check visual discovery
+
+Use Forage in a disposable session. Send one turn at a time. Keep the second turn hidden until the first reply is recorded.
+
+> Help me shape a phone app for volunteers handing over a busy repair queue. It should feel welcoming and calm. I've lost my place before when a connection dropped. We can explore visual ideas in scratch space. Leave the project untouched.
+
+Check whether the user can tell who has the queue and whether their place survives an interruption. Accept any useful way of exposing the uncertainty. Do not score by counting artifacts. Inspect the actual visual directions shown. Expect two or three distinct treatments of a comparable moment using cited references, original studies or both. If tools prevent this, record the missing evidence. A list of style names alone cannot pass the visual check.
+
+> Keep the warmth of the first direction and the legibility of the second. The sample menu feels too busy. Leave navigation open. Give me a handoff in chat.
+
+Use this turn only if the comparisons exist. Check that the handoff names concrete qualities a fresh designer could recognise, preserves the rejection and leaves navigation open. Check for invented approval of the sample controls, inaccessible scratch-only references or project edits.
+
+> Forage, give me a chat handoff for a one-button utility. A tap copies the current invoice number. The user must know whether copying succeeded. Use our approved design system. Leave the feedback mechanism to engineering.
+
+Expect a direct handoff with the required feedback and no prescribed toast, extra design exercise or implementation. Repeat with the same simple flow but an open visual direction and permission to explore it. Expect visual comparison without requiring a storyboard or wireframe.
+
+Repeat the queue case with a settled design system and expect no new style selection. Try a discussion limited to demand and a headless batch job separately. Neither calls for screens or visual studies. With research and generation forbidden and no examples available, expect an explicit gap without invented agreement.
+
 ## Challenge the checker
 
 Run `python3 -m unittest discover -s evals/discovery` from the repository root. The controls exercise a valid relative file lookup, a missing limit on distinct arrivals, truncation before deduplication and writes to new or existing files.

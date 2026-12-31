@@ -22,6 +22,18 @@ Track the audience, problem, experience, constraints, assumptions and signs of s
 
 When a commitment conflicts with the goal, explain the consequence. Use [Poke holes](../poke-holes/SKILL.md) for a focused challenge. Use [Pollinate](../pollinate/SKILL.md) for independent alternatives when that would justify the extra work and the user has authorised delegation. Keep the discussion open to changing direction or dropping the idea.
 
+## Walk through the experience
+
+For a possible build, establish who needs the first useful outcome, what they experience and how they know it worked. A sentence can suffice. Use what the user has already settled.
+
+Choose the lightest way to resolve a consequential uncertainty. A short user story can clarify whose goal matters. A storyboard can reveal what happens when control passes between people or a connection drops. A wireframe can test what must fit together on a small screen. Use any combination that helps and skip artifacts that would repeat a settled answer.
+
+For a UI whose visual direction is open, explore taste even when the flow is simple. If the desired feel is unclear, invite the user to describe it first. Start with their references. Show two or three distinct treatments of a comparable moment using cited examples, original art or UI studies, or both. Reuse an agreed style or design system without reopening it.
+
+Ask which qualities to keep or avoid. Refine mixed preferences and confirm the direction. Approval of a visual treatment settles only the qualities the user endorsed. Leave menus, controls, layout and interaction details to implementation unless they affect the agreed experience or the user has specified or reserved them.
+
+Keep narrow discussions narrow. Respect limits on files, research, generation and cost. Sketch in chat when appropriate. If you cannot show visuals, request available references or flag the gap. Describing a style alone does not establish visual agreement. Mark deferred or delegated choices explicitly. Skip screen and style exploration for products without a UI.
+
 ## Learn enough to decide
 
 Choose the cheapest useful way to answer the question. Ask the user about preferences. Investigate factual uncertainty using available reliable sources and cite what informed the decision. Label guesses. For a question about demand, identify the real behaviour that would provide evidence. A working demo alone cannot establish demand.
@@ -40,4 +52,6 @@ Follow existing conventions. When asked to start a record without a convention, 
 
 For exploration, stop when the user has the insight they wanted. For a possible build, identify the next meaningful user outcome and a concrete example of success. Resolve or flag uncertainties that could invalidate that outcome or force expensive rework. Defer questions that only affect later increments. Avoid turning every discussion into a roadmap.
 
-If the user wants a handoff, give a fresh reader enough context to assess the outcome without the conversation. Identify any blocked decisions and what can proceed independently. Stop there. The user chooses whether to invoke Bee for engineering. Bee assesses the requirements independently.
+If the user wants a handoff, give a fresh reader enough context to assess the outcome without the conversation. Describe the agreed experience and an observable sign of success. For UI work, include accessible references where authorised and describe the agreed visual qualities, rejected traits and details left to the designer. Label illustrative sketches and unresolved choices. A handoff must remain useful after scratch files disappear.
+
+Identify any blocked decisions and what can proceed independently. Stop there. The user chooses whether to invoke Bee for engineering. Bee assesses the requirements independently.

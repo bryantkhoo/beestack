@@ -104,7 +104,9 @@ By default, linked worktrees share a directory under `~/.local/state/beestack/`.
 
 Invoke [Forage](forage/SKILL.md) explicitly with `/forage` in Claude Code or `$forage` in Codex. Try “I miss playing mahjong with my parents. What would make a weekly online game feel like our kitchen table?” You can use Forage without a project. Install the `forage` folder alone for a conversation or use the full installation for supporting skills.
 
-Forage can suggest directions, run small experiments within scope and help you keep agreed requirements current. Use Poke holes for a focused critique of an existing proposal. When you want engineering work, give Bee the agreed outcome in a separate request.
+Forage can suggest directions, run small experiments within scope and help you keep agreed requirements current. For UI products it [explores visual direction](forage/SKILL.md#walk-through-the-experience) through references or original studies. Stories, storyboards and wireframes help resolve specific uncertainties. You can agree on the experience and look while leaving detailed design to implementation.
+
+Use Poke holes for a focused critique of an existing proposal. When you want engineering work, give Bee the agreed outcome in a separate request.
 
 ## Challenge an idea
 
