@@ -47,6 +47,10 @@ Use [Pollinate](../pollinate/SKILL.md) for requested independent attempts, large
 
 If comparison is unavailable, state the limitation. Continue independent work and leave any required comparison open. Resume the original task after selection and verify the integrated result yourself.
 
+## Track work across sessions
+
+For implementation spanning multiple PRs or sessions, or when resuming tracked work, follow the [backlog playbook](playbooks/backlog.md) before dispatch and through delivery. Use Slice for tracked objectives even across sessions on a single PR. Keep routine single changes lightweight. Use the playbook read-only for backlog questions. If unavailable, report the gap and preserve existing records.
+
 ## Plan the work
 
 For an explicit planning request or a change spanning multiple PRs, follow [Slice](../slice/SKILL.md). Reuse settled designs. Stop if the user asked only for planning or reserved approval. If implementation is authorised, continue without another checkpoint. If Slice is missing, flag the gap and outline dependencies, scope and checks before proceeding.
@@ -81,7 +85,7 @@ Follow [Review](../review/SKILL.md) for an explicit code review and for every PR
 
 For every interaction change, show the changed behaviour in a recording, preview or before-and-after comparison and wait for human review before merge. Continue independent work.
 
-Track each PR's base through the stack. When a parent lands, check the remaining targets, retarget open children within your authority and review the resulting diffs and rerun affected checks. A merged child can still be stranded on its parent's branch. Verify the intended effects on the final integration branch before reporting delivery or retiring the temporary plan. If a change is missing, identify the affected PR and propose or prepare a repair within scope.
+Track each PR's base through the stack. When a parent lands, check the remaining targets, retarget open children within your authority and review the resulting diffs and rerun affected checks. A merged child can still be stranded on its parent's branch. Verify the intended effects on the final integration branch before reporting final delivery. For a temporary backlog on an intermediate branch, follow the playbook’s handoff and cleanup rules. If a change is missing, identify the affected PR and propose or prepare a repair within scope.
 
 ## Communicate the decision
 
