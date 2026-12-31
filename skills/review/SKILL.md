@@ -26,6 +26,8 @@ For visual requirements, independently inspect the relevant rendered states agai
 
 ### Engineering
 
+For [technical contracts](../bee/SKILL.md#preserve-technical-contracts), locate the maintained specification in the resulting project. Independently compare an example and a relevant boundary case with code and tests. Report missing coverage, stale claims or a contract lost during cleanup. Distinguish unverified claims from demonstrated errors.
+
 Check the changed boundaries against project rules and relevant principles. Cite the rule and location for a mandatory breach. For a judgement call, trace a real caller or agreed change, show the cost this design imposes and describe a smaller remedy and its tradeoff. Skip speculative extensions, unrelated cleanup and stylistic preferences.
 
 ## Weigh the evidence

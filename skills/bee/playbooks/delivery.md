@@ -10,7 +10,17 @@ When asked to open a PR, follow it through the initial checks and feedback avail
 
 Follow [Bee's verification and review steps](../SKILL.md#verify-the-integrated-result) before presenting a PR. Record the immediate base, final target, exact head and tested revision. Inspect the actual diff for unrelated changes. Apply [Bee's interaction review gate](../SKILL.md#check-delivery) before merging.
 
-Open or update only the authorised PR. Explain the requirement, the change against its immediate base and how to reproduce the observed result. Include known gaps and parent PRs. For visual requirements, pair each relevant preview with the state, tested revision and what it shows. Share only evidence cleared for that audience. If publication is needed to run CI, show which checks are pending. Use a draft where appropriate. A published PR can still need work.
+Check the [technical contract](../SKILL.md#preserve-technical-contracts) in the candidate after cleanup. Return missing or stale documentation to its owner before declaring readiness. Open or update only the authorised PR. If publication is needed to run CI, show which checks are pending. Use a draft where appropriate.
+
+## Write for the PR reviewer
+
+For each PR, including each child in a stack, follow [Technical writing](../../technical-writing/SKILL.md) and the project template. Keep simple changes brief. Use only links, identifiers, examples and evidence cleared for the audience. If reviewers need restricted details, flag the gap privately and keep readiness open.
+
+- Link the specific issue or requirement and the maintained technical specification where applicable. Name the tracked outcome and parent PRs. Explain what changes against the immediate base, what stays outside scope and one acceptance example. If reviewers cannot access the requirement, include a self-contained summary.
+- Trace a concrete case through the implementation and tests. Explain the consequential choice and relevant failure behaviour. For documentation alone, explain the changed guidance and its consequences.
+- Give a reproducible check, the result on the tested revision, significant review findings and remaining gaps. For visual changes, identify the state and revision each preview shows.
+
+Read back the published description against the current diff. Pin repository file links to the relevant revision and confirm each target exists. Give a path and heading when a URL cannot be verified. Explain how to generate local evidence when no shared copy exists. Correct stale details within scope or provide a local draft and disclose the gap.
 
 ## Follow checks and feedback
 

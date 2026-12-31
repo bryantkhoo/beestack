@@ -12,7 +12,7 @@ For human-facing replies and documents, read [Prose](../prose/SKILL.md) before d
 
 When delegating, start each brief with the absolute path to [worker.md](worker.md) and ask the worker to read it first. Include the goal, scope, allowed files and observable success condition. If the worker cannot access the file, supply its instructions directly.
 
-When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Include PR descriptions and the specifications they rely on. Skip it for ordinary questions, local code-only tasks and status updates. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
+When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Include PR descriptions and the specifications they rely on. Skip it for ordinary questions, status updates and changes that need no writing. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
 
 ## Explicit discovery
 
@@ -42,6 +42,14 @@ For requested implementation, assess each outcome independently before bootstrap
 For a small local change, the request can suffice. For consequential, delegated or multi-session work, preserve the agreed outcomes, constraints, examples, sources and open decisions in the existing issue, plan or specification before handoff. Reference an adequate source instead of copying it. Follow project conventions and the [backlog](playbooks/backlog.md) for tracked work. Never publish without authority. If no durable handoff is possible, disclose that limit and hold work that depends on it.
 
 Clear requirements do not prove that the behaviour can be checked. Apply Change and its verification prerequisites separately.
+
+## Preserve technical contracts
+
+Before implementation or dispatch, identify what another maintainer must know to change, integrate or operate the result safely. When a change introduces or alters a protocol, subsystem boundary, persistent state or recovery rule, access restriction or consequential interaction model, keep a technical specification with the project. A small change that leaves these contracts intact needs no new document.
+
+Use the project's maintained reference, such as an API schema, README section or design document. Reuse accurate coverage. If none fits, add a focused reference following project conventions. Give the implementation owner the destination, allowed edits and a concrete example to verify. Use [Technical writing](../technical-writing/SKILL.md) to capture agreed constraints before others depend on them and check the final description against the implementation. Keep proposed choices distinct from verified behaviour.
+
+Check that a maintainer can still find and use the specification after temporary plans, worker notes and PR discussion are gone. Preserve useful content before cleanup. If authority or confidentiality prevents the update, flag the gap privately and keep affected readiness open.
 
 ## Choose the workflow
 
@@ -100,18 +108,6 @@ Investigate failures, have the responsible owner repair in-scope defects and rer
 ## Review the change
 
 Follow [Review](../review/SKILL.md) for an explicit code review and for every PR you prepare, including each PR in a stack. Run it after verification and before presenting the PR. For the same scope and candidate, reuse completed independent findings, fill any review gaps and always follow Review’s PR steps, even after a manual review. For review alone, report and stop. Skip this step for questions, planning and local changes without a PR or review request. If Review is unavailable, disclose the missing review.
-
-## Write for the PR reviewer
-
-For each PR you prepare or update, including each child in a stack, follow [Technical writing](../technical-writing/SKILL.md) for the specification and technical explanation. Use the project template. Keep drafts local until publication is authorised.
-
-Use only links, identifiers, examples and details cleared for the PR audience. If a safe summary omits information needed for review, flag the gap privately and keep readiness open.
-
-- Link the specific issue or requirement section and name the tracked outcome when available. State what this diff delivers against its immediate base, what remains outside it and an acceptance example with the expected result. If reviewers cannot access a durable record, include a self-contained summary of the agreed behaviour.
-- Trace one concrete case through the changed code. Explain the decision that matters, where it takes effect and how it handles a failure or boundary when relevant. Point to the implementation and tests. For documentation alone, explain the changed guidance and its consequences.
-- Give a reproducible check, the observed result on the tested revision and remaining gaps. Include Review's findings and any parent PR. Keep simple changes brief.
-
-Before calling it ready, read back the actual description against the current diff and agreed requirement. Use repository URLs pinned to the relevant revision for file links in hosted PRs. Confirm each target exists at that revision. For a generated screenshot or report, explain how to produce it unless a shared copy is available. If you cannot verify a URL, give the path and heading instead. Repair missing or stale details within scope or provide a corrected draft and flag the gap. A test summary alone leaves the behaviour and design unexplained.
 
 ## Check delivery
 
