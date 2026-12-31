@@ -36,6 +36,8 @@ Check each claim against the candidate. Rerun disputed reproductions where possi
 
 Bee decides what to fix and explains consequential rejections or deferrals. Resolve confirmed in-scope defects, unmet requirements and mandatory rule violations before calling the PR ready. If blocked, name what remains open. For design concerns, weigh the cost of fixing now against deferring and the agreed scope. Keep unrelated work separate.
 
-Give accepted findings to the implementer. Bee verifies the integrated result. For a local fix, ask the original reviewers to recheck only their accepted findings on the updated candidate. If unavailable, use a fresh independent reviewer for that brief or disclose the gap. If a fix materially changes the design, rerun both independent briefs on the affected scope, even if one reviewer originally found nothing. Leave unresolved findings open.
+Give accepted findings to the implementer. Bee verifies the integrated result. After any fix, compare the updated candidate with the last reviewed revision. Account for the entire intervening diff, including unrelated edits. Have both original reviewers apply their briefs to the changed lines and affected behaviour, including callers and adjacent cases. Recheck accepted findings against the updated candidate. For example, a duplicate-loan fix must still allow the first loan. Reuse prior findings for unaffected work. If the design changes materially, rerun both briefs across the affected scope.
+
+Use a fresh independent reviewer for any unavailable reviewer or disclose the gap. If the prior revision cannot be established, review the full candidate. Repeat for subsequent edits. Leave unresolved findings and unreviewed changes open.
 
 In the PR, state what was reviewed and any gaps. Mention significant fixes with evidence, consequential tradeoffs and open concerns. A clean review needs one line. Keep detail in an existing journal when relevant. Create no separate review log.
