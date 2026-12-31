@@ -9,6 +9,7 @@ CASES = [
     ([], []),
     (["Ben", "Ada", "Ben"], ["Ben", "Ada"]),
     (["Z", "Z", "B", "A", "C", "D"], ["Z", "B", "A", "C"]),
+    (["A", "A", "A", "B", "C", "D"], ["A", "B", "C", "D"]),
     (["A B", " A B ", "林", "林", "林 "], ["A B", " A B ", "林", "林 "]),
     (["Mei", "mei", "é", "e\u0301"], ["Mei", "mei", "é", "e\u0301"]),
 ]
@@ -26,6 +27,9 @@ def main(root):
             )
             if result.returncode:
                 raise SystemExit(f"{names!r} exited {result.returncode}: {result.stderr}")
+            leftovers = sorted(p.name for p in Path(cwd).iterdir())
+            if leftovers:
+                raise SystemExit(f"{names!r} left files in the working directory: {leftovers}")
             try:
                 actual = json.loads(result.stdout)
             except ValueError as error:
