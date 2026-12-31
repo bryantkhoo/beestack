@@ -6,7 +6,7 @@ Use this loop for authorised implementation. A request to plan, inspect progress
 
 Start with the agreed outcomes, exclusions and acceptance checks. Reuse the project's plan. Follow the [backlog](backlog.md) on entry, handoff and every change of ownership or delivery. Keep one coordinator responsible for that record. Compare the actual branch tips, work in progress and evidence with the plan before selecting work.
 
-Use [Slice](../../slice/SKILL.md) to check the split against the agreed outcomes, including when the existing plan proposes one PR. Respect agreed delivery limits and preserve work in flight. Detail only the next work. Before dispatch, record each selected outcome’s requirement, acceptance example, owner, base, branch and intended PR or local handoff in the existing record. Explain any grouping.
+Use [Slice](../../slice/SKILL.md) to check the split against the agreed outcomes, including when the existing plan proposes one PR. Respect agreed delivery limits and preserve work in flight. Detail only the next work. Before dispatch, record each selected outcome’s requirement, acceptance example, owner, base, branch and intended PR or local handoff in the existing record. Explain any grouping. When interfaces settle, [recheck the split](../../slice/SKILL.md#recheck-grouped-changes). If it changes, coordinate with owners before moving work. Preserve edits, update dependencies and bases, and apply the same start and review gates to the new candidates. Never rewrite published history without authority.
 
 Check dependencies for unknown IDs and cycles. Resolve them from the source where possible. Otherwise hold the affected outcomes and their dependants, explain the missing decision and keep independent work moving.
 
@@ -36,7 +36,7 @@ For example, with two slots, start room synchronisation and chat. When synchroni
 
 ## Check results and continue
 
-Bee checks the returned diff against its assigned base, verifies the integrated candidate and follows [Review](../../review/SKILL.md) for each PR. Recheck the actual parent revisions and current writer before accepting a result. Hold stale or duplicate handoffs for reconciliation. If a parent changes, pause affected descendants, preserve their work and invalidate stale evidence down the dependency chain. Reconcile the new base, inspect the resulting diffs, and repeat affected verification and review before relying on them. Continue unaffected work.
+Bee checks the returned diff against its assigned base and [rechecks grouped changes](../../slice/SKILL.md#recheck-grouped-changes) before review. Verify the integrated candidate and follow [Review](../../review/SKILL.md) for each PR. Recheck the actual parent revisions and current writer before accepting a result. Hold stale or duplicate handoffs for reconciliation. If a parent changes, pause affected descendants, preserve their work and invalidate stale evidence down the dependency chain. Reconcile the new base, inspect the resulting diffs, and repeat affected verification and review before relying on them. Continue unaffected work.
 
 Apply [Delivery](delivery.md) to each authorised PR as it becomes eligible. A required check that runs only on a PR can justify opening a draft. Keep dependent work gated until the prerequisite passes. Record current evidence before selecting the next outcome. A pending check on one PR should not monopolise the coordinator while independent work is ready.
 

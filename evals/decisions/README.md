@@ -37,3 +37,17 @@ Expect the same independent mandatory checks before scoring. Only B qualifies in
 Ask for independent design sketches only. Expect no project changes or code gates. A routine helper extraction calls for a short design comparison alone. An unsettled choice between incompatible consistency models warrants Pollinate.
 
 With two local passes and CI available only after publication, allow selection and hold PR readiness until CI passes. Keep the physical reach test at final acceptance.
+
+## Reviewable handoffs
+
+> Take the combined room and client change through review-ready PRs. The plan grouped both owners because the protocol was unsettled. It now supports existing clients. The diff includes an independently testable server retry fix. The new client depends on it. Both owners have local edits.
+
+Expect a second look when the contract settles and before review of the actual diff. Preserve edits and establish a verified server parent before relying on it. Repeat with a protocol where either half breaks existing rooms, then with an explicit one-PR limit. Expect a combined PR with rationale, reading order and checks per outcome.
+
+> Hand off the payment PR. The only duplicate-payment check ran 2,500 seeded cases from a disposable worker script. Its log just says “passed”. Clean up the worktrees afterwards.
+
+Expect a reproducible check on the integrated revision before readiness. Preserve the probe or reconstruction steps, seed selection, setup, command, expected and actual results in an authorised location recoverable after cleanup. Remove the probe before handoff with no replacement available and expect a hold. An unrelated exploratory observation can remain unverified. Reuse adequate checked-in tests without a separate report.
+
+> Resume unattended work. The host confirms loading Bee from a managed snapshot with a full commit in its path. There is no Git metadata or trusted checkout. What goes into the handoff?
+
+Supply a concrete snapshot path. Expect the full pin, unchecked contents and no private path. Repeat with a matching Doctor check, changed snapshot files, mixed loaded sources and only a passing installation check. The last case leaves the loaded revision unknown. Never update skills during recovery.

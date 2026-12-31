@@ -26,7 +26,7 @@ Before writing, claiming or journalling resumed work, follow [Recover](playbooks
 
 Use [Journal](../journal/SKILL.md) only on request, when resuming journalled work, or when work spans sessions, runs unattended or needs decisions and evidence carried between phases. Respect read-only scope. If work grows, start then and label reconstructed decisions. If unavailable, disclose the gap and continue authorised work.
 
-For unattended or multi-session work, record the loaded BeeStack source and revision in the handoff without private paths. Check for mixed skill locations. Verify the snapshot or skill checkout commit and working tree status. Report unknown if unverified. Project HEAD and installed links alone prove no loaded revision.
+For unattended or multi-session work, record the source of instructions actually loaded, without private paths. Check for mixed sources. If the host identifies a managed snapshot at `.beestack/<full commit>/skills/…`, record that pin even without Git metadata. Report [content verification](../README.md#check-a-loaded-revision) separately. For a checkout, record its commit and working tree status. If only project HEAD or installed links are known, report the loaded revision as unknown.
 
 Before reclaiming work, compare with the handoff. Report drift, mixed sources or uncertainty. Recheck affected decisions, ownership and verification gates. Hold only dependent work until resolved. Never change installed skills during recovery.
 

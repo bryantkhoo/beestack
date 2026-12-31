@@ -16,6 +16,14 @@ State the goal, exclusions and what must stay true. Pair each unresolved decisio
 
 Identify outcomes before counting PRs. When PRs are in scope, default to a separate PR for each outcome a reviewer can verify and accept independently on its proposed base. Keep changes together when they must land atomically, separate checks would mislead, or the user or project requires it. Explain the constraint. Shared timing or a shared milestone alone is insufficient. Keep tests and evidence with the behaviour they establish.
 
+## Recheck grouped changes
+
+Once interfaces settle and again on the actual diff before review, revisit PRs spanning owners or behaviours. For each possible first PR, name what would work, how to prove it on its own base and what would break if the rest never shipped. Split independently acceptable outcomes within delivery limits. File counts, line counts and a shared protocol alone decide nothing.
+
+For example, a compatible retry fix with a server test can land before the client that depends on it. Keep an incompatible protocol switch together if either half would break existing clients. For a required single PR, explain the constraint and give reviewers an order through the outcomes and their checks.
+
+## Map the scope
+
 For a multi-session objective, map the whole agreed scope first. Return a lightweight index of stable IDs, observable outcomes, requirement references and genuine prerequisites to Bee. Check for missing requirements, unknown dependency IDs and cycles. Fix the split or surface unresolved dependencies before recommending work. Preserve existing IDs and identify independent outcomes.
 
 Expand only the work Bee is taking up now into the PR plan below. Defer file lists, branch choices and detailed checks for later outcomes. On a direct planning request, honour the requested depth, including a full PR breakdown when explicitly requested. Bee owns persistence and progress updates.

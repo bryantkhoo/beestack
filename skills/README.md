@@ -39,6 +39,18 @@ Start a fresh host session after changes. Confirm the Bee path and revision ther
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
+## Check a loaded revision
+
+Use the source the host identified at load time. A managed snapshot carries its full Git commit in the directory name. It has no `.git` directory. Record the pin even if you cannot verify the files. Never infer it from the project branch or the host's current pointer alone.
+
+From a trusted BeeStack checkout with that commit available, check the same installation root and host. For example, set `PIN` to the full commit from the loaded path and run the following for Codex.
+
+```sh
+python3 beestack.py doctor --root "$ROOT" --host codex --ref "$PIN"
+```
+
+Report verified files only if the resolved source matches that snapshot and Doctor succeeds. A failed check leaves verification open. Distinguish modified files from a moved pointer or missing local commit. For example, “BeeStack managed pin `<commit>`, contents unchecked, checkout unavailable.” A passing check verifies files on disk and cannot prove what a running session cached. Record mixed pins separately and compare with the previous handoff before resuming.
+
 ## Give Bee an outcome
 
 An issue, conversation or product brief can all describe a change. Bee checks the required behaviour and constraints before building. If a product decision is missing, Bee asks about that case and continues independent work. It can operate without Forage.
