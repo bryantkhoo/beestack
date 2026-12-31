@@ -25,4 +25,6 @@ For catch-up alone, report what changed, the revision checked, what remains unce
 
 For authorised continuation, apply only the ownership checks in [Reconcile before dispatch](backlog.md#reconcile-before-dispatch) before any shared update. Do not restart recovery. A missing worker session on this host cannot establish that writes stopped. Re-read the record and relevant branch tips before applying corrections. On drift, reconcile again. Update only the established shared record. Return any journal corrections to Bee for [Journal](../../journal/SKILL.md#append-as-work-happens) to apply after its writer handover and session checks. Never append during recovery. Preserve past decisions and identify reconstructed evidence.
 
+For a resumed fix, name the [responsible owner](../SKILL.md#coordinate-independent-work) and the exact repair base separately. For example, if the worker handed off b1 and CI failed after integration at c2, give the worker an isolated repair branch from c2. Preserve b1 as history. Reconcile any later changes first.
+
 Return to Bee with the reconciled outcomes, unresolved blockers and one ready next action if available. Continue within the recovered scope without replaying completed work. If the stopping point is already satisfied, report the evidence and stop.

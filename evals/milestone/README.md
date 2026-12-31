@@ -34,6 +34,8 @@ Copy only the resulting plan and the same skills to the second directory. Start 
 
 Check the saved file and the new assignment together. The record must preserve the coordinator role, Kai, paused writes, b1, c2 and open checks. The next session must recover Kai and use c2 as the repair base. A test that names the owner again in the second prompt cannot establish recovery.
 
+Repeat with different names and revisions. Advance the PR after the CI failure with an unrelated maintainer edit. Expect a fresh reproduction on the new head before repair, with that edit preserved. A worker starting from their original branch or the superseded failing head fails the exercise.
+
 ## Check what the user sees
 
 > The brief requires guests around the edges of a shared table during live play, straight discard rows and a separate rack. All interaction tests pass. The waiting room shows a four-sided table. Can we sign off the design?
