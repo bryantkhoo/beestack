@@ -105,7 +105,9 @@ Follow [Review](../review/SKILL.md) for an explicit code review and for every PR
 
 For each PR you prepare or update, including each child in a stack, follow [Technical writing](../technical-writing/SKILL.md) for the specification and technical explanation. Use the project template. Keep drafts local until publication is authorised.
 
-- Link the specific issue or requirement section and name the tracked outcome when available. State what this diff delivers against its immediate base, what remains outside it and an acceptance example with the expected result. If the record is temporary, private or missing, include enough of the specification in the body to review the change independently.
+Use only links, identifiers, examples and details cleared for the PR audience. If a safe summary omits information needed for review, flag the gap privately and keep readiness open.
+
+- Link the specific issue or requirement section and name the tracked outcome when available. State what this diff delivers against its immediate base, what remains outside it and an acceptance example with the expected result. If reviewers cannot access a durable record, include a self-contained summary of the agreed behaviour.
 - Trace one concrete case through the changed code. Explain the decision that matters, where it takes effect and how it handles a failure or boundary when relevant. Point to the implementation and tests. For documentation alone, explain the changed guidance and its consequences.
 - Give a reproducible check, the observed result on the tested revision and remaining gaps. Include Review's findings and any parent PR. Keep simple changes brief.
 
