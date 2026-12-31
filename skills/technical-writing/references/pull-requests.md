@@ -22,7 +22,7 @@ Identify the state, viewport and build shown, what to look for and any simulatio
 
 ## Verification
 
-Identify the tested revision. Separate automated results, manual observations and outstanding acceptance. Give the command or steps and what they showed. Link longer procedures and durable evidence directly. Keep CI, local results and reviewer findings distinct.
+Identify the tested revision. Separate automated results, manual observations and outstanding acceptance. Give the command or steps and what they showed. Attribute only explicitly observed outcomes to each check. Keep acceptance examples separate when the evidence does not say which cases ran. Link longer procedures and durable evidence directly. Keep CI, local results and reviewer findings distinct.
 
 ## Review and remaining work
 
