@@ -16,7 +16,7 @@ technical-writing
 
 
 def git(*args):
-    return subprocess.check_output(["git", "-C", REPO, *args])
+    return subprocess.check_output(["git", "--no-replace-objects", "-C", REPO, *args])
 
 
 def release(ref):

@@ -74,6 +74,16 @@ class Installation(unittest.TestCase):
         self.assertIn("modified", self.cli("doctor", ok=False))
         self.cli("update", ok=False)
 
+    def test_local_replacement_cannot_redefine_pin(self):
+        source = self.repo / "skills/bee/SKILL.md"
+        original = source.read_bytes()
+        source.write_text("replacement")
+        self.commit()
+        self.git("replace", "HEAD~", "HEAD")
+        self.cli("install", "--ref", "HEAD~")
+        self.assertEqual((self.bee / "SKILL.md").read_bytes(), original)
+        self.cli("doctor", "--ref", "HEAD~")
+
     def test_changed_active_snapshot(self):
         self.cli("install")
         original = self.bee.resolve()
