@@ -30,7 +30,7 @@ When the user wants to challenge an idea or a consequential decision blocks the 
 Route by the requested result, including when resuming work. A question about a bug does not authorise a fix.
 
 - For investigation, planning or review alone, stay read-only and stop after the requested result. Use [Slice](../slice/SKILL.md) for a plan and [Review](../review/SKILL.md) for a code review. Consult the [backlog](playbooks/backlog.md) read-only when relevant. Resuming an investigation alone never triggers Slice.
-- For implementation spanning PRs or sessions, or when resuming tracked implementation, follow the backlog playbook before dispatch and through delivery. Reconcile existing work, then use Slice for the ready outcomes. For a routine single change, use Slice only when explicitly asked to plan.
+- To implement an agreed plan with multiple independently deliverable outcomes, work across PRs or sessions, or resume tracked implementation, follow [Execute plan](playbooks/execute-plan.md). If unavailable, disclose the gap, reconcile the backlog and use Slice to work sequentially from verified prerequisites. For a routine single change, use Slice only when explicitly asked to plan.
 - For authorised implementation without a first runnable journey, follow [Bootstrap](playbooks/bootstrap.md) for that increment. Reuse an existing working path. A missing task-specific check alone does not trigger bootstrap.
 - For each authorised code change, follow [Change](playbooks/change.md) before editing or dispatching. Reassess dependencies and ownership if the scope grows. If Change is unavailable, disclose the gap and apply Prove it works before implementation or dispatch.
 - For writing alone, use the writing guidance above.
