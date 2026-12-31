@@ -8,7 +8,7 @@ When asked to open a PR, follow it through the initial checks and feedback avail
 
 ## Prepare the candidate
 
-Follow [Bee's verification and review steps](../SKILL.md#verify-the-integrated-result) before presenting a PR. Record the immediate base, final target, exact head and tested revision. Inspect the actual diff for unrelated changes. Apply [Bee's interaction review gate](../SKILL.md#check-delivery) before merging.
+Follow [Bee's verification and review steps](../SKILL.md#verify-the-integrated-result) before presenting a PR. Record the immediate base, final target, exact head and tested revision. Inspect the actual diff for unrelated changes and [recheck grouped changes](../../slice/SKILL.md#recheck-grouped-changes) before review. For a combined PR, include the reason, reading order and checks per outcome in the description. Apply [Bee's interaction review gate](../SKILL.md#check-delivery) before merging.
 
 Check the [technical contract](../SKILL.md#preserve-technical-contracts) in the candidate after cleanup. Return missing or stale documentation to its owner before declaring readiness. Open or update only the authorised PR. If publication is needed to run CI, show which checks are pending. Use a draft where appropriate.
 

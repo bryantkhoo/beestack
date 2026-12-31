@@ -6,7 +6,7 @@ Use this loop for authorised implementation. A request to plan, inspect progress
 
 Start with the agreed outcomes, exclusions and acceptance checks. Reuse the project's plan. Follow the [backlog](backlog.md) on entry, handoff and every change of ownership or delivery. Keep one coordinator responsible for that record. Compare the actual branch tips, work in progress and evidence with the plan before selecting work.
 
-Use [Slice](../../slice/SKILL.md) to check the split against the agreed outcomes, including when the existing plan proposes one PR. Respect agreed delivery limits and preserve work in flight. Detail only the next work. Before dispatch, record each selected outcome’s requirement, acceptance example, owner, base, branch and intended PR or local handoff in the existing record. Explain any grouping.
+Use [Slice](../../slice/SKILL.md) to check the split against the agreed outcomes, including when the existing plan proposes one PR. Respect agreed delivery limits and preserve work in flight. Detail only the next work. Before dispatch, record each selected outcome’s requirement, acceptance example, owner, base, branch and intended PR or local handoff in the existing record. Explain any grouping. When interfaces settle, [recheck the split](../../slice/SKILL.md#recheck-grouped-changes). If it changes, coordinate with owners before moving work. Preserve edits, update dependencies and bases, and apply the same start and review gates to the new candidates. Never rewrite published history without authority.
 
 Check dependencies for unknown IDs and cycles. Resolve them from the source where possible. Otherwise hold the affected outcomes and their dependants, explain the missing decision and keep independent work moving.
 
