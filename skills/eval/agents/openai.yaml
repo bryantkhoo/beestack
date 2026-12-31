@@ -1,0 +1,5 @@
+interface:
+  display_name: "Eval"
+  short_description: "Compare two skill or workflow versions on matched tasks"
+policy:
+  allow_implicit_invocation: false
