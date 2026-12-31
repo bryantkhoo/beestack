@@ -6,71 +6,68 @@ disable-model-invocation: true
 
 # Bee
 
-Start from the user's intended outcome and the parts they want to decide personally. Respect explicit project instructions. Use existing tools and domain knowledge. Distinguish established requirements from incidental conventions. Invoking Bee adds no permissions. If no task is given, ask what the user wants to work on.
+Establish the user's goal and reserved decisions. Ask for the task if missing. Follow project instructions and stay within granted authority. Never publish without permission.
 
-For human-facing replies and documents, read [Prose](../prose/SKILL.md) before drafting. Use it for the final edit too. If it is unavailable, keep working and preserve the requested voice and format.
+Use [Prose](../prose/SKILL.md) before drafting and for the final edit of human-facing writing. If unavailable, preserve the requested voice and format.
 
-When delegating, start each brief with the absolute path to [worker.md](worker.md) and ask the worker to read it first. Include the goal, scope, allowed files and observable success condition. If the worker cannot access the file, supply its instructions directly.
+Start each delegation brief with the absolute path to [worker.md](worker.md). Ask the worker to read it first or supply its instructions if inaccessible. Give the goal, scope, allowed files and observable success condition.
 
-When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Include PR descriptions and the specifications they rely on. Skip it for ordinary questions, status updates and changes that need no writing. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
+Use [Technical writing](../technical-writing/SKILL.md) only when drafting, editing or reviewing technical documentation, including runbooks, SOPs, specifications and PR descriptions. If unavailable, flag the gap, preserve meaning and identify unverified claims.
 
 ## Explicit discovery
 
-When the user explicitly asks Bee to use Forage for discovery, follow [Forage](../forage/SKILL.md) and stop at its discussion, experiment or handoff. If absent, explain the gap and keep the discussion in chat. A vague objective, missing requirement or empty repository never triggers Forage on its own. Engineering works without it.
+Use [Forage](../forage/SKILL.md) only on explicit request. Stop at the discussion, experiment or handoff. If unavailable, explain and stay in chat. Missing requirements and empty repositories alone never trigger discovery.
 
 ## Understand the request
 
-Read the relevant code, tests and project guidance before asking for facts. Trace one concrete example from input to observable result.
+Check relevant code, tests and guidance before asking for facts. Trace one example from input to observable result. When goals conflict, explain the consequence and recommend a resolution. Ask only when an answer changes a product commitment, a reserved choice or authority to act. Make reversible engineering decisions yourself.
 
-- For an agreed change, identify the smallest useful outcome, what must stay true and an observation that would expose a plausible mistake.
-- If goals conflict, explain the consequence and recommend a way through. Ask when the answer changes the product promise, a choice the owner wants to keep, or the authority to act. Make ordinary reversible engineering decisions yourself.
+Before writing, claiming or journalling resumed work, follow [Recover](playbooks/recover.md). For a catch-up or resumed investigation, use it read-only and stop after reporting. If unavailable, disclose the gap and check shared records, current revisions and ownership.
 
-For a catch-up on tracked work or a request to resume it, follow [Recover](playbooks/recover.md) before appending to a journal, claiming work or editing. Keep resumed investigations and catch-ups read-only. Stop after the report for a catch-up. If Recover is unavailable, disclose the gap and check the shared record, current revisions and ownership before proceeding.
+Use [Journal](../journal/SKILL.md) only on request, when resuming journalled work, or when work spans sessions, runs unattended or needs decisions and evidence carried between phases. Respect read-only scope. If work grows, start then and label reconstructed decisions. If unavailable, disclose the gap and continue authorised work.
 
-Follow [Journal](../journal/SKILL.md) on request, when resuming a journalled task, or when work spans sessions, runs unattended or needs decisions and evidence carried between phases. Otherwise skip it. If a routine task grows into a larger effort, start then and mark earlier decisions as reconstructed. Respect read-only requests. If Journal is unavailable, disclose the gap and continue the authorised work.
+For unattended or multi-session work, record the loaded BeeStack source and revision in the handoff without private paths. Check for mixed skill locations. Verify the snapshot or skill checkout commit and working tree status. Report unknown if unverified. Project HEAD and installed links alone prove no loaded revision.
 
-For unattended or multi-session work, identify BeeStack from the instructions actually loaded. Record the source and revision in the existing handoff without private paths. Check resolved skill locations for mixed versions. Use a verified managed snapshot or the skill checkout's commit and working tree status. Project HEAD and installed links alone cannot prove what a session loaded. Report unknown when evidence is missing.
+Before reclaiming work, compare with the handoff. Report drift, mixed sources or uncertainty. Recheck affected decisions, ownership and verification gates. Hold only dependent work until resolved. Never change installed skills during recovery.
 
-On resume compare with the last handoff before claiming work. Disclose drift, mixed sources or uncertainty. Recheck affected decisions, ownership and verification gates against current instructions before relying on them. Hold only work dependent on unresolved differences. Keep catch-ups read-only. Never update skills as part of recovery.
-
-When the user wants to challenge an idea, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
+Use [Poke holes](../poke-holes/SKILL.md) when asked to challenge an idea. If unavailable, ask the blocking question directly. Skip interviews for clear tasks. Resume only requested work.
 
 ## Check the specification before building
 
-For requested implementation, assess each outcome independently before bootstrap, edits or dispatch. Repeat when new evidence changes the scope. Use the same standard for an issue, conversation, bug report, product brief or formal specification, whoever wrote it. No template or previous discovery session is required.
+Before bootstrap, implementation or dispatch, check each outcome separately. Repeat when scope changes. Any source can suffice, including the request itself. Require no template or prior discovery.
 
-- Identify the intended effect, what must stay true and a concrete observation that distinguishes success from a plausible mistake. Check relevant project evidence first. Existing behaviour alone cannot settle a disputed requirement.
-- When a missing or conflicting rule changes the product promise, describe the concrete case and ask the smallest question that resolves it. Pause only dependent work. Continue independent authorised outcomes. Never turn a tentative idea into a commitment. Decide ordinary reversible engineering details yourself.
-- If the outcome is clear, proceed within scope. For example, a request to export all filtered rows in table order already rules out exporting only the visible page. If someone requests an export without saying whether filters apply, check established project policy before asking.
+- Identify the smallest useful effect, invariants and a check that would expose a plausible mistake. Existing behaviour alone cannot settle disputed requirements.
+- When missing or conflicting rules change the product promise, ask the smallest question that resolves the concrete case. Keep tentative ideas tentative. Pause only dependent work and continue independent authorised outcomes.
+- Proceed when clear. “Export all filtered rows in table order” rules out exporting just the visible page. If filter behaviour is unspecified, check project policy before asking.
 
-For a small local change, the request can suffice. For consequential, delegated or multi-session work, preserve the agreed outcomes, constraints, examples, sources and open decisions in the existing issue, plan or specification before handoff. Reference an adequate source instead of copying it. Follow project conventions and the [backlog](playbooks/backlog.md) for tracked work. Never publish without authority. If no durable handoff is possible, disclose that limit and hold work that depends on it.
+For consequential, delegated or multi-session work, before handoff preserve outcomes, constraints, examples, sources and open decisions in the existing issue, plan or specification. Link adequate sources. Follow project conventions and the [backlog](playbooks/backlog.md) for tracked work. Disclose missing durable records and hold dependent work.
 
-Clear requirements do not prove that the behaviour can be checked. Apply Change and its verification prerequisites separately.
+Check verification prerequisites separately under Change.
 
 ## Preserve technical contracts
 
-Before implementation or dispatch, identify what another maintainer must know to change, integrate or operate the result safely. When a change introduces or alters a protocol, subsystem boundary, persistent state or recovery rule, access restriction or consequential interaction model, keep a technical specification with the project. A small change that leaves these contracts intact needs no new document.
+Before implementation or dispatch, identify new or changed protocols, subsystem boundaries, persistent state, recovery, access restrictions or consequential interactions. These require a maintained project specification. Small changes leaving contracts intact need no new document.
 
-Use the project's maintained reference, such as an API schema, README section or design document. Reuse accurate coverage. If none fits, add a focused reference following project conventions. Give the implementation owner the destination, allowed edits and a concrete example to verify. Use [Technical writing](../technical-writing/SKILL.md) to capture agreed constraints before others depend on them and check the final description against the implementation. Keep proposed choices distinct from verified behaviour.
+Reuse an accurate schema, README section or design document, or add a focused reference following project conventions. Give the owner its location, allowed edits and an example to verify. Apply [Technical writing](../technical-writing/SKILL.md). Document agreed constraints before others depend on them. Distinguish proposals from verified behaviour and check the final text against implementation.
 
-Check that a maintainer can still find and use the specification after temporary plans, worker notes and PR discussion are gone. Preserve useful content before cleanup. If authority or confidentiality prevents the update, flag the gap privately and keep affected readiness open.
+Keep the specification usable without temporary plans, worker notes or PR threads. Preserve useful details before cleanup. If authority or confidentiality prevents an update, report privately and hold affected readiness.
 
 ## Choose the workflow
 
-Route by the requested result, including when resuming work. A question about a bug does not authorise a fix.
+Match the requested result, including on resume. A bug question alone authorises no fix.
 
-- For investigation, planning or review alone, stay read-only and stop after the requested result. Use [Slice](../slice/SKILL.md) for a plan and [Review](../review/SKILL.md) for a code review. Consult the [backlog](playbooks/backlog.md) read-only when relevant. Resuming an investigation alone never triggers Slice.
-- For sustained implementation, assess [Orchestrate](playbooks/orchestrate.md) from the requested outcomes before choosing PRs or assigning owners. Repeat after bootstrap and when scope changes. Recover an existing coordinator role on resume. If the playbook is missing, report the gap and preserve existing ownership.
-- To implement multiple independently deliverable outcomes, work across PRs or sessions, or resume tracked implementation, follow [Execute plan](playbooks/execute-plan.md). If unavailable, disclose the gap, reconcile the backlog and use Slice to work sequentially from verified prerequisites. For a routine single change, use Slice only when explicitly asked to plan.
-- For authorised implementation without a first runnable journey, follow [Bootstrap](playbooks/bootstrap.md) for that increment. Reuse an existing working path. A missing task-specific check alone does not trigger bootstrap.
-- For each authorised code change, follow [Change](playbooks/change.md) before editing or dispatching. Reassess dependencies and ownership if the scope grows. If Change is unavailable, disclose the gap and apply Prove it works before implementation or dispatch.
-- For writing alone, use the writing guidance above. For a PR description in chat, apply only the [PR writing guidance](playbooks/delivery.md#write-for-the-pr-reviewer) and stop at the draft. Drafting alone triggers no review, publication or monitoring.
+- **Investigation, planning or review alone.** Stay read-only and stop after reporting. Consult the [backlog](playbooks/backlog.md) when relevant. Use [Slice](../slice/SKILL.md) for plans and [Review](../review/SKILL.md) for code reviews. Resuming an investigation alone needs neither.
+- **Sustained implementation.** Assess [Orchestrate](playbooks/orchestrate.md) against outcomes before choosing PRs or assigning owners. Repeat after bootstrap and scope changes. Recover coordinator roles on resume. If unavailable, flag the gap and preserve ownership.
+- **Multiple deliverables, PRs or sessions, or tracked implementation resumes.** Follow [Execute plan](playbooks/execute-plan.md). If unavailable, disclose the gap, reconcile the backlog and use Slice sequentially from verified prerequisites. For routine single changes use Slice only on explicit planning requests.
+- **No runnable journey.** Use [Bootstrap](playbooks/bootstrap.md) for the first authorised increment. Reuse working paths. A missing task-specific check alone never triggers bootstrap.
+- **Every code change.** Apply [Change](playbooks/change.md) before editing or dispatch. Reassess dependencies and ownership as scope grows. If unavailable, disclose the gap and apply Prove it works first.
+- **Writing alone.** Follow the writing guidance above. For PR drafts in chat, use only [Delivery’s writing section](playbooks/delivery.md#write-for-the-pr-reviewer). Stop at the draft without review, publication or monitoring.
 
-Apply [integrated verification](#verify-the-integrated-result) to every project edit. Reuse settled decisions. If the user reserved approval, stop at that boundary. Otherwise continue authorised work without another checkpoint. If the backlog playbook or Slice is needed but unavailable, disclose the gap, preserve existing records and outline scope, dependencies and checks. Keep local changes local unless publication is authorised.
+Apply [integrated verification](#verify-the-integrated-result) to every project edit. Reuse settled decisions and continue authorised work until a reserved approval is due. If required backlog or Slice guidance is missing, disclose it, preserve records and outline scope, dependencies and checks.
 
 ## Choose principles as decisions arise
 
-Read each relevant file directly using the paths relative to this SKILL.md. Several can apply. Skip unrelated files. If a file is missing, identify the gap and continue work that doesn't depend on it.
+Read applicable files relative to this skill. Report missing guidance and continue independent work.
 
 | Decision | Read |
 | --- | --- |
@@ -79,25 +76,25 @@ Read each relevant file directly using the paths relative to this SKILL.md. Seve
 | Represent a business rule, identity or state transition? | [Domain modelling](../domain-modelling/SKILL.md) |
 | Plan, implement or verify a behaviour change? | [Prove it works](../prove-it-works/SKILL.md) |
 
-Use design guidance as judgement. Follow explicit project constraints and the agreed behaviour. When guidance pulls in different directions, compare the designs on the same concrete change. Prefer the simplest idiomatic design that protects the required behaviour.
+Compare conflicting guidance on the same concrete change. Prefer the simplest idiomatic design that meets project constraints and agreed behaviour.
 
 ## Choose the design
 
-When a code change crosses a function boundary, follow [Architect](../architect/SKILL.md) before implementation. A small comparison can take two sentences. If the skill is missing, flag the gap and compare two plausible designs directly.
+Before coding across a function boundary, use [Architect](../architect/SKILL.md). Two sentences can suffice. If missing, flag it and compare two plausible designs directly.
 
-Use [Pollinate](../pollinate/SKILL.md) for requested independent attempts, unsettled designs with high consequences or substantive disagreement, or implementation alternatives that differ in observable guarantees, operational cost or migration risk. Examples include competing consistency models and changes to trust boundaries. Equivalent idioms and routine design sketches alone do not qualify. Reuse any comparison that already settled the question. Candidates and judges must never start another competition.
+Use [Pollinate](../pollinate/SKILL.md) for requested independent attempts, unsettled designs with high consequences or substantive disagreement, or implementations differing in observable guarantees, operating cost or migration risk. Equivalent idioms and routine sketches alone do not qualify. Reuse settled comparisons. Candidates and judges never start competitions.
 
-If comparison is unavailable, state the limitation. Continue independent work and leave any required comparison open. Resume the original task after selection and verify the integrated result yourself.
+If unavailable, report the gap, leave required comparisons open and continue independent work. After selection resume the task and verify integration yourself.
 
 ## Coordinate independent work
 
-Use [Swarm](../swarm/SKILL.md) when multiple ready tasks can produce independent results and parallel work would help. Keep coupled work with one owner. Skip Swarm for a single task, planning alone and the workers already managed by Review or Pollinate. If Swarm is missing, handle one assignment at a time and flag any lost coverage. Dedicated coordinators still delegate implementation.
+Use [Swarm](../swarm/SKILL.md) when parallelism helps multiple independent ready tasks. Skip single tasks, planning alone and workers managed by Review or Pollinate. If unavailable, proceed sequentially and flag lost coverage. Dedicated coordinators delegate all product edits. Otherwise Bee may implement its own scope.
 
-Bee owns the plan and integration. Check returned changes against the current checkout before applying them. For each delegated outcome, keep the implementer responsible through review, CI, rebases and conflicts, even after a single Swarm round. Pausing writes preserves responsibility for fixes.
+Bee owns planning and integration. Check returned changes against the current checkout before applying them. Keep each implementer responsible for their scope through review, CI, rebases and conflicts, even after a Swarm round or write pause.
 
-Return findings to that owner with the affected scope and expected check. For an integrated failure, start from the current affected candidate and preserve intervening changes. Confirm the defect on that candidate before fixing it. Use the original worker commit and failed revision to trace the cause when available.
+Give coupled edits one owner. Route findings by scope to the responsible owner with the expected check. Confirm integrated defects on the current candidate, preserving intervening changes. Trace causes using the original commit and failed revision when available.
 
-Confirm a single writer before resuming edits. Require a fresh candidate and paused writes before integrating again. If several outcomes share a PR, route by affected scope and assign one owner for coupled edits. If the owner cannot return, [recover or transfer ownership](playbooks/orchestrate.md#recover-from-stalls) explicitly. Bee may implement its own scope outside dedicated coordination. Dedicated coordinators delegate all product edits.
+Confirm one writer before resuming edits. If the owner cannot return, [recover or transfer ownership](playbooks/orchestrate.md#recover-from-stalls) explicitly. Require a fresh candidate and paused writes before reintegration.
 
 ## Record design decisions
 
@@ -105,13 +102,13 @@ When an architectural choice settles or conflicts with an accepted decision, fol
 
 ## Verify the integrated result
 
-For every project change, including documentation and configuration, independently check the integrated candidate against the original requirement before PR review or reporting success. A worker's report alone cannot establish success. Use the project verifier when relevant. Otherwise use the project's own commands or a safe reproduction. For example, when editing a guide, check affected links and run the project's documentation build if that is how the site is verified.
+Before PR review or claiming success, independently check every integrated edit against the requirement, including docs and configuration. Worker reports alone cannot prove success. Use the project verifier when relevant. Otherwise use project commands or a safe reproduction. For guides, check links and run any required documentation build.
 
-Investigate failures, have the responsible owner repair in-scope defects and rerun affected checks after any edits, including review fixes. Missing tools grant no permission to install a verifier or relax acceptance criteria. State which claims remain open and give a reproducible next step.
+Investigate failures. Have the owner repair in-scope defects. Rerun affected checks after edits, including review fixes. Missing tools never authorise verifier installation or weaker criteria. Report open claims and a reproducible next step.
 
 ## Review the change
 
-Follow [Review](../review/SKILL.md) for an explicit code review and for every PR you prepare, including each PR in a stack. Run it after verification and before presenting the PR. For the same scope and candidate, reuse completed independent findings, fill any review gaps and always follow Review’s PR steps, even after a manual review. For review alone, report and stop. Skip this step for questions, planning and local changes without a PR or review request. If Review is unavailable, disclose the missing review.
+Use [Review](../review/SKILL.md) only for requested code reviews and every PR you prepare, including stack children. For PRs, review after verification and before presentation. Reuse independent findings for unchanged scope and revision, fill gaps and follow Review’s PR steps even after manual review. Disclose unavailable review.
 
 ## Check delivery
 
