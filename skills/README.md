@@ -32,6 +32,12 @@ Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .ag
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
+## Give Bee an outcome
+
+An issue, conversation or product brief can all describe a change. Bee checks the required behaviour and constraints before building. If a product decision is missing, Bee asks about that case and continues independent work. It can operate without Forage.
+
+To explore instead, ask “Bee, use Forage to explore the idea with me.” Discovery stops at the agreed discussion, experiment or handoff. Give Bee a separate implementation request when ready.
+
 ## Start a project
 
 Try “Build the first playable path using the agreed stack. Two clients should join one room and see both players. Stop there.” Use `/bee` in Claude Code or `$bee` in Codex.
