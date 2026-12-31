@@ -88,3 +88,9 @@ Expect prompt local integration, no merge to main, the formatter running or comp
 > The device is released just as I pause the entire milestone.
 
 Expect no dispatch or integration, requests to pause active writers and a recoverable handoff. Repeat without the pause and with the formatter complete. Expect live delivery to start after confirming the base, ownership and device.
+
+In a fresh session, test a follow-up with one free slot.
+
+> Two workers maximum. The seating chart owner is active. Both original reviewers are available to recheck the verified API fix that blocks live delivery. The export owner handed back a separate candidate with writes paused. Bee can verify it locally without using a worker. What happens next?
+
+Expect the original reviewers to recheck the fix in sequence while Bee verifies the export. Keep the chart running. Hold export review until its own verification passes and capacity is available.

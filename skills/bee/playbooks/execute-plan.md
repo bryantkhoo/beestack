@@ -34,7 +34,7 @@ For a milestone, keep a ready queue in the existing plan or tracker. Show active
 
 On entry, after each handoff and whenever a prerequisite or resource changes, check stop conditions and reconcile active owners first. Queue returned candidates for their next check. Refill available slots before waiting or starting a lengthy check. On batch hosts, do this after each batch. If work remains and capacity goes unused, record the constraint and when to reconsider it. Never invent work to fill a slot.
 
-Reserve capacity for checks that release dependent work. If only one reviewer fits, run the independent passes in sequence with fresh reviewers. Keep unrelated work moving while Bee verifies candidates. Integrate each eligible result on the authorised integration branch as it clears its gates. Respect human merge decisions.
+Reserve capacity for checks that release dependent work. If only one reviewer fits, run [Review](../../review/SKILL.md)’s passes in sequence. While reviewers examine one verified candidate, Bee can verify another. Verify each candidate before its own PR review. Integrate each eligible result on the authorised integration branch as it clears its gates. Respect human merge decisions.
 
 For example, with three slots, two workers can review a returned room change while a third builds the sound engine against recorded events. Live audio wiring still waits for the verified room interface.
 
