@@ -18,7 +18,7 @@ For each PR description, even a draft in chat or a child in a stack, follow [Tec
 
 - Link the specific issue or requirement and the maintained technical specification where applicable. Name the tracked outcome and parent PRs. Explain what changes against the immediate base, what stays outside scope and one acceptance example. If reviewers cannot access the requirement, include a self-contained summary.
 - Trace a concrete case through the implementation and tests. Explain the consequential choice and relevant failure behaviour. For documentation alone, explain the changed guidance and its consequences.
-- Give a reproducible check, the result on the tested revision, significant review findings and remaining gaps. For visual changes, identify the state and revision each preview shows.
+- Link or include [repeatable evidence](../../prove-it-works/SKILL.md#preserve-evidence-before-cleanup) for consequential claims. Give the check and result on the tested revision, significant review findings and remaining gaps. For visual changes, identify the state and revision each preview shows.
 
 Check the draft against the available diff and identify any missing evidence. Only after authorised publication, read back the published description against the current diff. Pin repository file links to the relevant revision and confirm each target exists. Give a path and heading when a URL cannot be verified. Explain how to generate local evidence when no shared copy exists. Correct stale details within scope or provide a local draft and disclose the gap.
 

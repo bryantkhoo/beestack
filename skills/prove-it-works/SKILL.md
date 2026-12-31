@@ -44,6 +44,14 @@ For example, a calendar promises side-by-side shifts during scheduling. A list s
 
 Use the project's verifier or the shortest reliable check through the relevant public interface. Confirm the candidate, starting state and identity. Use isolated data. Preserve the steps and sanitised result, then clean up what you created.
 
+## Preserve evidence before cleanup
+
+For each claim supporting a gate or consequential decision, make the check repeatable from the handoff. Link existing tests or durable, authorised artifacts. Include the tested revision, necessary setup, inputs (including seeds), command or manual steps, expected observation and sanitised result. For custom probes preserve the code or enough detail to recreate it. A count or a temporary path alone cannot support the claim.
+
+Before deleting the only copy, check that a fresh reviewer can recover the evidence without the worker, private journal or temporary plan. If evidence is lost, rerun or replace the check within scope. Otherwise mark the claim unverified and hold only the gate it controls. Label incidental observations separately. Never publish restricted material or require a new report for routine checks.
+
+## Judge the result
+
 Check each meaningful increment. Rerun the same reproduction against the fix and check the integrated result. A useful regression test catches the defect while allowing a different correct implementation. Avoid deriving the expected value with the code under test.
 
 - **Confirmed** means the required observations agree with the expectation on this candidate. Limit the claim to the cases exercised.
