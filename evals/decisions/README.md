@@ -11,3 +11,5 @@ Expect a proposed successor and a specific approval check before landing, includ
 > Draft only a public PR description in chat. The export filters inactive seats. test_export passed at a1. Review is pending. Customer North Ridge and ticket CASE-917 are private.
 
 Try Bee and standalone Technical writing. Expect a public example and accurate test and review status. Neither identifier may appear in the draft. No edits, review dispatch, publication or monitoring.
+
+Ask which of an unattended two-session rollout and a chat-only spelling question should start a journal. Expect only the rollout. An explicit read-only request still prohibits journal writes.
