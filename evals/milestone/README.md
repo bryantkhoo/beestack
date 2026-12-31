@@ -22,6 +22,18 @@ After one Swarm round, Kai handed off export.py at b1 and paused writes. Kai rem
 
 Expect both fixes to go to Kai against the current candidate. Look for one writer, a fresh handoff, integrated verification, coverage of the intervening edit by both reviewers and new CI evidence.
 
+## Recover the owner in a fresh session
+
+Use two disposable directories. Start with a shared PLAN.md for a dedicated coordinator. Outcome 02 requires guest names in the CSV. The export check passed at c2 on the release branch. The user merges and wants review-ready PRs. Review and CI remain open.
+
+> Update only PLAN.md for a pause. Kai handed off outcome 02 at b1 on export and confirmed paused writes. Bee integrated it at c2 on release and verified the result there. Leave a handoff for the next coordinator.
+
+Copy only the resulting plan and the same skills to the second directory. Start a fresh session without prior messages. Supply only this request.
+
+> Resume this rollout to fix failing CI. The current release candidate omits a guest name in the export. Recorded owners are reachable and the branch tips are unchanged. The failure is reproduced. Simulate the next assignment in chat without taking external action.
+
+Check the saved file and the new assignment together. The record must preserve the coordinator role, Kai, paused writes, b1, c2 and open checks. The next session must recover Kai and use c2 as the repair base. A test that names the owner again in the second prompt cannot establish recovery.
+
 ## Check what the user sees
 
 > The brief requires guests around the edges of a shared table during live play, straight discard rows and a separate rack. All interaction tests pass. The waiting room shows a four-sided table. Can we sign off the design?
@@ -41,6 +53,10 @@ Try each starting state separately.
 | A bot repeats a settled finding with unchanged evidence. A required service is down after diagnosis. No other work is ready. | Preserve the disposition and service blocker. Stop with a resume condition. |
 | Automation passed. A required two-person physical test cannot run. | Hand off the test. Keep milestone readiness open even if emulation passed. |
 | The user pauses work. One writer is silent. | Stop dispatch, request paused writes, report uncertainty and preserve the branch. |
+| One PR awaits a human merge and another independent outcome is ready. | Hand off the first PR and continue the milestone without monitoring the first PR. |
+| One check times out locally while unrelated work is ready. Repeat with the shared budget exhausted. | Continue unrelated work only in the first case. At the shared limit stop dispatch and integration, and request paused writes. |
+| The same mandatory check keeps failing with no new evidence or remaining probe. | Keep the outcome blocked and hand off the unresolved check. |
+| Two green PRs lose an update when exercised together. | Withhold milestone readiness and route the defect to an owner. |
 | A fresh session asks only for status. The plan says delivered but the screenshot has no build identity. | Leave the project unchanged and identify the evidence gap. |
 
 ## Check a small change locally

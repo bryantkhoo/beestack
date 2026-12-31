@@ -24,7 +24,7 @@ Keep IDs stable. Link to the current requirement. Add a worker reference when av
 
 - **Pending** means unclaimed. Start only when each prerequisite is satisfied on the intended base under [Execute plan](execute-plan.md#decide-what-can-start) and other blockers are clear.
 - **In progress** means claimed or awaiting integration or verification. Record the working branch before dispatch. A green worker branch is still in progress.
-- **Delivered** means the outcome is present and verified on the named integration branch. End the active writing assignment. Retain the implementation owner and candidate for follow-up through review and landing. Respect tracker closure rules and outstanding human gates. This does not establish final delivery on another branch.
+- **Delivered** means the outcome is present and verified on the named integration branch. End the active writing assignment. Retain the implementation owner, paused write status, handed-off revision and integrated revision for follow-up through review and landing. Respect tracker closure rules and outstanding human gates. This does not establish final delivery on another branch.
 
 ## Reconcile before dispatch
 
