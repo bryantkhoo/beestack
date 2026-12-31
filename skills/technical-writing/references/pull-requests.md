@@ -18,7 +18,7 @@ Trace one example through the responsible component and its test. Show the obser
 
 For a visual change, embed a representative, audience-cleared preview in the PR body when the host supports it. Use descriptive alt text. Link directly to additional states or recordings. If embedding is unavailable, link the artifact itself. A README link alone makes reviewers hunt for the preview.
 
-Identify the state, viewport and build shown, what to look for and any simulation. If only local evidence exists, give exact reproduction steps and the expected view. Never publish assets without permission or present local paths as shared links. State which interactions need human review.
+Identify the state, viewport and build shown, what to look for and any simulation. If the viewport is unknown, say so. Image dimensions alone cannot establish it. If only local evidence exists, give exact reproduction steps and the expected view. Never publish assets without permission or present local paths as shared links. State which interactions need human review.
 
 ## Verification
 
