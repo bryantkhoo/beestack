@@ -12,7 +12,7 @@ For human-facing replies and documents, read [Prose](../prose/SKILL.md) before d
 
 When delegating, start each brief with the absolute path to [worker.md](worker.md) and ask the worker to read it first. Include the goal, scope, allowed files and observable success condition. If the worker cannot access the file, supply its instructions directly.
 
-When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Skip it for ordinary questions, code-only tasks and status updates. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
+When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Include PR descriptions and the specifications they rely on. Skip it for ordinary questions, status updates and changes that need no writing. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
 
 ## Explicit discovery
 
@@ -42,6 +42,14 @@ For requested implementation, assess each outcome independently before bootstrap
 For a small local change, the request can suffice. For consequential, delegated or multi-session work, preserve the agreed outcomes, constraints, examples, sources and open decisions in the existing issue, plan or specification before handoff. Reference an adequate source instead of copying it. Follow project conventions and the [backlog](playbooks/backlog.md) for tracked work. Never publish without authority. If no durable handoff is possible, disclose that limit and hold work that depends on it.
 
 Clear requirements do not prove that the behaviour can be checked. Apply Change and its verification prerequisites separately.
+
+## Preserve technical contracts
+
+Before implementation or dispatch, identify what another maintainer must know to change, integrate or operate the result safely. When a change introduces or alters a protocol, subsystem boundary, persistent state or recovery rule, access restriction or consequential interaction model, keep a technical specification with the project. A small change that leaves these contracts intact needs no new document.
+
+Use the project's maintained reference, such as an API schema, README section or design document. Reuse accurate coverage. If none fits, add a focused reference following project conventions. Give the implementation owner the destination, allowed edits and a concrete example to verify. Use [Technical writing](../technical-writing/SKILL.md) to capture agreed constraints before others depend on them and check the final description against the implementation. Keep proposed choices distinct from verified behaviour.
+
+Check that a maintainer can still find and use the specification after temporary plans, worker notes and PR discussion are gone. Preserve useful content before cleanup. If authority or confidentiality prevents the update, flag the gap privately and keep affected readiness open.
 
 ## Choose the workflow
 

@@ -11,6 +11,12 @@ Choose the structure by what the reader came to do. A page can serve a second pu
 
 Use the project's spelling for APIs, flags and UI labels. Keep sample inputs consistent with the outputs. Check examples against the relevant version using the project's own tools where safe. Distinguish illustrative output from an observed result.
 
+## Technical specifications
+
+Start with the guarantee a caller or maintainer relies on. Trace one input or user action through the responsible component to an observable result. Include the boundaries that change the outcome, such as access rules, ordering, units, retry behaviour, failure recovery or compatibility with stored data. For an interaction, describe the required states and what must remain visible or reachable.
+
+Use the authoritative schema for field definitions and explain guarantees it cannot express. Link a reproducible example or test that distinguishes the guarantee from a plausible failure. Keep examples safe for the intended audience. Verify the example on the target revision and flag any gaps.
+
 ## Example
 
 Suppose an order lookup by request key shows the order ID and completion time. For ten minutes after completion, a retry with the same key and payload returns the original receipt.

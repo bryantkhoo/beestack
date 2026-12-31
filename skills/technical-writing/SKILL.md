@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Read [Prose](../prose/SKILL.md) before drafting and use it for the final edit. Identify the reader, what they need to do or understand, and the version or environment the document covers. Follow the project's terminology and conventions.
 
-Read the matching reference for each document. Also read the runbook reference if a guide covers incident response or changes to a live system. A local, read-only example needs only the documentation reference. If a required file is unavailable, disclose the gap and continue with the available guidance.
+Read the matching reference for each document. For a technical specification, use both [Specifications](references/specifications.md) for the agreed behaviour and [Technical specifications](references/documentation.md#technical-specifications) for the maintained contract and its verification. Also read the runbook reference if a guide covers incident response or changes to a live system. A local, read-only example needs only the documentation reference. If a required file is unavailable, disclose the gap and continue with the available guidance.
 
 Adapt the suggested structure to the task. Keep useful existing sections and omit empty ones.
 
