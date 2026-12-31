@@ -29,6 +29,10 @@ For a catch-up on tracked work or a request to resume it, follow [Recover](playb
 
 Follow [Journal](../journal/SKILL.md) on request, when resuming a journalled task, or when work spans sessions, runs unattended or needs decisions and evidence carried between phases. Otherwise skip it. If a routine task grows into a larger effort, start then and mark earlier decisions as reconstructed. Respect read-only requests. If Journal is unavailable, disclose the gap and continue the authorised work.
 
+For unattended or multi-session work, identify BeeStack from the instructions actually loaded. Record the source and revision in the existing handoff without private paths. Check resolved skill locations for mixed versions. Use a verified managed snapshot or the skill checkout's commit and working tree status. Project HEAD and installed links alone cannot prove what a session loaded. Report unknown when evidence is missing.
+
+On resume compare with the last handoff before claiming work. Disclose drift, mixed sources or uncertainty. Recheck affected decisions, ownership and verification gates against current instructions before relying on them. Hold only work dependent on unresolved differences. Keep catch-ups read-only. Never update skills as part of recovery.
+
 When the user wants to challenge an idea, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
 
 ## Check the specification before building

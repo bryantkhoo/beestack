@@ -7,28 +7,35 @@ Choose a task in a project you can run locally. Start with a question if you wan
 | `/bee Why does a repeat request create two loans?` | `$bee Why does a repeat request create two loans?` |
 | `/bee Fix duplicate loans and verify the stored result.` | `$bee Fix duplicate loans and verify the stored result.` |
 
-This installs all skills in the checkout except the separate verifier generator. Run it from the project root in a POSIX shell. Set `BEESTACK` to the absolute path of this checkout. Keep machine-specific links out of version control.
+## Pin and check a release
+
+Use Git and Python 3.10+ on a POSIX system. From a trusted BeeStack checkout, set `ROOT` to an existing project directory or your home directory. Choose `codex`, `claude` or `both`. Use one installer at a time. Keep the local `.beestack` cache and machine-specific skill links out of version control.
 
 ```sh
-install_bee_skills() (
-  set -eu
-  : "${BEESTACK:?Set BEESTACK to the absolute checkout path}"
-  test -f "$BEESTACK/skills/bee/SKILL.md" || exit 1
-  mkdir -p "$1"
-  for entry in "$BEESTACK"/skills/*/SKILL.md; do
-    folder=${entry%/*}
-    skill=${folder##*/}
-    [ "$skill" = create-verifier ] && continue
-    if test -e "$1/$skill" || test -L "$1/$skill"; then
-      echo "Existing entry left untouched: $1/$skill" >&2
-      continue
-    fi
-    ln -s "$folder" "$1/$skill"
-  done
-)
+ROOT=/absolute/path/to/project
+python3 beestack.py install --root "$ROOT" --host both
+python3 beestack.py doctor --root "$ROOT" --host both
 ```
 
-Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .agents/skills` for Codex, or both. Check any existing entries for name collisions before use. You can also copy the same folders side by side. Start a fresh session.
+This installs the committed skills at HEAD except the separate verifier generator. Local edits stay out. Each host links through its own pointer to a snapshot under `.beestack/<commit>/skills`. Codex uses `.agents/skills` and Claude Code uses `.claude/skills`. Leave the snapshot unchanged. Keep earlier snapshots for rollback.
+
+To check for drift against main, fetch first. Doctor reads local Git data and the selected root only. It exits nonzero for a different revision, missing dependency, changed snapshot or unexpected link. Inspect any other scopes separately.
+
+```sh
+git fetch origin
+python3 beestack.py doctor --root "$ROOT" --host both --ref origin/main
+```
+
+If the revision is the only difference and you want it, run the following. Use an earlier compatible commit in both commands to roll back.
+
+```sh
+python3 beestack.py update --root "$ROOT" --host both --ref origin/main
+python3 beestack.py doctor --root "$ROOT" --host both --ref origin/main
+```
+
+Update also creates missing links. It switches one host at a time. After interruption, run doctor and repeat the update. For collisions, inspect the reported paths. Back up only confirmed old BeeStack entries outside the skill directories before retrying. Leave unrelated skills alone. If a snapshot was modified, preserve the damaged directory outside the cache before reinstalling that revision.
+
+Start a fresh host session after changes. Confirm the Bee path and revision there. Doctor cannot establish which instructions a running session loaded. For a manual installation, keep all sibling skill folders together and check their resolved checkout, commit and local changes yourself.
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
