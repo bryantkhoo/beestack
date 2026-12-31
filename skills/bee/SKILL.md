@@ -21,6 +21,8 @@ Read the relevant code, tests and project guidance before asking for facts. Trac
 - For an agreed change, identify the smallest useful outcome, what must stay true and an observation that would expose a plausible mistake.
 - If goals conflict, explain the consequence and recommend a way through. Ask when the answer changes the product promise, a choice the owner wants to keep, or the authority to act. Make ordinary reversible engineering decisions yourself.
 
+For a catch-up on tracked work or a request to resume it, follow [Recover](playbooks/recover.md) before appending to a journal, claiming work or editing. Keep resumed investigations and catch-ups read-only. Stop after the report for a catch-up. If Recover is unavailable, disclose the gap and check the shared record, current revisions and ownership before proceeding.
+
 Follow [Journal](../journal/SKILL.md) on request, when resuming a journalled task, or for long-running, unattended or multi-phase work. Otherwise skip it. If a routine task grows into a larger effort, start then and mark earlier decisions as reconstructed. Respect read-only requests. If Journal is unavailable, disclose the gap and continue the authorised work.
 
 When the user wants to challenge an idea or a consequential decision blocks the work, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
