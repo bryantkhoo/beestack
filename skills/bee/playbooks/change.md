@@ -8,8 +8,6 @@ Apply [Prove it works](../../prove-it-works/SKILL.md) before implementation or d
 
 Record the specific action and expected effect in the brief. Use the same capability check whether Bee implements directly or delegates.
 
-For example, a two-client join check can support a player name change. Reconnection also needs a way to interrupt a connection and inspect the original seat after rejoining. Establish that capability before delegating the reconnect feature. The feature itself need not already work.
-
 - For a defect with an inexpensive regression test, write or reuse it and confirm it fails for the expected reason before fixing the code.
 - For a refactor, capture the behaviour to preserve through the public interface. For example, check which orders appear in an export and in what order. If the baseline conflicts with the requirement, separate the defect from the refactor.
 
