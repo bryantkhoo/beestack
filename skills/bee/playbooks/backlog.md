@@ -28,9 +28,8 @@ Keep IDs stable. Link to the current requirement. Add a worker reference when av
 
 ## Reconcile before dispatch
 
-On entry or resume, compare the current requirements and backlog with the actual integration revision, working branches, diffs, PR bases and merge state. Use available journal evidence to locate work. A fresh checkout must also work without it. Recheck changed or uncertain claims against the intended behaviour using [Prove it works](../../prove-it-works/SKILL.md).
+On entry, compare requirements, ownership and actual revisions before selecting work. For an existing objective, use [Recover](recover.md) to reconcile outcomes. Reuse a current reconciliation from Bee. Apply the ownership checks below before writing or dispatching.
 
-- Verify work that landed before a status update and credit it without reimplementing it. Reopen a disproved outcome and revisit its dependants. If evidence is missing, leave verification open and withhold dependent work until it is resolved.
 - Check active ownership with the host when available. Age, silence and an absent local branch cannot prove abandonment. Leave active work to its owner. For a confirmed handoff, recover the latest useful changes and verify them before continuing.
 - If ownership is uncertain, preserve the original branch and worker reference. Continue independent work. If recovery is necessary and authorised, use a separate branch and isolated workspace from the last confirmed revision. Record both paths. Check for late work and reconcile before accepting a single result. Never write to the original branch or share mutable resources with a possibly live worker.
 
@@ -40,7 +39,7 @@ Choose a ready outcome within the request. Re-read the shared record before clai
 
 Have Slice expand only the ready work being taken up. Give each worker a self-contained brief with the requirement, relevant context and revision, ownership boundaries, expected behaviour, checks and evidence to return. Review and verify the integrated result before marking delivery.
 
-Update the backlog on ownership, dependency or delivery changes. Check coverage against the spec at milestones, on scope changes and before completion. Split, merge, reorder or retire tasks as evidence changes. Repair references and preserve all promised outcomes. Ask before changing the product promise.
+Update the backlog on ownership, dependency or delivery changes. Before pausing or changing hosts, leave a concise handoff in the existing shared record. Include the objective and stopping point, role, limits, active writers, branch and candidate revisions, verified outcomes, unresolved checks and next action. Link durable sanitised evidence. Identify local-only work that a fresh clone cannot recover. Check coverage against the spec at milestones, on scope changes and before completion. Split, merge, reorder or retire tasks as evidence changes. Repair references and preserve all promised outcomes. Ask before changing the product promise.
 
 Within the authority granted, commit each verified unit. For unattended runs on disposable hosts, save an early recoverable checkpoint and push each completed unit to its authorised working branch before starting the next. Persist backlog updates on the integration branch or tracker. Use durable storage for the journal and evidence. If persistence is unavailable, disclose what would be lost before relying on unattended recovery. On persistent local checkouts follow the project's push cadence. These instructions grant no publishing rights.
 
