@@ -22,6 +22,14 @@ For a bug, reproduce the failure first. For a critical invariant, show the check
 
 When the check is unavailable, establish it within scope or pause the dependent change. Continue independent work. For planning alone, describe the prerequisite and how to confirm it. A request to assess existing work never requires changing it.
 
+## Check visual requirements
+
+When appearance or spatial relationships matter, derive the expected view from the brief or approved reference. Exercise the rendering path before dispatch under the same capability rules above. For a new layout, inspect a representative render early enough to correct it before dependent work builds on it.
+
+Inspect the integrated result at the relevant sizes and states, including a crowded or transitional state where it could fail. Compare each required relationship with what is visible. Record the revision, state, viewport, evidence and discrepancy. A passing interaction test or saved screenshot alone cannot establish appearance.
+
+For example, a calendar promises side-by-side shifts during scheduling. A list sorted by time fails that requirement even if it shows every shift. A correct print preview leaves the editing view unchecked. Keep subjective preferences for human review.
+
 ## Check the result
 
 Use the project's verifier or the shortest reliable check through the relevant public interface. Confirm the candidate, starting state and identity. Use isolated data. Preserve the steps and sanitised result, then clean up what you created.

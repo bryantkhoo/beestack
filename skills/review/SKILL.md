@@ -22,6 +22,8 @@ Start two fresh reviewers in parallel when available. Give each the resolved pat
 
 Trace the requirement through a real caller. Look for missing behaviour, regressions, unintended changes and tests that would pass with a broken implementation. Use [Prove it works](../prove-it-works/SKILL.md). Give a reproduction with expected and actual results or a concrete counterexample traced through the code. Label what you ran. Flag any essential check you could not perform.
 
+For visual requirements, independently inspect the relevant rendered states against the brief using [Prove it works](../prove-it-works/SKILL.md#check-visual-requirements). Identify any mismatch by state and viewport. If a render is missing or stale, report the specific gap. Leave matters of taste to the human reviewer.
+
 ### Engineering
 
 Check the changed boundaries against project rules and relevant principles. Cite the rule and location for a mandatory breach. For a judgement call, trace a real caller or agreed change, show the cost this design imposes and describe a smaller remedy and its tradeoff. Skip speculative extensions, unrelated cleanup and stylistic preferences.
@@ -36,8 +38,8 @@ Check each claim against the candidate. Rerun disputed reproductions where possi
 
 Bee decides what to fix and explains consequential rejections or deferrals. Resolve confirmed in-scope defects, unmet requirements and mandatory rule violations before calling the PR ready. If blocked, name what remains open. For design concerns, weigh the cost of fixing now against deferring and the agreed scope. Keep unrelated work separate.
 
-Give accepted findings to the implementer. Bee verifies the integrated result. After any fix, compare the updated candidate with the last reviewed revision. Account for the entire intervening diff, including unrelated edits. Have both original reviewers apply their briefs to the changed lines and affected behaviour, including callers and adjacent cases. Recheck accepted findings against the updated candidate. For example, a duplicate-loan fix must still allow the first loan. Reuse prior findings for unaffected work. If the design changes materially, rerun both briefs across the affected scope.
+Route each accepted finding to the [responsible implementer](../bee/SKILL.md#coordinate-independent-work), including after integration. Bee verifies the integrated result. After any fix, compare the updated candidate with the last reviewed revision. Account for the entire intervening diff, including unrelated edits. Have both original reviewers apply their briefs to the changed lines and affected behaviour, including callers and adjacent cases. Recheck accepted findings against the updated candidate. For example, a duplicate-loan fix must still allow the first loan. Reuse prior findings for unaffected work. If the design changes materially, rerun both briefs across the affected scope.
 
-Use a fresh independent reviewer for any unavailable reviewer or disclose the gap. If the prior revision cannot be established, review the full candidate. Repeat for subsequent edits. Leave unresolved findings and unreviewed changes open.
+Use a fresh independent reviewer for any unavailable reviewer or disclose the gap. If the prior revision cannot be established, review the full candidate. Repeat for subsequent edits. For recurring findings on the same evidence, apply [the continuation rules](../bee/playbooks/execute-plan.md#decide-whether-to-continue). Leave unresolved findings and unreviewed changes open.
 
 In the PR, state what was reviewed and any gaps. Mention significant fixes with evidence, consequential tradeoffs and open concerns. A clean review needs one line. Keep detail in an existing journal when relevant. Create no separate review log.
