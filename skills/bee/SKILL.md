@@ -14,6 +14,10 @@ When delegating, start each brief with the absolute path to [worker.md](worker.m
 
 When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Skip it for ordinary questions, code-only tasks and status updates. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
 
+## Explicit discovery
+
+When the user explicitly asks Bee to use Forage for discovery, follow [Forage](../forage/SKILL.md) and stop at its discussion, experiment or handoff. If absent, explain the gap and keep the discussion in chat. A vague objective, missing requirement or empty repository never triggers Forage on its own. Engineering works without it.
+
 ## Understand the request
 
 Read the relevant code, tests and project guidance before asking for facts. Trace one concrete example from input to observable result.
@@ -25,7 +29,19 @@ For a catch-up on tracked work or a request to resume it, follow [Recover](playb
 
 Follow [Journal](../journal/SKILL.md) on request, when resuming a journalled task, or for long-running, unattended or multi-phase work. Otherwise skip it. If a routine task grows into a larger effort, start then and mark earlier decisions as reconstructed. Respect read-only requests. If Journal is unavailable, disclose the gap and continue the authorised work.
 
-When the user wants to challenge an idea or a consequential decision blocks the work, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
+When the user wants to challenge an idea, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
+
+## Check the specification before building
+
+For requested implementation, assess each outcome independently before bootstrap, edits or dispatch. Repeat when new evidence changes the scope. Use the same standard for an issue, conversation, bug report, product brief or formal specification, whoever wrote it. No template or previous discovery session is required.
+
+- Identify the intended effect, what must stay true and a concrete observation that distinguishes success from a plausible mistake. Check relevant project evidence first. Existing behaviour alone cannot settle a disputed requirement.
+- When a missing or conflicting rule changes the product promise, describe the concrete case and ask the smallest question that resolves it. Pause only dependent work. Continue independent authorised outcomes. Never turn a tentative idea into a commitment. Decide ordinary reversible engineering details yourself.
+- If the outcome is clear, proceed within scope. For example, a request to export all filtered rows in table order already rules out exporting only the visible page. If someone requests an export without saying whether filters apply, check established project policy before asking.
+
+For a small local change, the request can suffice. For consequential, delegated or multi-session work, preserve the agreed outcomes, constraints, examples, sources and open decisions in the existing issue, plan or specification before handoff. Reference an adequate source instead of copying it. Follow project conventions and the [backlog](playbooks/backlog.md) for tracked work. Never publish without authority. If no durable handoff is possible, disclose that limit and hold work that depends on it.
+
+Clear requirements do not prove that the behaviour can be checked. Apply Change and its verification prerequisites separately.
 
 ## Choose the workflow
 
