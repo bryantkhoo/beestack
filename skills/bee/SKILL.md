@@ -10,6 +10,8 @@ Start from the user's intended outcome and the parts they want to decide persona
 
 For human-facing replies and documents, read [Prose](../prose/SKILL.md) before drafting. Use it for the final edit too. If it is unavailable, keep working and preserve the requested voice and format.
 
+When delegating, start each brief with the absolute path to [worker.md](worker.md) and ask the worker to read it first. Include the goal, scope, allowed files and observable success condition. If the worker cannot access the file, supply its instructions directly.
+
 ## Understand the request
 
 Read the relevant code, tests and project guidance before asking for facts. Trace one concrete example from input to observable result.
@@ -55,13 +57,17 @@ When a requirement exposes a design limitation, reconsider the affected boundary
 
 When a bug has a clear, inexpensive test path, write or reuse a regression test and confirm it fails for the expected reason before fixing the code. Otherwise reproduce the behaviour as directly as possible. For new features, establish the expected outcome before implementation. Tests can come before or after the code.
 
-Bee owns verification. When delegating, give each worker a scope, the files it may change and an observable success condition. Independently check the final integrated result against the original requirement. A worker's report alone cannot establish that it works.
+Bee owns verification. Independently check the final integrated result against the original requirement. A worker's report alone cannot establish that it works.
 
 Use an existing project verifier when relevant. Otherwise use the project's own commands or a safe local reproduction. Missing tooling doesn't authorise installing a verifier or changing the acceptance criteria.
 
 Run the check against the candidate. Investigate failures, fix in-scope defects and repeat affected checks. If a prerequisite is unavailable, state which claim remains open. Leave a reproducible next step. Never turn incomplete evidence into a pass.
 
 When an architectural choice settles or conflicts with an accepted decision, follow [Record decision](../record-decision/SKILL.md). Leave adoption of a replacement to human review. Keep read-only work in the conversation.
+
+## Review the change
+
+Follow [Review](../review/SKILL.md) for an explicit code review and for every PR you prepare, including each PR in a stack. Run it after verification and before presenting the PR. For the same scope and candidate, reuse completed independent findings, fill any review gaps and always follow Review’s PR steps, even after a manual review. For review alone, report and stop. Skip this step for questions, planning and local changes without a PR or review request. If Review is unavailable, disclose the missing review.
 
 ## Check delivery
 
