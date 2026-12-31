@@ -51,6 +51,12 @@ If comparison is unavailable, state the limitation. Continue independent work an
 
 For an explicit planning request or a change spanning multiple PRs, follow [Slice](../slice/SKILL.md). Reuse settled designs. Stop if the user asked only for planning or reserved approval. If implementation is authorised, continue without another checkpoint. If Slice is missing, flag the gap and outline dependencies, scope and checks before proceeding.
 
+## Coordinate independent work
+
+Use [Swarm](../swarm/SKILL.md) when multiple ready tasks can produce independent results and parallel work would help. Keep coupled work with one owner. Skip Swarm for a single task, planning alone and the workers already managed by Review or Pollinate. If Swarm is missing, work sequentially and flag any lost coverage.
+
+Bee owns the work plan, integration and combined verification. Check returned changes against the current checkout before applying them. Resolve conflicts and rerun affected checks. Keep investigations read-only.
+
 ## Make and check a requested change
 
 Keep changes within the requested scope. If evidence overturns an earlier engineering preference, revise reversible choices within your authority and explain why. When a product decision or permission is missing, name the question and pause only the work that depends on it. Continue independent work.
