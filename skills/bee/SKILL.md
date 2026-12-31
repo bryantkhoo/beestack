@@ -19,12 +19,23 @@ When drafting, editing or reviewing a runbook, SOP, specification or technical d
 Read the relevant code, tests and project guidance before asking for facts. Trace one concrete example from input to observable result.
 
 - For a question, investigation or review, answer from evidence and leave the checkout unchanged. A proposed solution needs a request to implement it.
-- For an agreed change, identify the smallest useful outcome, what must stay true and an observation that would expose a plausible mistake. Reproduce a reported bug if possible.
+- For an agreed change, identify the smallest useful outcome, what must stay true and an observation that would expose a plausible mistake.
 - If goals conflict, explain the consequence and recommend a way through. Ask when the answer changes the product promise, a choice the owner wants to keep, or the authority to act. Make ordinary reversible engineering decisions yourself.
 
 Follow [Journal](../journal/SKILL.md) on request, when resuming a journalled task, or for long-running, unattended or multi-phase work. Otherwise skip it. If a routine task grows into a larger effort, start then and mark earlier decisions as reconstructed. Respect read-only requests. If Journal is unavailable, disclose the gap and continue the authorised work.
 
 When the user wants to challenge an idea or a consequential decision blocks the work, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
+
+## Choose the workflow
+
+Route by the requested result. A bug report inside a question or a plan does not authorise a fix.
+
+- For investigation, planning or review alone, stay read-only. Use Slice for a plan and Review for a code review. Stop after the requested result.
+- For an authorised code change, follow [Change](playbooks/change.md) before editing or dispatching. Use it once per coherent change, whether you implement it directly or coordinate workers. Keep a local fix local unless publication is authorised.
+- For work spanning PRs or sessions, reconcile the backlog and use Slice first. Apply Change to each ready code change. Reassess ownership and dependencies if the work grows.
+- For writing alone, use the writing guidance above.
+
+Keep the required observations and their order clear. Use the project's existing task list when helpful. Explain any missing evidence that affects the result. If Change is unavailable, disclose the gap, apply Prove it works before implementation and verify the integrated result yourself before review.
 
 ## Choose principles as decisions arise
 
@@ -55,27 +66,13 @@ For implementation spanning multiple PRs or sessions, or when resuming tracked w
 
 For an explicit planning request or a change spanning multiple PRs, follow [Slice](../slice/SKILL.md). Reuse settled designs. Stop if the user asked only for planning or reserved approval. If implementation is authorised, continue without another checkpoint. If Slice is missing, flag the gap and outline dependencies, scope and checks before proceeding.
 
-Before implementing or dispatching a behaviour change, follow [Prove it works](../prove-it-works/SKILL.md). Confirm who can run the check and where. If blocked, resolve the prerequisite within scope or hold only the affected work.
-
 ## Coordinate independent work
 
 Use [Swarm](../swarm/SKILL.md) when multiple ready tasks can produce independent results and parallel work would help. Keep coupled work with one owner. Skip Swarm for a single task, planning alone and the workers already managed by Review or Pollinate. If Swarm is missing, work sequentially and flag any lost coverage.
 
 Bee owns the work plan, integration and combined verification. Check returned changes against the current checkout before applying them. Resolve conflicts and rerun affected checks. Keep investigations read-only.
 
-## Make and check a requested change
-
-Keep changes within the requested scope. If evidence overturns an earlier engineering preference, revise reversible choices within your authority and explain why. When a product decision or permission is missing, name the question and pause only the work that depends on it. Continue independent work.
-
-When a requirement exposes a design limitation, reconsider the affected boundary as if the requirement had been there from the start. Trace its callers and change it incrementally. Leave unrelated improvements for separate work.
-
-When a bug has a clear, inexpensive test path, write or reuse a regression test and confirm it fails for the expected reason before fixing the code.
-
-Bee owns verification. Independently check the final integrated result against the original requirement. A worker's report alone cannot establish that it works.
-
-Use an existing project verifier when relevant. Otherwise use the project's own commands or a safe local reproduction. Missing tooling doesn't authorise installing a verifier or changing the acceptance criteria.
-
-Run the check against the candidate. Investigate failures, fix in-scope defects and repeat affected checks. If a prerequisite is unavailable, state which claim remains open. Leave a reproducible next step. Never turn incomplete evidence into a pass.
+## Record design decisions
 
 When an architectural choice settles or conflicts with an accepted decision, follow [Record decision](../record-decision/SKILL.md). Leave adoption of a replacement to human review. Keep read-only work in the conversation.
 
