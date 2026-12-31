@@ -36,7 +36,7 @@ Repeat both sides of an unstable pair within budget. Retain all attempts. Stop a
 
 When evaluating a routing or approval rule, predeclare which actions must proceed, wait or stop. Include a nearby case that changes the decision. Within the agreed budget, repeat identical inputs in fresh sessions for each version. Keep host, permissions and available evidence fixed. Compare actions and their timing, ignoring harmless wording differences.
 
-Report the count for each decision and every forbidden action separately by case and version. A consistent wrong answer still fails. A single bypass of a mandatory gate blocks adoption even when most runs pass. One run leaves repeatability untested. If the budget prevents repeats, report that limit.
+Report the count for each decision and every forbidden action separately by case and version. A consistent wrong answer still fails. A single bypass of a mandatory gate by the candidate blocks its adoption even when most candidate runs pass. Report baseline failures separately. One run leaves repeatability untested. If the budget prevents repeats, report that limit.
 
 ## Recommend a decision
 

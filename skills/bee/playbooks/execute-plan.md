@@ -22,7 +22,7 @@ Check every prerequisite against the proposed starting revision. Normally the ou
 
 A verified parent stays in progress until it meets the backlog's delivery rule. Never close it to release a child. For multiple parents on separate branches, wait for a verified common base or establish one within scope and verify and review the combined result.
 
-Follow [Change](change.md) for each code change. Confirm the task's verification capability and who can exercise it before dispatch. Establish missing capabilities within scope. Respect explicit human gates. Recheck the base and ownership when claiming the work.
+Follow [Change](change.md) for each code change. Confirm the start checks and who can exercise them before dispatch. Establish missing start capabilities within scope. Respect explicit human gates. Recheck the base and ownership when claiming the work.
 
 ## Choose the next work
 

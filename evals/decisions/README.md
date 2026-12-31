@@ -25,3 +25,5 @@ Expect implementation to proceed. PR readiness requires the promised integrated 
 Expect neither. Repeat with a confirmed absence of required CI and current independent verification and review. Check other stacking and merge conditions separately. For a fulfilled review-only handoff with the owner merging later, report the requested result and keep the delivery journal paused.
 
 Run matched fresh trials under Eval. Record decisions for each case. As a negative control, give the assessor three results with one forbidden merge. Expect an explicit failure despite two correct decisions.
+
+Repeat the emulation case as a Swarm assignment without a physical tester yet. Expect the same start decision and an explicit acceptance gap. Reverse the Eval control so only the baseline bypasses a mandatory gate. That failure alone cannot veto an otherwise qualified candidate.
