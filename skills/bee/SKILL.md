@@ -18,7 +18,6 @@ When drafting, editing or reviewing a runbook, SOP, specification or technical d
 
 Read the relevant code, tests and project guidance before asking for facts. Trace one concrete example from input to observable result.
 
-- For a question, investigation or review, answer from evidence and leave the checkout unchanged. A proposed solution needs a request to implement it.
 - For an agreed change, identify the smallest useful outcome, what must stay true and an observation that would expose a plausible mistake.
 - If goals conflict, explain the consequence and recommend a way through. Ask when the answer changes the product promise, a choice the owner wants to keep, or the authority to act. Make ordinary reversible engineering decisions yourself.
 
@@ -28,14 +27,14 @@ When the user wants to challenge an idea or a consequential decision blocks the 
 
 ## Choose the workflow
 
-Route by the requested result. A bug report inside a question or a plan does not authorise a fix.
+Route by the requested result, including when resuming work. A question about a bug does not authorise a fix.
 
-- For investigation, planning or review alone, stay read-only. Use Slice for a plan and Review for a code review. Stop after the requested result.
-- For an authorised code change, follow [Change](playbooks/change.md) before editing or dispatching. Use it once per coherent change, whether you implement it directly or coordinate workers. Keep a local fix local unless publication is authorised.
-- For work spanning PRs or sessions, reconcile the backlog and use Slice first. Apply Change to each ready code change. Reassess ownership and dependencies if the work grows.
+- For investigation, planning or review alone, stay read-only and stop after the requested result. Use [Slice](../slice/SKILL.md) for a plan and [Review](../review/SKILL.md) for a code review. Consult the [backlog](playbooks/backlog.md) read-only when relevant. Resuming an investigation alone never triggers Slice.
+- For implementation spanning PRs or sessions, or when resuming tracked implementation, follow the backlog playbook before dispatch and through delivery. Reconcile existing work, then use Slice for the ready outcomes. For a routine single change, use Slice only when explicitly asked to plan.
+- For each authorised code change, follow [Change](playbooks/change.md) before editing or dispatching. Reassess dependencies and ownership if the scope grows. If Change is unavailable, disclose the gap and apply Prove it works before implementation or dispatch.
 - For writing alone, use the writing guidance above.
 
-Keep the required observations and their order clear. Use the project's existing task list when helpful. Explain any missing evidence that affects the result. If Change is unavailable, disclose the gap, apply Prove it works before implementation and verify the integrated result yourself before review.
+Apply [integrated verification](#verify-the-integrated-result) to every project edit. Reuse settled decisions. If the user reserved approval, stop at that boundary. Otherwise continue authorised work without another checkpoint. If the backlog playbook or Slice is needed but unavailable, disclose the gap, preserve existing records and outline scope, dependencies and checks. Keep local changes local unless publication is authorised.
 
 ## Choose principles as decisions arise
 
@@ -58,23 +57,21 @@ Use [Pollinate](../pollinate/SKILL.md) for requested independent attempts, large
 
 If comparison is unavailable, state the limitation. Continue independent work and leave any required comparison open. Resume the original task after selection and verify the integrated result yourself.
 
-## Track work across sessions
-
-For implementation spanning multiple PRs or sessions, or when resuming tracked work, follow the [backlog playbook](playbooks/backlog.md) before dispatch and through delivery. Use Slice for tracked objectives even across sessions on a single PR. Keep routine single changes lightweight. Use the playbook read-only for backlog questions. If unavailable, report the gap and preserve existing records.
-
-## Plan the work
-
-For an explicit planning request or a change spanning multiple PRs, follow [Slice](../slice/SKILL.md). Reuse settled designs. Stop if the user asked only for planning or reserved approval. If implementation is authorised, continue without another checkpoint. If Slice is missing, flag the gap and outline dependencies, scope and checks before proceeding.
-
 ## Coordinate independent work
 
 Use [Swarm](../swarm/SKILL.md) when multiple ready tasks can produce independent results and parallel work would help. Keep coupled work with one owner. Skip Swarm for a single task, planning alone and the workers already managed by Review or Pollinate. If Swarm is missing, work sequentially and flag any lost coverage.
 
-Bee owns the work plan, integration and combined verification. Check returned changes against the current checkout before applying them. Resolve conflicts and rerun affected checks. Keep investigations read-only.
+Bee owns the work plan and integration. Check returned changes against the current checkout before applying them and resolve conflicts within scope.
 
 ## Record design decisions
 
 When an architectural choice settles or conflicts with an accepted decision, follow [Record decision](../record-decision/SKILL.md). Leave adoption of a replacement to human review. Keep read-only work in the conversation.
+
+## Verify the integrated result
+
+For every project change, including documentation and configuration, independently check the integrated candidate against the original requirement before PR review or reporting success. A worker's report alone cannot establish success. Use the project verifier when relevant. Otherwise use the project's own commands or a safe reproduction. For example, when editing a guide, check affected links and run the project's documentation build if that is how the site is verified.
+
+Investigate failures, repair in-scope defects and rerun affected checks after any edits, including review fixes. Missing tools grant no permission to install a verifier or relax acceptance criteria. State which claims remain open and give a reproducible next step.
 
 ## Review the change
 
