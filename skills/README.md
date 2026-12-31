@@ -68,7 +68,7 @@ Try “Own the multiplayer rollout across sessions. Keep the two-worker limit an
 
 ## Pick up work across sessions
 
-Bee keeps a [Journal](journal/SKILL.md) for long-running, unattended or multi-phase tasks. It records decisions as they happen and asks a fresh reviewer to check the evidence before handing back. Bee flags anything that needs your attention and tells you if independent review was unavailable.
+Bee keeps a [Journal](journal/SKILL.md) when work spans sessions, runs unattended or needs decisions and evidence carried between phases. A short read-only question stays in chat. It records decisions as they happen and asks a fresh reviewer to check the evidence before handing back. Bee flags anything that needs your attention and tells you if independent review was unavailable.
 
 | Claude Code | Codex |
 | --- | --- |

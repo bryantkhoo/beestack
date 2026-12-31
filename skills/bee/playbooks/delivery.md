@@ -14,13 +14,13 @@ Check the [technical contract](../SKILL.md#preserve-technical-contracts) in the 
 
 ## Write for the PR reviewer
 
-For each PR, including each child in a stack, follow [Technical writing](../../technical-writing/SKILL.md) and the project template. Keep simple changes brief. Use only links, identifiers, examples and evidence cleared for the audience. If reviewers need restricted details, flag the gap privately and keep readiness open.
+For each PR description, even a draft in chat or a child in a stack, follow [Technical writing](../../technical-writing/SKILL.md) and the project template. Keep simple changes brief. Use only links, identifiers, examples and evidence cleared for the audience. If reviewers need restricted details, flag the gap privately and keep readiness open.
 
 - Link the specific issue or requirement and the maintained technical specification where applicable. Name the tracked outcome and parent PRs. Explain what changes against the immediate base, what stays outside scope and one acceptance example. If reviewers cannot access the requirement, include a self-contained summary.
 - Trace a concrete case through the implementation and tests. Explain the consequential choice and relevant failure behaviour. For documentation alone, explain the changed guidance and its consequences.
 - Give a reproducible check, the result on the tested revision, significant review findings and remaining gaps. For visual changes, identify the state and revision each preview shows.
 
-Read back the published description against the current diff. Pin repository file links to the relevant revision and confirm each target exists. Give a path and heading when a URL cannot be verified. Explain how to generate local evidence when no shared copy exists. Correct stale details within scope or provide a local draft and disclose the gap.
+Check the draft against the available diff and identify any missing evidence. Only after authorised publication, read back the published description against the current diff. Pin repository file links to the relevant revision and confirm each target exists. Give a path and heading when a URL cannot be verified. Explain how to generate local evidence when no shared copy exists. Correct stale details within scope or provide a local draft and disclose the gap.
 
 ## Follow checks and feedback
 
@@ -37,6 +37,8 @@ Use [the continuation rules](execute-plan.md#decide-whether-to-continue) for rep
 ## Hand off or land
 
 Report review readiness only after the current candidate has the required verification, independent review and passing required checks, with no unresolved correctness blocker. Distinguish mandatory acceptance evidence from approval reserved for merge. A missing required playtest keeps the milestone open even when CI passes. Identify outstanding human feedback, approvals and merge restrictions separately. Pending, missing or stale evidence stays visible. For human-controlled merging, hand back this PR and end its supervision unless asked to continue. In a milestone, return to [Execute plan](execute-plan.md#decide-whether-to-continue) for the remaining outcomes. A ready PR alone cannot end the rollout.
+
+For any change that would override an accepted architecture decision, check [the proposal and human approval](../../record-decision/SKILL.md) before landing. Carry the affected decision, proposal and outstanding approval in the handoff. Hold the incompatible merge if approval is missing, stale or uncertain.
 
 With explicit merge authority, work from parent to child. Immediately before each merge, confirm the target, expected head, relevant base, approvals, checks and human gates again. Use the host's revision guard when available. If anything changed, reassess the resulting diff and repeat affected checks and review. Respect branch protections and wait for actual merge confirmation, including when using a queue.
 

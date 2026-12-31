@@ -18,6 +18,8 @@ Adapt the suggested structure to the task. Keep useful existing sections and omi
 | Agree on behaviour, implement it or verify it | [Specifications](references/specifications.md) |
 | Learn, complete a task, look something up or understand a system | [Technical documentation](references/documentation.md) |
 
+For PR descriptions, use only links, identifiers, examples and evidence cleared for the intended audience. Summarise the change against its base, give an acceptance example, point to the maintained contract and distinguish observed checks from pending review. Flag any essential restricted detail privately. A request for a draft ends in chat without starting review or publication.
+
 Respect the requested scope. Keep reviews and in-chat drafts read-only. Writing about a procedure grants no permission to perform it, change the product or publish anything.
 
 ## Decide what the evidence supports
