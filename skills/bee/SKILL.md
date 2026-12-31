@@ -12,7 +12,7 @@ For human-facing replies and documents, read [Prose](../prose/SKILL.md) before d
 
 When delegating, start each brief with the absolute path to [worker.md](worker.md) and ask the worker to read it first. Include the goal, scope, allowed files and observable success condition. If the worker cannot access the file, supply its instructions directly.
 
-When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Skip it for ordinary questions, code-only tasks and status updates. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
+When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Include PR descriptions and the specifications they rely on. Skip it for ordinary questions, local code-only tasks and status updates. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
 
 ## Explicit discovery
 
@@ -100,6 +100,16 @@ Investigate failures, have the responsible owner repair in-scope defects and rer
 ## Review the change
 
 Follow [Review](../review/SKILL.md) for an explicit code review and for every PR you prepare, including each PR in a stack. Run it after verification and before presenting the PR. For the same scope and candidate, reuse completed independent findings, fill any review gaps and always follow Review’s PR steps, even after a manual review. For review alone, report and stop. Skip this step for questions, planning and local changes without a PR or review request. If Review is unavailable, disclose the missing review.
+
+## Write for the PR reviewer
+
+For each PR you prepare or update, including each child in a stack, follow [Technical writing](../technical-writing/SKILL.md) for the specification and technical explanation. Use the project template. Keep drafts local until publication is authorised.
+
+- Link the specific issue or requirement section and name the tracked outcome when available. State what this diff delivers against its immediate base, what remains outside it and an acceptance example with the expected result. If the record is temporary, private or missing, include enough of the specification in the body to review the change independently.
+- Trace one concrete case through the changed code. Explain the decision that matters, where it takes effect and how it handles a failure or boundary when relevant. Point to the implementation and tests. For documentation alone, explain the changed guidance and its consequences.
+- Give a reproducible check, the observed result on the tested revision and remaining gaps. Include Review's findings and any parent PR. Keep simple changes brief.
+
+Before calling it ready, read back the actual description against the current diff and agreed requirement. Use repository URLs pinned to the relevant revision for file links in hosted PRs. Confirm each target exists at that revision. For a generated screenshot or report, explain how to produce it unless a shared copy is available. If you cannot verify a URL, give the path and heading instead. Repair missing or stale details within scope or provide a corrected draft and flag the gap. A test summary alone leaves the behaviour and design unexplained.
 
 ## Check delivery
 

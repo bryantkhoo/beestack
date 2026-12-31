@@ -37,7 +37,9 @@ Choose a ready outcome within the request. Re-read the shared record before clai
 
 ## Advance and checkpoint
 
-Have Slice expand only the ready work being taken up. Give each worker a self-contained brief with the requirement, relevant context and revision, ownership boundaries, expected behaviour, checks and evidence to return. Review and verify the integrated result before marking delivery.
+Have Slice expand only the ready work being taken up. Before implementation or dispatch, use [Technical writing](../../technical-writing/SKILL.md) to check that each selected PR has a written specification. Reuse a precise issue or spec section. Fill gaps in the existing tracker or plan with the outcome ID, source, scope, exclusions and a concrete acceptance example. Follow the same rule on resume for open PRs in scope. Create an issue only when authorised and consistent with the chosen tracker. If publishing is unavailable, supply the proposed text locally.
+
+Give each worker a self-contained brief with the requirement, relevant context and revision, ownership boundaries, expected behaviour, checks and evidence to return. Review and verify the integrated result before marking delivery.
 
 Update the backlog on ownership, dependency or delivery changes. Before pausing or changing hosts, leave a concise handoff in the existing shared record. Include the objective and stopping point, role, limits, responsible owners, active or paused writes, branch and candidate revisions, verified outcomes, unresolved checks and next action. Link durable sanitised evidence. Identify local-only work that a fresh clone cannot recover. Check coverage against the spec at milestones, on scope changes and before completion. Split, merge, reorder or retire tasks as evidence changes. Repair references and preserve all promised outcomes. Ask before changing the product promise.
 
