@@ -69,6 +69,12 @@ Use [Slice](slice/SKILL.md) with `/slice` in Claude Code or `$slice` in Codex. T
 
 Slice stops at the plan. Bee uses it for multi-PR work and continues when you asked for implementation. See the [worked plan](slice/references/example.md).
 
+## Run independent tasks in parallel
+
+With the full Bee installation, try `/swarm` in Claude Code or `$swarm` in Codex. For example, “Check the CSV and JSON exports against the same sample orders. Report any missing orders without editing the project.”
+
+[Swarm](swarm/SKILL.md) checks each assignment and reports gaps. Bee can use it automatically for independent work. If both checks reset the same database, isolate their data or run them in sequence. Use Pollinate to choose between alternative solutions.
+
 ## Compare independent attempts
 
 Use [Pollinate](pollinate/SKILL.md) with `/pollinate` in Claude Code or `$pollinate` in Codex. For this workflow alone, install `pollinate`, `prose` and `prove-it-works` side by side.
