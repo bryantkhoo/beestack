@@ -24,7 +24,7 @@ Follow [Change](change.md) for each code change. Confirm the task's verification
 
 Prefer work that removes a blocker on the path to the requested outcome. Consider time to completion, user priorities and the cost of delaying review or integration. Bound concurrent work by the user's limits, aggregate worker cost, host capacity, isolated workspaces, shared services and available reviewers. Reserve time to verify and checkpoint. Leave capacity idle if another assignment would create conflicts or overload integration.
 
-Give each branch one writer. Keep coupled changes together. Do one ready task directly when appropriate. Use [Swarm](../../swarm/SKILL.md) for independent assignments that benefit from parallel work. If workers are unavailable, use the same order sequentially.
+Give each branch one writer. Keep coupled changes together. In [dedicated coordination](orchestrate.md), delegate even a single task and keep product edits with owners. Otherwise do one ready task directly when appropriate. Use [Swarm](../../swarm/SKILL.md) for independent assignments that benefit from parallel work. Outside dedicated coordination, use the same order sequentially if workers are unavailable.
 
 Reconsider readiness when a result arrives, a prerequisite changes or a resource becomes available. Start newly eligible work without waiting for unrelated assignments where the host permits. On a host that returns results in batches, reassess after each batch.
 
