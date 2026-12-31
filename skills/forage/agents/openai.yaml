@@ -1,0 +1,5 @@
+interface:
+  display_name: "Forage"
+  short_description: "Explore product ideas and test consequential assumptions"
+policy:
+  allow_implicit_invocation: false
