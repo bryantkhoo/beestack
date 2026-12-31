@@ -12,7 +12,9 @@ Start with the claim. Derive the expected result from the agreed requirement or 
 
 Choose an observation that separates a convincing mistake from a valid implementation. Check the effect the user relies on. A success message can precede a failed write. Reopen the record if persistence matters.
 
-Before changing behaviour, confirm you can drive the affected system and observe the result. Try the smallest safe check on the current version or use recent evidence for the same setup. For an ordinary feature, exercising the surrounding path is enough to start. Feature-specific assertions can come with the code.
+Before changing behaviour, confirm you can drive the affected system and observe the result. Try the smallest safe check on the current version or use recent evidence for the same setup. For an ordinary feature, the surrounding path is enough to start when it lets you supply the required inputs and observe the relevant effect. Feature-specific assertions can come with the code.
+
+Before implementing or dispatching each task, match the required observation to a demonstrated capability. If a task needs a new capability, establish and exercise it within scope first. For example, seeing two clients join a room does not demonstrate that you can interrupt a connection and inspect a seat. Prove you can perform those actions before delegating reconnection. The new feature itself need not work yet.
 
 When building the very first runnable path, there is no current version to exercise. Confirm the tools and isolated inputs are available, define the observation first and build only enough to run that check. Demonstrate the path before starting dependent features. An unavailable existing environment does not qualify. The rules for defects and critical invariants still apply.
 
