@@ -44,6 +44,10 @@ Use `/review` in Claude Code or `$review` in Codex with the full Bee installatio
 
 [Review](review/SKILL.md) leaves the checkout unchanged. One reviewer checks behaviour and another checks the design. Bee also runs this review for each PR it prepares and handles fixes within the authorised scope. The report flags any missing independent checks.
 
+## Deliver a change
+
+Try “Fix duplicate loans and open a PR for my review. Leave merging to me.” [Delivery](bee/playbooks/delivery.md) follows initial CI and review feedback within the session. Bee reports any remaining checks and who needs to act. To resume later, ask “Check the PR and fix any regressions from this change.” Asking only for status leaves the PR untouched.
+
 ## Track a larger change
 
 Ask `/bee` in Claude Code or `$bee` in Codex to “Resume the library rollout from SPEC.md. Check what landed and implement the next unblocked outcome.” For a status check alone, ask “What remains on the rollout? Leave everything unchanged.”
