@@ -32,6 +32,12 @@ Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .ag
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
+## Review a change
+
+Use `/review` in Claude Code or `$review` in Codex with the full Bee installation. If your host intercepts the command, use `/bee` or `$bee` and ask for a code review. For example, “Review the changes since main against issue #42. A reconnecting player must keep their original seat.”
+
+[Review](review/SKILL.md) leaves the checkout unchanged. One reviewer checks behaviour and another checks the design. Bee also runs this review for each PR it prepares and handles fixes within the authorised scope. The report flags any missing independent checks.
+
 ## Pick up work across sessions
 
 Bee keeps a [Journal](journal/SKILL.md) for long-running, unattended or multi-phase tasks. It records decisions as they happen and asks a fresh reviewer to check the evidence before handing back. Bee flags anything that needs your attention and tells you if independent review was unavailable.
