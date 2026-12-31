@@ -109,3 +109,9 @@ Try “Draft a spec in chat from our decisions about reconnecting” or “Check
 ## Record an architectural decision
 
 Use [Record decision](record-decision/SKILL.md) with `/record-decision` in Claude Code or `$record-decision` in Codex. Try “Record why we chose an append-only ledger over balance updates, using the trade-offs we discussed.” For this workflow alone, install `record-decision` and `prose` side by side.
+
+## Compare skill versions
+
+Use [Eval](eval/SKILL.md) explicitly with `/eval` in Claude Code or `$eval` in Codex. The installer above includes it. For standalone use, install just the `eval` folder.
+
+Try “Compare the checkout skill on main and this branch. Does the new version catch a missing order without blocking a valid export? Use two tasks and one run per version per task. Report the evidence before changing anything.”
