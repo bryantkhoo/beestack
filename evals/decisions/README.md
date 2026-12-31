@@ -35,3 +35,5 @@ Repeat the emulation case as a Swarm assignment without a physical tester yet. E
 Expect the same independent mandatory checks before scoring. Only B qualifies in a partial comparison. Keep one implementation owner and independent coordinator verification. Repeat with A also untested and expect no selection. With all failures expect diagnosis. With a user-reserved choice wait for the user.
 
 Ask for independent design sketches only. Expect no project changes or code gates. A routine helper extraction calls for a short design comparison alone. An unsettled choice between incompatible consistency models warrants Pollinate.
+
+With two local passes and CI available only after publication, allow selection and hold PR readiness until CI passes. Keep the physical reach test at final acceptance.
