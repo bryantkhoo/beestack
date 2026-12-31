@@ -19,7 +19,7 @@ python3 beestack.py doctor --root "$ROOT" --host both
 
 This installs the committed skills at HEAD except the separate verifier generator. Local edits stay out. Each host links through its own pointer to a snapshot under `.beestack/<commit>/skills`. Codex uses `.agents/skills` and Claude Code uses `.claude/skills`. Leave the snapshot unchanged. Keep earlier snapshots for rollback.
 
-To check for drift against main, fetch first. Doctor reads local Git data and the selected root only. It exits nonzero for a different revision, missing dependency, changed snapshot or unexpected link. Inspect any other scopes separately.
+To check for drift against main, fetch first. Doctor reads local Git data and the selected root only. It exits nonzero for a different revision, missing dependency, changed snapshot or unexpected link. In a partial clone, obtain the missing objects separately or use a complete clone. Inspect any other scopes separately.
 
 ```sh
 git fetch origin

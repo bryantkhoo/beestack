@@ -74,6 +74,19 @@ class Installation(unittest.TestCase):
         self.assertIn("modified", self.cli("doctor", ok=False))
         self.cli("update", ok=False)
 
+    def test_doctor_does_not_fetch_missing_objects(self):
+        self.cli("install")
+        self.git("config", "uploadpack.allowFilter", "true")
+        clone = self.repo / "partial"
+        self.git("clone", "-q", "--filter=blob:none", "--no-checkout",
+                 self.repo.as_uri(), clone)
+        shutil.copy(self.repo / "beestack.py", clone)
+        self.repo = clone
+        packs = clone / ".git/objects/pack"
+        before = set(packs.iterdir())
+        self.cli("doctor", ok=False)
+        self.assertEqual(before, set(packs.iterdir()))
+
     def test_local_replacement_cannot_redefine_pin(self):
         source = self.repo / "skills/bee/SKILL.md"
         original = source.read_bytes()

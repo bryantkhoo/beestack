@@ -16,7 +16,9 @@ technical-writing
 
 
 def git(*args):
-    return subprocess.check_output(["git", "--no-replace-objects", "-C", REPO, *args])
+    # Older Git versions may ignore GIT_NO_LAZY_FETCH. Deny transports too.
+    env = dict(os.environ, GIT_NO_LAZY_FETCH="1", GIT_ALLOW_PROTOCOL="")
+    return subprocess.check_output(["git", "--no-replace-objects", "-C", REPO, *args], env=env)
 
 
 def release(ref):
