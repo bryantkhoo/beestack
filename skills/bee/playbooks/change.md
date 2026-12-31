@@ -6,6 +6,8 @@ Reuse the agreed outcome, constraints and any current evidence from planning. Fo
 
 Apply [Prove it works](../../prove-it-works/SKILL.md) before implementation or dispatch. It defines the evidence required for defects, ordinary features and critical invariants. Identify who can run the check, where and with which inputs.
 
+Record the specific action and expected effect in the brief. Use the same capability check whether Bee implements directly or delegates.
+
 - For a defect with an inexpensive regression test, write or reuse it and confirm it fails for the expected reason before fixing the code.
 - For a refactor, capture the behaviour to preserve through the public interface. For example, check which orders appear in an export and in what order. If the baseline conflicts with the requirement, separate the defect from the refactor.
 

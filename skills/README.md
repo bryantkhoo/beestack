@@ -32,6 +32,12 @@ Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .ag
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
+## Start a project
+
+Try “Build the first playable path using the agreed stack. Two clients should join one room and see both players. Stop there.” Use `/bee` in Claude Code or `$bee` in Codex.
+
+[Bootstrap](bee/playbooks/bootstrap.md) guides Bee through that first journey and leaves repeatable checks in the project. Bee can use existing project tools without installing a verifier skill. For later work, Bee checks what each task needs. Seeing both players join leaves reconnection untested.
+
 ## Review a change
 
 Use `/review` in Claude Code or `$review` in Codex with the full Bee installation. If your host intercepts the command, use `/bee` or `$bee` and ask for a code review. For example, “Review the changes since main against issue #42. A reconnecting player must keep their original seat.”

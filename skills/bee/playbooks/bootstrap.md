@@ -1,0 +1,25 @@
+# Establish a working path
+
+Use this playbook for authorised implementation when a new product or independently runnable part has no working end-to-end example. For planning alone, describe the proposed journey and checks in the plan and stop. A broken existing setup calls for diagnosis. A missing check for one task belongs in [Change](change.md).
+
+## Choose the first journey
+
+Read existing project guidance and decisions. Reuse the build, test and verification tools that work. Settle consequential open choices such as language, runtime and data ownership with the owner before committing to them. Make reversible implementation decisions yourself.
+
+Choose the smallest user action that crosses the important boundaries and produces an observable effect. Derive the expected result from the agreed requirement. State what remains outside the demonstration. Select extra checks for the risks involved. Add CI, deployment or diagnostics only where the project needs them and the request permits them.
+
+## Build the walking skeleton
+
+Follow [Change](change.md) for the first increment. Use the first-path rule in [Prove it works](../../prove-it-works/SKILL.md). Bee can implement this increment directly. Research, design and isolated verification setup can proceed in parallel. Hold dependent feature assignments until Bee has reproduced the journey.
+
+Use disposable inputs. Provide a reproducible local start, a readiness check that identifies the candidate, an automated check of the outcome and a repeatable way to exercise the public interface. One automated journey can cover both. Check the effect behind the response when they can disagree.
+
+For example, have two isolated clients join a room through the server. Check that both see the same two distinct players. A successful join response alone could hide a stale first client. This exercise says nothing about reconnecting after a dropped connection.
+
+## Prove it can be repeated
+
+Keep setup, commands, expected results, evidence collection and cleanup in the project's existing verifier or development guide. Include essential constraints and uncovered behaviour. Use project-native checks when no verifier skill exists. Use Create a verifier only when requested and available. Its scope stays separate from product edits.
+
+Bee follows the written steps from clean state on the integrated candidate. Record the revision or build identity, expected and actual outcomes, and sanitised evidence. Clean up the resources created for the trial. A failed or inconclusive run keeps dependent work on hold. Repair the setup or implementation within scope and retry. Leave unrelated work moving.
+
+Once the journey passes, identify exactly which paths it demonstrated. Return to [Bee](../SKILL.md#choose-the-workflow) for the remaining authorised work. If the request ended at bootstrap, report the evidence and gaps and stop.
