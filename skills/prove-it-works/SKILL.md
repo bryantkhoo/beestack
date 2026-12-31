@@ -1,18 +1,28 @@
 ---
 name: prove-it-works
-description: Select evidence for a behaviour claim and distinguish a confirmed result, a defect and an incomplete check.
+description: Establish how to verify a change before implementation, then judge the evidence against the requirement.
 disable-model-invocation: true
 ---
 
 # Prove it works
 
+## Before implementation
+
 Start with the claim. Derive the expected result from the agreed requirement or an independent example. If you only know how the product behaves today, report that observation and keep correctness open.
 
 Choose an observation that separates a convincing mistake from a valid implementation. Check the effect the user relies on. A success message can precede a failed write. Reopen the record if persistence matters.
 
+Before changing behaviour, confirm you can drive the affected system and observe the result. Try the smallest safe check on the current version or use recent evidence for the same setup. For an ordinary feature, exercising the surrounding path is enough to start. Feature-specific assertions can come with the code.
+
+For a bug, reproduce the failure first. For a critical invariant, show the check rejects a known violation. For example, feed a duplicate payout to an isolated fixture and confirm the check catches it. A setup error proves neither. If you cannot demonstrate the failure safely, pause the affected change and explain what is missing.
+
+When the check is unavailable, establish it within scope or pause the dependent change. Continue independent work. For planning alone, describe the prerequisite and how to confirm it. A request to assess existing work never requires changing it.
+
+## Check the result
+
 Use the project's verifier or the shortest reliable check through the relevant public interface. Confirm the candidate, starting state and identity. Use isolated data. Preserve the steps and sanitised result, then clean up what you created.
 
-For a bug, compare the same reproduction before and after where feasible. A useful regression test catches the defect while allowing a different correct implementation. Avoid deriving the expected value with the code under test.
+Check each meaningful increment. Rerun the same reproduction against the fix and check the integrated result. A useful regression test catches the defect while allowing a different correct implementation. Avoid deriving the expected value with the code under test.
 
 - **Confirmed** means the required observations agree with the expectation on this candidate. Limit the claim to the cases exercised.
 - **Defect** means a reliable counterexample contradicts the requirement. One counterexample can settle that question even if other cases remain untested.

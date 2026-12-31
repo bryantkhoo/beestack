@@ -35,7 +35,7 @@ Read each relevant file directly using the paths relative to this SKILL.md. Seve
 | Add a dependency, configuration, abstraction or shared code? | [Simplicity](../simplicity/SKILL.md) |
 | Choose an interface or decide who owns a repeated decision? | [Deep modules](../deep-modules/SKILL.md) |
 | Represent a business rule, identity or state transition? | [Domain modelling](../domain-modelling/SKILL.md) |
-| Claim that a change works or a defect is fixed? | [Prove it works](../prove-it-works/SKILL.md) |
+| Plan, implement or verify a behaviour change? | [Prove it works](../prove-it-works/SKILL.md) |
 
 Use design guidance as judgement. Follow explicit project constraints and the agreed behaviour. When guidance pulls in different directions, compare the designs on the same concrete change. Prefer the simplest idiomatic design that protects the required behaviour.
 
@@ -55,6 +55,8 @@ For implementation spanning multiple PRs or sessions, or when resuming tracked w
 
 For an explicit planning request or a change spanning multiple PRs, follow [Slice](../slice/SKILL.md). Reuse settled designs. Stop if the user asked only for planning or reserved approval. If implementation is authorised, continue without another checkpoint. If Slice is missing, flag the gap and outline dependencies, scope and checks before proceeding.
 
+Before implementing or dispatching a behaviour change, follow [Prove it works](../prove-it-works/SKILL.md). Confirm who can run the check and where. If blocked, resolve the prerequisite within scope or hold only the affected work.
+
 ## Coordinate independent work
 
 Use [Swarm](../swarm/SKILL.md) when multiple ready tasks can produce independent results and parallel work would help. Keep coupled work with one owner. Skip Swarm for a single task, planning alone and the workers already managed by Review or Pollinate. If Swarm is missing, work sequentially and flag any lost coverage.
@@ -67,7 +69,7 @@ Keep changes within the requested scope. If evidence overturns an earlier engine
 
 When a requirement exposes a design limitation, reconsider the affected boundary as if the requirement had been there from the start. Trace its callers and change it incrementally. Leave unrelated improvements for separate work.
 
-When a bug has a clear, inexpensive test path, write or reuse a regression test and confirm it fails for the expected reason before fixing the code. Otherwise reproduce the behaviour as directly as possible. For new features, establish the expected outcome before implementation. Tests can come before or after the code.
+When a bug has a clear, inexpensive test path, write or reuse a regression test and confirm it fails for the expected reason before fixing the code.
 
 Bee owns verification. Independently check the final integrated result against the original requirement. A worker's report alone cannot establish that it works.
 
