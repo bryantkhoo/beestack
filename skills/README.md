@@ -91,7 +91,7 @@ Forage can suggest directions, run small experiments within scope and help you k
 
 Use [Poke holes](poke-holes/SKILL.md) directly with `/poke-holes` in Claude Code or `$poke-holes` in Codex. Try “Challenge my plan to let players reconnect during a ranked match.” The discussion stays in chat. For this workflow alone, install the `poke-holes` and `prose` folders side by side.
 
-Bee can also use it when a decision blocks a task. After the discussion, Bee resumes the work you asked for.
+When you ask Bee to challenge an idea, it uses Poke holes. For a missing product rule during implementation, Bee asks a focused question and continues independent work.
 
 ## Compare designs
 
