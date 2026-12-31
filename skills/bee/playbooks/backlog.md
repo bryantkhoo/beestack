@@ -22,7 +22,7 @@ Example during a library rollout:
 
 Keep IDs stable. Link to the current requirement. Add a worker reference when available and a short note for blockers the dependencies cannot express. Keep detailed checks in the execution brief and decisions in the journal. Map the following meanings onto existing tracker states without imposing new labels.
 
-- **Pending** means unclaimed. Start only when prerequisites are delivered and other blockers are clear.
+- **Pending** means unclaimed. Start only when each prerequisite is satisfied on the intended base under [Execute plan](execute-plan.md#decide-what-can-start) and other blockers are clear.
 - **In progress** means claimed or awaiting integration or verification. Record the working branch before dispatch. A green worker branch is still in progress.
 - **Delivered** means the outcome is present and verified on the named integration branch. Clear active ownership. Respect tracker closure rules and outstanding human gates. This does not establish final delivery on another branch.
 
