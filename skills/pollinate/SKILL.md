@@ -14,6 +14,8 @@ On every exit, preserve the result and evidence, then clean up only the temporar
 
 Give every candidate the same goal, starting material, constraints, applicable principles, acceptance criteria and output format. Include any creative directions the user specified. Otherwise let each candidate choose its approach.
 
+Before launching code changes, apply [Prove it works](../prove-it-works/SKILL.md) to the starting revision. Include the required baseline evidence, inputs and who will run each check in the shared brief. Hold dependent attempts if a prerequisite is missing. Design comparisons alone stay read-only.
+
 Before launch, define three to six concrete criteria for comparing acceptable results. Keep the scoring rubric with the coordinator and judge. A requirement belongs in the brief. Never disqualify an attempt for missing an unstated requirement.
 
 ## Get independent attempts
