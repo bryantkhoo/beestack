@@ -32,6 +32,12 @@ Run `install_bee_skills .claude/skills` for Claude Code, `install_bee_skills .ag
 
 [Bee](bee/SKILL.md) reads [Prose](prose/SKILL.md) for human-facing writing and selects engineering principles as needed. It can use an existing project verifier or work with the project's own tools. Invoke Bee again in a new session.
 
+## Give Bee an outcome
+
+An issue, conversation or product brief can all describe a change. Bee checks the required behaviour and constraints before building. If a product decision is missing, Bee asks about that case and continues independent work. It can operate without Forage.
+
+To explore instead, ask “Bee, use Forage to explore the idea with me.” Discovery stops at the agreed discussion, experiment or handoff. Give Bee a separate implementation request when ready.
+
 ## Start a project
 
 Try “Build the first playable path using the agreed stack. Two clients should join one room and see both players. Stop there.” Use `/bee` in Claude Code or `$bee` in Codex.
@@ -85,7 +91,7 @@ Forage can suggest directions, run small experiments within scope and help you k
 
 Use [Poke holes](poke-holes/SKILL.md) directly with `/poke-holes` in Claude Code or `$poke-holes` in Codex. Try “Challenge my plan to let players reconnect during a ranked match.” The discussion stays in chat. For this workflow alone, install the `poke-holes` and `prose` folders side by side.
 
-Bee can also use it when a decision blocks a task. After the discussion, Bee resumes the work you asked for.
+When you ask Bee to challenge an idea, it uses Poke holes. For a missing product rule during implementation, Bee asks a focused question and continues independent work.
 
 ## Compare designs
 
