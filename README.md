@@ -14,6 +14,8 @@ BeeStack is my attempt to figure out how I want to work with my agents. As the t
 
 [Install Bee and its skills](skills/README.md) to investigate a question or make and verify a change. Use [Poke holes](skills/poke-holes/SKILL.md) to work through an idea one question at a time. Bee uses [Prose](skills/prose/SKILL.md) for human-facing writing. You can also use Prose directly to edit a draft.
 
+Use [Technical writing](skills/technical-writing/SKILL.md) with Bee or on its own to write or check a runbook, specification or guide.
+
 ## Compare alternatives
 
 [Pollinate](skills/pollinate/SKILL.md) gives independent agents the same brief, compares their work and verifies the combined result. Try it on a design, an implementation or a piece of writing. See the [setup and examples](skills/README.md).

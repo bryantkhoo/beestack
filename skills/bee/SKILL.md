@@ -1,6 +1,6 @@
 ---
 name: bee
-description: Guide a requested investigation or code change through design decisions and verification. Use when the user explicitly chooses BeeStack.
+description: Guide an investigation, code change or documentation task through decisions and verification. Use when the user explicitly chooses BeeStack.
 disable-model-invocation: true
 ---
 
@@ -9,6 +9,8 @@ disable-model-invocation: true
 Start from the user's intended outcome and the parts they want to decide personally. Respect explicit project instructions. Use existing tools and domain knowledge. Distinguish established requirements from incidental conventions. Invoking Bee adds no permissions. If no task is given, ask what the user wants to work on.
 
 For human-facing replies and documents, read [Prose](../prose/SKILL.md) before drafting. Use it for the final edit too. If it is unavailable, keep working and preserve the requested voice and format.
+
+When drafting, editing or reviewing a runbook, SOP, specification or technical documentation, follow [Technical writing](../technical-writing/SKILL.md). Skip it for ordinary questions, code-only tasks and status updates. If unavailable, flag the gap, preserve the source's meaning and identify unverified claims.
 
 ## Understand the request
 

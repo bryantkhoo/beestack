@@ -1,0 +1,5 @@
+interface:
+  display_name: "Technical writing"
+  short_description: "Draft and check runbooks, specs and technical documentation"
+policy:
+  allow_implicit_invocation: false

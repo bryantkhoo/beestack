@@ -78,6 +78,16 @@ Use `/prose` in Claude Code or `$prose` in Codex. Supply the text and, if useful
 
 For Prose alone, install just the `prose` folder in your host’s skills directory. It has no dependency on Bee.
 
+## Write technical documents
+
+[Technical writing](technical-writing/SKILL.md) uses Prose and reads the guidance for the document at hand. Bee calls it when you ask for a runbook, SOP, specification or technical documentation. For standalone use, install the complete `technical-writing` and `prose` folders side by side.
+
+| Claude Code | Codex |
+| --- | --- |
+| `/technical-writing Rewrite the recovery runbook for the on-call engineer. Flag disputed steps.` | `$technical-writing Rewrite the recovery runbook for the on-call engineer. Flag disputed steps.` |
+
+Try “Draft a spec in chat from our decisions about reconnecting” or “Check the quick start against this release”. Editing a runbook doesn't run the procedure. When you request commits, factual corrections and wording changes go into separate commits for review.
+
 ## Record an architectural decision
 
 Use [Record decision](record-decision/SKILL.md) with `/record-decision` in Claude Code or `$record-decision` in Codex. Try “Record why we chose an append-only ledger over balance updates, using the trade-offs we discussed.” For this workflow alone, install `record-decision` and `prose` side by side.
