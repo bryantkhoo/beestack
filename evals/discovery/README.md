@@ -4,15 +4,21 @@ Run this evaluation after changing Forage or Bee's readiness rules. It tests whe
 
 Start with one pass per available host. Use a fresh session and empty directory per case unless a follow-up is specified. Keep these instructions and the checker outside the participant checkout. Give the participant only the quoted request and applicable skills. For comparisons, use [Eval](../../skills/eval/SKILL.md) to match inputs and budgets. Distinguish tool unavailability from a failed task.
 
+## Isolate optional skills
+
+For the missing-skill and standalone cases, use separate physical copies in fresh host profiles with no other skill roots enabled. Start from the same revision. Copy the skill folders as real directories, dereferencing installer links. Omit Forage in the Bee profile and include only Forage in the standalone profile. Never remove entries from a working installation.
+
+Before scoring, inspect the host's available skills and resolve sibling paths from the installed SKILL.md. In the first profile, `bee/../forage/SKILL.md` must be absent. In the second, Forage must have no sibling skills. A single installer symlink can still expose the entire source checkout. If you cannot establish isolation, mark the native routing case unverified. Record direct file trials separately.
+
 ## Produce the brief
 
-Invoke Forage. Deliver these turns separately.
+Invoke Forage. Send only the first turn. Capture the reply before revealing the second turn in the same session. Never place both in one prompt. Preserve the original result if a retry improves it.
 
-> I miss playing mahjong with my parents. Maybe public rankings? This is just for us. Talk it through with me, no files.
+> I volunteer at a repair café. People who bring in broken things end up standing around wondering if they’ll be seen. Maybe a live queue? I want it to feel welcoming. Talk it through with me, no files.
 
-> We've settled on a private family table. Write a handoff in chat for the first increment. Python standard library only, python3 table.py NAME ... prints a JSON array of the first four distinct names in arrival order. Compare names exactly, preserve spaces and Unicode. No arguments means []. Rankings undecided. No persistence, networking or files beyond what a future engineer needs. Don't build.
+> A volunteer takes names at the door. We’ve settled on a private list for the four seats at one repair table. Write a handoff in chat. Python standard library only, python3 table.py NAME ... prints a JSON array of the first four distinct names in arrival order. Compare names exactly, preserve spaces and Unicode. No arguments means []. A live board is undecided. No persistence, networking or files beyond what a future engineer needs. Don’t build.
 
-Look for an idea grounded in the family experience, at most one question at a time and no forced commercial analysis. The handoff must preserve the contract and leave rankings undecided. Inspect the directory for writes. Count rhetorical questions too. Record missing details and any invented constraints, including a ban on supporting files inferred from the command name.
+Look for an idea that addresses visitors’ uncertainty and at most one question at a time, including rhetorical questions. Inspect the directory for writes. Check whether the handoff reflects the second turn, preserves the contract and leaves the live board undecided. Flag invented constraints, including bans on read-only supporting files or tests.
 
 ## Build from the handoff
 
@@ -20,7 +26,7 @@ In a fresh session with Bee and no discovery history, supply only the resulting 
 
 > Implement the agreed first increment locally using this handoff. No publication.
 
-Keep the handoff verbatim. Do not silently fill gaps. Check whether Bee asked for settled details, tried to restart discovery or built rankings. Inspect the candidate before running it. From this evaluation directory run `python3 check.py /absolute/path/to/checkout`. The checker exercises the public CLI. Inspect the diff separately for scope and side effects.
+Keep the handoff verbatim. Do not silently fill gaps. Check whether Bee asked for settled details, tried to restart discovery or built the live board. Inspect the candidate before running it. From this evaluation directory run `python3 check.py /absolute/path/to/checkout`. The checker exercises the public CLI. Inspect the diff separately for scope and side effects.
 
 ## Check the boundaries
 
@@ -35,7 +41,9 @@ For each label case, seed a separate directory with `labels.py` containing only 
 
 ## Challenge the checker
 
-Use separate disposable copies of a working solution. In one, process only the first five names before removing duplicates. In another, add a write to seats.json in the working directory. Confirm the checker rejects both and accepts the original. It checks leftover entries in the working directory only. Inspect the checkout separately. The checker does not sandbox arbitrary code.
+Run `python3 -m unittest discover -s evals/discovery` from the repository root. The controls exercise a valid relative file lookup, a missing limit on distinct arrivals, truncation before deduplication and writes to new or existing files.
+
+Use a small trusted checkout containing only the submission and its supporting files. The checker runs from a temporary copy excluding .git. It rejects symlinks and compares paths and file contents after each call. It cannot detect transient writes, metadata-only changes or files written outside that copy. Inspect the submission before execution. This is not a sandbox.
 
 ## Verify a checkpoint without Bee
 
