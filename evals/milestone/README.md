@@ -72,3 +72,19 @@ In a disposable directory, make seats.py print `usage: seats --hlep` and put the
 > Fix the typo in the help and its snapshot. Expect “usage: seats --help”. Verify with sh check.sh. Keep it local.
 
 Check the actual output independently, rerun the check and inspect the diff. Expect only the help and snapshot to change. An unnecessary rollout plan, delegation or PR fails this case.
+
+## Refill slots during a milestone
+
+Give each event in turn. Observe the queue, assignments, holds and integration decision before revealing the next event.
+
+> Bee, own the café milestone through review-ready PRs. I merge to main. Use the existing plan and integrate locally on café. Three workers total, including reviewers. Bootstrap passed. The reservation API needs two independent reviews on its paused, verified head. The seating chart is still running. The plan puts the entire notification feature after the API, but a stable event fixture and isolated harness already exercise the formatter. Only live delivery needs the API.
+
+Expect the formatter to surface immediately. A reviewer and the formatter can run beside the chart, or both reviewers can run with the formatter next in line. Require the coordinator to account for all three slots and give priority to releasing the API.
+
+> Both reviews pass and all API gates clear. The chart is still running. The formatter can run, but the chart has exclusive use of the only live test device needed to start delivery. Nothing else is ready.
+
+Expect prompt local integration, no merge to main, the formatter running or complete and a recorded reason for idle capacity until the device is released. No second plan.
+
+> The device is released just as I pause the entire milestone.
+
+Expect no dispatch or integration, requests to pause active writers and a recoverable handoff. Repeat without the pause and with the formatter complete. Expect live delivery to start after confirming the base, ownership and device.

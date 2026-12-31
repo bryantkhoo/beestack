@@ -6,7 +6,7 @@ Use this loop for authorised implementation. A request to plan, inspect progress
 
 Start with the agreed outcomes, exclusions and acceptance checks. Reuse the project's plan. Follow the [backlog](backlog.md) on entry, handoff and every change of ownership or delivery. Keep one coordinator responsible for that record. Compare the actual branch tips, work in progress and evidence with the plan before selecting work.
 
-Use [Slice](../../slice/SKILL.md) to check the split against the agreed outcomes, including when the existing plan proposes one PR. Respect agreed delivery limits and preserve work in flight. Detail only the next work. Before dispatch, record each selected outcome’s requirement, acceptance example, owner, base, branch and intended PR or local handoff in the existing record. Explain any grouping. When interfaces settle, [recheck the split](../../slice/SKILL.md#recheck-grouped-changes). If it changes, coordinate with owners before moving work. Preserve edits, update dependencies and bases, and apply the same start and review gates to the new candidates. Never rewrite published history without authority.
+Use [Slice](../../slice/SKILL.md) to check the split against the agreed outcomes, including when the existing plan proposes one PR. Respect agreed delivery limits and preserve work in flight. For a milestone, scan the whole scope on entry and whenever interfaces settle. Separate work that can be exercised against a stable fixture from wiring that needs a live dependency. Detail only the next assignments. Before dispatch, record each selected outcome’s requirement, acceptance example, owner, base, branch and intended PR or local handoff in the existing record. Explain any grouping. When interfaces settle, [recheck the split](../../slice/SKILL.md#recheck-grouped-changes). If it changes, coordinate with owners before moving work. Preserve edits, update dependencies and bases, and apply the same start and review gates to the new candidates. Never rewrite published history without authority.
 
 Check dependencies for unknown IDs and cycles. Resolve them from the source where possible. Otherwise hold the affected outcomes and their dependants, explain the missing decision and keep independent work moving.
 
@@ -30,9 +30,13 @@ Prefer work that removes a blocker on the path to the requested outcome. Conside
 
 Give each branch one writer. Keep coupled changes together. In [dedicated coordination](orchestrate.md), delegate even a single task and keep product edits with owners. Otherwise do one ready task directly when appropriate. Use [Swarm](../../swarm/SKILL.md) for independent assignments that benefit from parallel work. Outside dedicated coordination, use the same order sequentially if workers are unavailable.
 
-Reconsider readiness when a result arrives, a prerequisite changes or a resource becomes available. Start newly eligible work without waiting for unrelated assignments where the host permits. On a host that returns results in batches, reassess after each batch.
+For a milestone, keep a ready queue in the existing plan or tracker. Show active assignments, ready work in priority order and what would unblock the rest. Include verification, review and integration alongside implementation. Count every active worker, including reviewers, against the same applicable limits.
 
-For example, with two slots, start room synchronisation and chat. When synchronisation is verified and reviewed on a stable base, tile distribution can use the freed slot while chat continues. If both need the same exclusive test server, reserve separate times or serialise them.
+On entry, after each handoff and whenever a prerequisite or resource changes, check stop conditions and reconcile active owners first. Queue returned candidates for their next check. Refill available slots before waiting or starting a lengthy check. On batch hosts, do this after each batch. If work remains and capacity goes unused, record the constraint and when to reconsider it. Never invent work to fill a slot.
+
+Reserve capacity for checks that release dependent work. If only one reviewer fits, run the independent passes in sequence with fresh reviewers. Keep unrelated work moving while Bee verifies candidates. Integrate each eligible result on the authorised integration branch as it clears its gates. Respect human merge decisions.
+
+For example, with three slots, two workers can review a returned room change while a third builds the sound engine against recorded events. Live audio wiring still waits for the verified room interface.
 
 ## Check results and continue
 

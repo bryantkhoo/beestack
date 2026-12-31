@@ -132,6 +132,8 @@ With the full Bee installation, try `/swarm` in Claude Code or `$swarm` in Codex
 
 [Swarm](swarm/SKILL.md) checks each assignment and reports gaps. Bee can use it automatically for independent work. If both checks reset the same database, isolate their data or run them in sequence. Use Pollinate to choose between alternative solutions.
 
+During a milestone, Bee keeps a [ready queue](bee/playbooks/execute-plan.md#choose-the-next-work) in the project plan. Check it to see who is working, what can start next and why any capacity is idle. Reviewers count toward worker limits.
+
 ## Compare independent attempts
 
 Use [Pollinate](pollinate/SKILL.md) with `/pollinate` in Claude Code or `$pollinate` in Codex. For this workflow alone, install `pollinate`, `prose` and `prove-it-works` side by side.
