@@ -50,6 +50,8 @@ Ask `/bee` in Claude Code or `$bee` in Codex to “Resume the library rollout fr
 
 [Slice](slice/SKILL.md) maps dependencies and details the next work. [Bee](bee/playbooks/backlog.md) maintains the existing tracker or a temporary `PLAN.md` on the working integration branch. It checks actual delivery when you resume. A task can be delivered on that branch while release to the final target is still pending.
 
+[Execute plan](bee/playbooks/execute-plan.md) schedules work as dependencies clear. Try “Implement the agreed multiplayer plan. Use up to two workers and prepare PRs for my review. You may stack changes on verified and independently reviewed parents. Leave merging to me.” A request for a plan alone stops before implementation.
+
 ## Pick up work across sessions
 
 Bee keeps a [Journal](journal/SKILL.md) for long-running, unattended or multi-phase tasks. It records decisions as they happen and asks a fresh reviewer to check the evidence before handing back. Bee flags anything that needs your attention and tells you if independent review was unavailable.
