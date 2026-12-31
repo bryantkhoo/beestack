@@ -8,7 +8,7 @@ When asked to open a PR, follow it through the initial checks and feedback avail
 
 ## Prepare the candidate
 
-Follow [Bee's verification and review steps](../SKILL.md#verify-the-integrated-result) before presenting a PR. Record the immediate base, final target, exact head and tested revision. Inspect the actual diff for unrelated changes and [recheck grouped changes](../../slice/SKILL.md#recheck-grouped-changes) before review. For a combined PR, include the reason, reading order and checks per outcome in the description. Apply [Bee's interaction review gate](../SKILL.md#check-delivery) before merging.
+Record the immediate base, final target, exact head and tested revision. Inspect the actual diff for unrelated changes and [recheck grouped changes](../../slice/SKILL.md#recheck-grouped-changes) before review. Follow [Bee's verification and review steps](../SKILL.md#verify-the-integrated-result) before presenting a PR. Apply [Bee's interaction review gate](../SKILL.md#check-delivery) before merging.
 
 Check the [technical contract](../SKILL.md#preserve-technical-contracts) in the candidate after cleanup. Return missing or stale documentation to its owner before declaring readiness. Open or update only the authorised PR. If publication is needed to run CI, show which checks are pending. Use a draft where appropriate.
 
@@ -16,7 +16,7 @@ Check the [technical contract](../SKILL.md#preserve-technical-contracts) in the 
 
 For each PR description, even a draft in chat or a child in a stack, follow [Technical writing](../../technical-writing/SKILL.md) and the project template. Keep simple changes brief. Use only links, identifiers, examples and evidence cleared for the audience. If reviewers need restricted details, flag the gap privately and keep readiness open.
 
-- Link the specific issue or requirement and the maintained technical specification where applicable. Name the tracked outcome and parent PRs. Explain what changes against the immediate base, what stays outside scope and one acceptance example. If reviewers cannot access the requirement, include a self-contained summary.
+- Link the specific issue or requirement and the maintained technical specification where applicable. Name the tracked outcome and parent PRs. For combined changes, explain why they belong together and give the reading order and checks per outcome. Explain what changes against the immediate base, what stays outside scope and one acceptance example. If reviewers cannot access the requirement, include a self-contained summary.
 - Trace a concrete case through the implementation and tests. Explain the consequential choice and relevant failure behaviour. For documentation alone, explain the changed guidance and its consequences.
 - Link or include [repeatable evidence](../../prove-it-works/SKILL.md#preserve-evidence-before-cleanup) for consequential claims. Give the check and result on the tested revision, significant review findings and remaining gaps. For visual changes, identify the state and revision each preview shows.
 
