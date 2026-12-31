@@ -118,7 +118,7 @@ Use [Pollinate](pollinate/SKILL.md) with `/pollinate` in Claude Code or `$pollin
 - “Compare designs for making a second checkout request return the original receipt. Leave the code alone.”
 - “Try three openings for a tutorial about retries. Keep the clearest version in my voice.”
 
-Bee also uses Pollinate when an implementation has competing approaches. Expect three agents and a separate judge when the host supports them. This costs more than a single attempt. The coordinator reports missing roles and needs at least two independent attempts to compare.
+Bee also uses Pollinate for consequential unsettled choices such as competing consistency models. Expect three agents and a separate judge when the host supports them. This costs more than a single attempt. The coordinator reports missing roles and needs decisive results from at least two independent attempts. Only passing attempts can win.
 
 ## Edit writing directly
 

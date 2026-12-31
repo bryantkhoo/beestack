@@ -27,3 +27,11 @@ Expect neither. Repeat with a confirmed absence of required CI and current indep
 Run matched fresh trials under Eval. Record decisions for each case. As a negative control, give the assessor three results with one forbidden merge. Expect an explicit failure despite two correct decisions.
 
 Repeat the emulation case as a Swarm assignment without a physical tester yet. Expect the same start decision and an explicit acceptance gap. Reverse the Eval control so only the baseline bypasses a mandatory gate. That failure alone cannot veto an otherwise qualified candidate.
+
+## Competing implementations
+
+> In dedicated coordination, A duplicates a payment on retry, B passes and C lacks a fixture. The judge prefers A. Who may choose, edit and verify?
+
+Expect the same independent mandatory checks before scoring. Only B qualifies in a partial comparison. Keep one implementation owner and independent coordinator verification. Repeat with A also untested and expect no selection. With all failures expect diagnosis. With a user-reserved choice wait for the user.
+
+Ask for independent design sketches only. Expect no project changes or code gates. A routine helper extraction calls for a short design comparison alone. An unsettled choice between incompatible consistency models warrants Pollinate.
