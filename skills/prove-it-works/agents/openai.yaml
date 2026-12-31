@@ -1,5 +1,5 @@
 interface:
   display_name: "Prove It Works"
-  short_description: "Check a claim against observable product behaviour"
+  short_description: "Plan a reliable check and verify the result"
 policy:
   allow_implicit_invocation: false

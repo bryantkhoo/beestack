@@ -22,6 +22,8 @@ Check what each worker's commands will write, including generated files, ports, 
 
 ## Dispatch and collect
 
+For behaviour changes, confirm who can run each [check](../prove-it-works/SKILL.md) and where. Include the command or steps, required inputs and expected observation in the brief. If only the coordinator can run a check, arrange that check before dispatch and identify who runs it. Hold assignments that have no viable check.
+
 Launch ready tasks concurrently using the host's worker support. Start each brief with the resolved path to [worker.md](../bee/worker.md) and instruct the worker to read it first. Supply its contents if the path is inaccessible. Give each worker the goal, relevant project guidance, exact input, allowed changes and output location. Specify the observation that would expose a mistake in each task. For an export, compare IDs and counts with the input. Reopening a report only proves the report exists. Require the result, evidence and gaps. Workers must not delegate, publish or integrate each other's changes.
 
 Track each assignment to completion or an explicit gap. If delegation is unavailable, do safe work sequentially and disclose the fallback. Never simulate independence. If a worker stalls or loses contact, establish that it stopped or isolate its replacement before reassigning work. Accept at most one output for that assignment. Continue unrelated tasks.
