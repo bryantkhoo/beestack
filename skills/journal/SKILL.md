@@ -12,7 +12,7 @@ For a catch-up, find the journal, check the relevant entries against the evidenc
 
 ## Find the journal
 
-Use the file or directory supplied by the caller or environment. If locations conflict or storage is inaccessible, report the gap and ask for a usable location. Never silently switch storage or assume it persists.
+Use the file or directory supplied by the caller or environment. If locations conflict or storage is inaccessible, report the gap and ask for a usable location for journal work. When Bee resumes a project, continue independent reconciliation from the project's shared records. Leave journal writes on hold until the original location or an explicit handoff is confirmed. Never silently switch storage or assume it persists.
 
 With no supplied location, run this in the project. It prints the same local directory for this checkout and its linked worktrees.
 
