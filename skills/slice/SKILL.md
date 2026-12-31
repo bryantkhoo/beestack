@@ -1,6 +1,6 @@
 ---
 name: slice
-description: Plan independently verifiable PRs on request or when Bee needs multiple PRs.
+description: Map a goal to dependent outcomes and plan verifiable PRs for the work being taken up.
 disable-model-invocation: true
 ---
 
@@ -14,11 +14,17 @@ Trace one case through project guidance, prior decisions, code and tests. Reuse 
 
 State the goal, exclusions and what must stay true. Pair each unresolved decision with the work it blocks. Keep independent work moving.
 
+For a multi-session objective, map the whole agreed scope first. Return a lightweight index of stable IDs, observable outcomes, requirement references and genuine prerequisites to Bee. Check for missing requirements, unknown dependency IDs and cycles. Fix the split or surface unresolved dependencies before recommending work. Preserve existing IDs and identify independent outcomes.
+
+Expand only the work Bee is taking up now into the PR plan below. Defer file lists, branch choices and detailed checks for later outcomes. On a direct planning request, honour the requested depth, including a full PR breakdown when explicitly requested. Bee owns persistence and progress updates.
+
+## Plan the selected work
+
 Name the final integration branch. Show landing order, dependencies and parallel work. For each PR, name its branch, immediate base, files it may change and observable result. If verifying it requires a later PR, change the split. Order overlapping edits so two workers never own the same change.
 
 ## Define checks before implementation
 
-For every PR, specify an automated check and a live exercise through the relevant interface. Give the starting state, action and expected result. Choose [evidence](../prove-it-works/SKILL.md) that would expose a plausible mistake.
+For every planned PR, specify an automated check and a live exercise through the relevant interface. Give the starting state, action and expected result. Choose [evidence](../prove-it-works/SKILL.md) that would expose a plausible mistake.
 
 - For performance-sensitive changes, specify a baseline, repeatable probe and failure threshold. Flag missing measurements or limits.
 - Mark every PR that changes an interaction for human review before merge, including changes to how an existing command responds. Say what to capture and what the reviewer should look for.

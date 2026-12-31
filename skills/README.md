@@ -38,6 +38,12 @@ Use `/review` in Claude Code or `$review` in Codex with the full Bee installatio
 
 [Review](review/SKILL.md) leaves the checkout unchanged. One reviewer checks behaviour and another checks the design. Bee also runs this review for each PR it prepares and handles fixes within the authorised scope. The report flags any missing independent checks.
 
+## Track a larger change
+
+Ask `/bee` in Claude Code or `$bee` in Codex to “Resume the library rollout from SPEC.md. Check what landed and implement the next unblocked outcome.” For a status check alone, ask “What remains on the rollout? Leave everything unchanged.”
+
+[Slice](slice/SKILL.md) maps dependencies and details the next work. [Bee](bee/playbooks/backlog.md) maintains the existing tracker or a temporary `PLAN.md` on the working integration branch. It checks actual delivery when you resume. A task can be delivered on that branch while release to the final target is still pending.
+
 ## Pick up work across sessions
 
 Bee keeps a [Journal](journal/SKILL.md) for long-running, unattended or multi-phase tasks. It records decisions as they happen and asks a fresh reviewer to check the evidence before handing back. Bee flags anything that needs your attention and tells you if independent review was unavailable.

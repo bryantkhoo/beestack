@@ -1,0 +1,47 @@
+# Keep track of an objective
+
+Bee coordinates the work. [Slice](../../slice/SKILL.md) proposes outcomes and dependencies. Only the coordinator changes the backlog. Workers return evidence and proposed corrections. A request to inspect, plan or catch up leaves files, branches and issues unchanged.
+
+## Keep one record
+
+Find the project's tracker or existing plan for this objective. Follow its conventions, including how it closes work. A Git remote alone doesn't establish a tracker. If the tracker is unavailable or you lack permission to update it, report the gap and proposed changes. Never start a competing record.
+
+If the project has no established tracker or plan, keep one temporary `PLAN.md` on the working integration branch. Identify the branch that collects the work and the final delivery target separately. Respect branch protections. Keep the temporary plan off the final branch when the two differ. For a sole target such as main, keep the plan on a working branch until the final PR and carry a durable handoff through landing. If the path already serves another purpose, leave it intact and agree on a safe location.
+
+Example during a library rollout:
+
+    Source: SPEC.md
+    Integration: integration/loans
+    Final target: main
+
+    | ID | Outcome | Depends on | Status | Source | Working branch |
+    | --- | --- | --- | --- | --- | --- |
+    | 01 | Filter overdue loans via API | — | Delivered | SPEC.md#filter | — |
+    | 02 | Filter the loan list | 01 | In progress | SPEC.md#list | feat/list |
+    | 03 | Export overdue flags | — | Pending | SPEC.md#csv | — |
+
+Keep IDs stable. Link to the current requirement. Add a worker reference when available and a short note for blockers the dependencies cannot express. Keep detailed checks in the execution brief and decisions in the journal. Map the following meanings onto existing tracker states without imposing new labels.
+
+- **Pending** means unclaimed. Start only when prerequisites are delivered and other blockers are clear.
+- **In progress** means claimed or awaiting integration or verification. Record the working branch before dispatch. A green worker branch is still in progress.
+- **Delivered** means the outcome is present and verified on the named integration branch. Clear active ownership. Respect tracker closure rules and outstanding human gates. This does not establish final delivery on another branch.
+
+## Reconcile before dispatch
+
+On entry or resume, compare the current requirements and backlog with the actual integration revision, working branches, diffs, PR bases and merge state. Use available journal evidence to locate work. A fresh checkout must also work without it. Recheck changed or uncertain claims against the intended behaviour using [Prove it works](../../prove-it-works/SKILL.md).
+
+- Verify work that landed before a status update and credit it without reimplementing it. Reopen a disproved outcome and revisit its dependants. If evidence is missing, leave verification open and withhold dependent work until it is resolved.
+- Check active ownership with the host when available. Age, silence and an absent local branch cannot prove abandonment. Leave active work to its owner. For a confirmed handoff, recover the latest useful changes and verify them before continuing.
+- If ownership is uncertain, preserve the original branch and worker reference. Continue independent work. If recovery is necessary and authorised, use a separate branch and isolated workspace from the last confirmed revision. Record both paths. Check for late work and reconcile before accepting a single result. Never write to the original branch or share mutable resources with a possibly live worker.
+
+Choose a ready outcome within the request. Re-read the shared record before claiming or updating it. If another coordinator may be active, establish one writer before dispatch. Stop contested updates on drift and reconcile. A status field alone cannot provide mutual exclusion.
+
+## Advance and checkpoint
+
+Have Slice expand only the ready work being taken up. Give each worker a self-contained brief with the requirement, relevant context and revision, ownership boundaries, expected behaviour, checks and evidence to return. Review and verify the integrated result before marking delivery.
+
+Update the backlog on ownership, dependency or delivery changes. Check coverage against the spec at milestones, on scope changes and before completion. Split, merge, reorder or retire tasks as evidence changes. Repair references and preserve all promised outcomes. Ask before changing the product promise.
+
+Within the authority granted, commit each verified unit. For unattended runs on disposable hosts, save an early recoverable checkpoint and push each completed unit to its authorised working branch before starting the next. Persist backlog updates on the integration branch or tracker. Use durable storage for the journal and evidence. If persistence is unavailable, disclose what would be lost before relying on unattended recovery. On persistent local checkouts follow the project's push cadence. These instructions grant no publishing rights.
+
+Verify the combined outcome on the integration branch. Before final landing, preserve the source, integration revision, target and outstanding checks in a durable handoff such as the final PR. Remove only the temporary plan Bee created, keeping it out of the final diff. Preserve existing plans and tracker history. Verify the intended effects on the final target before claiming completion.
