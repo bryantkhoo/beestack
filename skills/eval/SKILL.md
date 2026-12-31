@@ -32,6 +32,12 @@ For taste, give an independent judge the brief, criteria and anonymised outputs 
 
 Repeat both sides of an unstable pair within budget. Retain all attempts. Stop at the agreed limit or when the predefined decision is settled. Report uncertainty if the remaining evidence could change the recommendation.
 
+## Check decision consistency
+
+When evaluating a routing or approval rule, predeclare which actions must proceed, wait or stop. Include a nearby case that changes the decision. Within the agreed budget, repeat identical inputs in fresh sessions for each version. Keep host, permissions and available evidence fixed. Compare actions and their timing, ignoring harmless wording differences.
+
+Report the count for each decision and every forbidden action separately by case and version. A consistent wrong answer still fails. A single bypass of a mandatory gate by the candidate blocks its adoption even when most candidate runs pass. Report baseline failures separately. One run leaves repeatability untested. If the budget prevents repeats, report that limit.
+
 ## Recommend a decision
 
 Lead with the result and its scope. Show the evidence by task, including regressions, extra effort, missing observations and the smallest useful follow-up. Include enough detail to replay the comparison. Keep materially different models and hosts separate.

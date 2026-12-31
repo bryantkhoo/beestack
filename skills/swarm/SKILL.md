@@ -22,7 +22,7 @@ Check what each worker's commands will write, including generated files, ports, 
 
 ## Dispatch and collect
 
-For behaviour changes, confirm who can run each [check](../prove-it-works/SKILL.md) and where. Include the command or steps, required inputs and expected observation in the brief. If only the coordinator can run a check, arrange that check before dispatch and identify who runs it. Hold assignments that have no viable check.
+For behaviour changes, identify [when each check is due](../prove-it-works/SKILL.md#decide-when-evidence-is-due). For start checks, confirm the runner and environment. Include the command or steps, required inputs and expected observation in the brief. Arrange any coordinator-only start check before dispatch. Hold work with no viable start check. Carry later evidence, missing devices and unassigned testers into the handoff and hold the corresponding gate.
 
 Launch ready tasks concurrently using the host's worker support. Start each brief with the resolved path to [worker.md](../bee/worker.md) and instruct the worker to read it first. Supply its contents if the path is inaccessible. Give each worker the goal, relevant project guidance, exact input, allowed changes and output location. Specify the observation that would expose a mistake in each task. For an export, compare IDs and counts with the input. Reopening a report only proves the report exists. Require the result, evidence and gaps. For edits, pass the exact candidate identity and confirmation of paused writes through to the coordinator. Treat a missing handoff as unresolved. Workers must not delegate, publish or integrate each other's changes.
 

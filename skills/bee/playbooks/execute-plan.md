@@ -17,12 +17,12 @@ For a new system, establish the [walking skeleton](bootstrap.md) before releasin
 Check every prerequisite against the proposed starting revision. Normally the outcome is delivered and its verified effect is present there. For a stack, an unmerged parent can also qualify when all of the following hold.
 
 - Stacking is within the granted scope and respects project rules. The proposed base contains all required changes together. Record the exact parent revisions in the existing plan or PR.
-- The candidate passed integrated verification and independent review on those revisions. Confirm required CI checks passed and inspect unresolved findings. Hold the child for missing evidence, a correctness concern or a pending decision that could change its assumptions.
+- The candidate passed integrated verification and independent review on those revisions. Confirm required CI checks passed and inspect unresolved findings. Hold the child for missing prerequisite evidence, a correctness concern or a pending decision that could change its assumptions. A later acceptance check blocks the child only if it controls that dependency.
 - The interface the child relies on is stable enough that starting now justifies potential rework. Prefer independent work when rebases would cascade through a fragile stack.
 
 A verified parent stays in progress until it meets the backlog's delivery rule. Never close it to release a child. For multiple parents on separate branches, wait for a verified common base or establish one within scope and verify and review the combined result.
 
-Follow [Change](change.md) for each code change. Confirm the task's verification capability and who can exercise it before dispatch. Establish missing capabilities within scope. Respect explicit human gates. Recheck the base and ownership when claiming the work.
+Follow [Change](change.md) for each code change. Confirm the start checks and who can exercise them before dispatch. Establish missing start capabilities within scope. Respect explicit human gates. Recheck the base and ownership when claiming the work.
 
 ## Choose the next work
 

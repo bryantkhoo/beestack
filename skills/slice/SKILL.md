@@ -26,7 +26,7 @@ Name the final integration branch. Show landing order, dependencies and parallel
 
 ## Define checks before implementation
 
-For every planned PR, specify an automated check and a live exercise through the relevant interface. Give the starting state, action and expected result. Choose [evidence](../prove-it-works/SKILL.md) that would expose a plausible mistake. If the team cannot yet run the check, make that capability a prerequisite of the affected work. Say how to prove it is ready. Keep unrelated work independent.
+For every planned PR, specify an automated check and a live exercise through the relevant interface. Give the starting state, action and expected result. Choose [evidence](../prove-it-works/SKILL.md) that would expose a plausible mistake. State [when each check is due](../prove-it-works/SKILL.md#decide-when-evidence-is-due). Establish missing start capabilities before the affected work. For later evidence, record the handoff, any missing tester or capability and how to confirm the result. Keep unrelated work independent.
 
 - For performance-sensitive changes, specify a baseline, repeatable probe and failure threshold. Flag missing measurements or limits.
 - For visual work, carry the agreed experience into the brief. Name the state, viewport and visible relationships that must hold. Specify a plausible rendering that would fail even if the journey succeeds. Include an early preview when later work depends on the layout.
