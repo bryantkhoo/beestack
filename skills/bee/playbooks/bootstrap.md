@@ -16,6 +16,8 @@ Use disposable inputs. Provide a reproducible local start, a readiness check tha
 
 For example, have two isolated clients join a room through the server. Check that both see the same two distinct players. A successful join response alone could hide a stale first client. This exercise says nothing about reconnecting after a dropped connection.
 
+Include the [documentation index, architecture overview and first capability specification](../SKILL.md#preserve-technical-contracts) with the first working path. Trace the real journey through the components and link the repeatable check. Leave future capabilities out until work starts.
+
 ## Prove it can be repeated
 
 Keep setup, commands, expected results, evidence collection and cleanup in the project's existing verifier or development guide. Include essential constraints and uncovered behaviour. Use project-native checks when no verifier skill exists. Use Create a verifier only when requested and available. Its scope stays separate from product edits.

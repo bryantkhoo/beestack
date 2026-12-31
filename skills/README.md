@@ -151,7 +151,7 @@ For Prose alone, install just the `prose` folder in your host’s skills directo
 
 [Technical writing](technical-writing/SKILL.md) uses Prose and reads the guidance for the document at hand. Bee calls it for runbooks, SOPs, specifications, technical documentation and PR descriptions. For tracked work, Bee checks each selected PR against a written requirement. Each PR explains its scope, how the change works and what was verified.
 
-When a change affects a [technical contract](bee/SKILL.md#preserve-technical-contracts), the implementer keeps its specification with the project. For example, a service that gains retry support can document key reuse, conflicts and recovery in its existing API guide. Review checks that the contract remains accurate after temporary files are removed. For standalone use, install the complete `technical-writing` and `prose` folders side by side.
+Each substantive PR updates a [technical specification](bee/SKILL.md#preserve-technical-contracts) by capability. New projects index their architecture and specifications in `docs/README.md`. Existing projects keep their established documentation structure. For example, a service that gains retry support can document key reuse, conflicts and recovery in its existing API guide. Review checks that the contract remains accurate after temporary files are removed. For standalone use, install the complete `technical-writing` and `prose` folders side by side.
 
 | Claude Code | Codex |
 | --- | --- |

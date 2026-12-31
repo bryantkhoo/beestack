@@ -48,9 +48,11 @@ Check verification prerequisites separately under Change.
 
 ## Preserve technical contracts
 
-Before implementation or dispatch, identify new or changed protocols, subsystem boundaries, persistent state, recovery, access restrictions or consequential interactions. These require a maintained project specification. Small changes leaving contracts intact need no new document.
+Every substantive PR must create or update the affected technical specification alongside the implementation. This includes changes to behaviour, invariants, interfaces, subsystem responsibilities, stored state, recovery, access or consequential interactions. Skip purely mechanical edits and corrections that leave these contracts intact.
 
-Reuse an accurate schema, README section or design document, or add a focused reference following project conventions. Give the owner its location, allowed edits and an example to verify. Apply [Technical writing](../technical-writing/SKILL.md). Document agreed constraints before others depend on them. Distinguish proposals from verified behaviour and check the final text against implementation.
+Follow the project's maintained documentation structure. Where none exists, link the root README to `docs/README.md`. Use that index to connect `docs/architecture.md` (components, responsibilities and data flow) with `docs/specs/<capability>.md`. Extend the same capability across PRs. Link authoritative schemas, shared protocols and decision records where relevant. Scattered README notes alone do not provide this structure.
+
+Before implementation or dispatch, name the files, owner and example to verify. Use [Technical writing](../technical-writing/SKILL.md) to connect the agreed requirement to the design and its checks. Record shared constraints before others depend on them. Distinguish proposals from verified behaviour.
 
 Keep the specification usable without temporary plans, worker notes or PR threads. Preserve useful details before cleanup. If authority or confidentiality prevents an update, report privately and hold affected readiness.
 

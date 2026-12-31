@@ -30,7 +30,7 @@ Expand only the work Bee is taking up now into the PR plan below. Defer file lis
 
 ## Plan the selected work
 
-Name the final integration branch. Show landing order, dependencies and parallel work. For each PR, name its branch, immediate base, files it may change and observable result. If verifying it requires a later PR, change the split. Identify any [technical contract](../bee/SKILL.md#preserve-technical-contracts) the change affects. Include its maintained location and verification in the same outcome. Order overlapping edits so two workers never own the same change.
+Name the final integration branch. Show landing order, dependencies and parallel work. For each PR, name its branch, immediate base, files it may change and observable result. If verifying it requires a later PR, change the split. For each substantive PR, include the [specification](../bee/SKILL.md#preserve-technical-contracts) to create or update, its owner and an example to verify. Include affected index and architecture files in scope. Order overlapping writes while independent work proceeds.
 
 ## Define checks before implementation
 
