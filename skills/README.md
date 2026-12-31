@@ -59,6 +59,8 @@ Bee keeps a [Journal](journal/SKILL.md) for long-running, unattended or multi-ph
 | `/journal Start a journal for issue #42, player reconnection.` | `$journal Start a journal for issue #42, player reconnection.` |
 | `/journal Catch me up on #42. What remains unverified?` | `$journal Catch me up on #42. What remains unverified?` |
 
+For a fresh checkout, try “Bee, catch me up on issue #42 without making changes.” Then ask “Resume #42 through review-ready PRs. Leave merging to me.” [Recover](bee/playbooks/recover.md) checks the shared plan, actual branches, PR targets and verification evidence before Bee claims work. If the journal is unavailable, Bee can still recognise completed work and flag gaps.
+
 A catch-up leaves the journal and project unchanged. To continue the work, ask Bee to resume the task. See the [example across two runs](journal/references/example.md).
 
 By default, linked worktrees share a directory under `~/.local/state/beestack/`. Fresh clones and other machines need an explicit path to the same journal. For standalone use, install `journal` and `prose` side by side.
