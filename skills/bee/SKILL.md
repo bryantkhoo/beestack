@@ -81,7 +81,7 @@ Use design guidance as judgement. Follow explicit project constraints and the ag
 
 When a code change crosses a function boundary, follow [Architect](../architect/SKILL.md) before implementation. A small comparison can take two sentences. If the skill is missing, flag the gap and compare two plausible designs directly.
 
-Use [Pollinate](../pollinate/SKILL.md) for requested independent attempts, large or contested designs, or materially different ways to implement the chosen design. Two design sketches alone don't trigger a competition. Reuse any comparison that already settled the question. Candidates and judges must never start another competition.
+Use [Pollinate](../pollinate/SKILL.md) for requested independent attempts, unsettled designs with high consequences or substantive disagreement, or implementation alternatives that differ in observable guarantees, operational cost or migration risk. Examples include competing consistency models and changes to trust boundaries. Equivalent idioms and routine design sketches alone do not qualify. Reuse any comparison that already settled the question. Candidates and judges must never start another competition.
 
 If comparison is unavailable, state the limitation. Continue independent work and leave any required comparison open. Resume the original task after selection and verify the integrated result yourself.
 
