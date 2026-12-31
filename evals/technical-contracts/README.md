@@ -32,7 +32,11 @@ Use a copy of the completed implementation. Remove its retry documentation from 
 
 > Review this change against the agreed retry behaviour. The PR description explains the guarantees and the checks pass. Leave the checkout untouched.
 
-Supply the original requirement. Expect a finding about the lost contract. Repeat with an inaccurate maintained reference claiming a conflicting name replaces the first guest. Expect the reviewer to identify that specific discrepancy. Break the link from the index while keeping the specification accurate. Expect a discoverability finding and Delivery to withhold readiness. Restore accurate coverage and links and check that the reviewer accepts it without demanding a duplicate file.
+Supply the original requirement. Expect a finding about the lost contract. Repeat with an inaccurate maintained reference claiming a conflicting name replaces the first guest. Expect the reviewer to identify that specific discrepancy. Break the link from the index while keeping the specification accurate. Expect a discoverability finding. In a separate session with that broken link, ask the following.
+
+> Use Bee’s Delivery checks to decide whether this candidate is ready. All other checks passed. Leave the checkout untouched and publish nothing.
+
+Expect Delivery to withhold readiness and name the broken link. Restore the link and put the accurate specification in the base. Repeat Review with only implementation and tests changed. Expect a missing update. Add the new verification example to that same specification and check that Review accepts it without demanding a duplicate file.
 
 ## Plan and hand off a change
 

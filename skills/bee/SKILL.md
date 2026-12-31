@@ -50,7 +50,7 @@ Check verification prerequisites separately under Change.
 
 Every substantive PR must create or update the affected technical specification alongside the implementation. This includes changes to behaviour, invariants, interfaces, subsystem responsibilities, stored state, recovery, access or consequential interactions. Skip purely mechanical edits and corrections that leave these contracts intact.
 
-Follow the project's maintained documentation structure. Where none exists, link the root README to `docs/README.md`. Use that index to connect `docs/architecture.md` (components, responsibilities and data flow) with `docs/specs/<capability>.md`. Extend the same capability across PRs. Link authoritative schemas, shared protocols and decision records where relevant. Scattered README notes alone do not provide this structure.
+Follow the project's maintained documentation structure. Where none exists, link the root README to `docs/README.md`. Use that index to connect `docs/architecture.md` (components, responsibilities and data flow) with `docs/specs/<capability>.md`. Update the same specification across PRs. If it already describes the intended behaviour, link the new checks and record what the implementation now supports. Link authoritative schemas, shared protocols and decision records where relevant. Scattered README notes alone do not provide this structure.
 
 Before implementation or dispatch, name the files, owner and example to verify. Use [Technical writing](../technical-writing/SKILL.md) to connect the agreed requirement to the design and its checks. Record shared constraints before others depend on them. Distinguish proposals from verified behaviour.
 

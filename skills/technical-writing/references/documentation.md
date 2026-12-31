@@ -13,7 +13,7 @@ Use the project's spelling for APIs, flags and UI labels. Keep sample inputs con
 
 ## Technical specifications
 
-Link the product requirement and explain what the capability guarantees and why. Describe the relevant interfaces, data model, state transitions and invariants. Explain consequential design choices and their tradeoffs.
+Link the product requirement when shareable or state it here. Explain what the capability guarantees and why. Describe the relevant interfaces, data model, state transitions and invariants. Explain consequential design choices and tradeoffs or link the relevant architecture section.
 
 Trace one input or user action through the responsible component to an observable result. Include the boundaries that change the outcome, such as access rules, ordering, units, retry behaviour, failure recovery or compatibility with stored data. For an interaction, describe the required states and what must remain visible or reachable.
 
