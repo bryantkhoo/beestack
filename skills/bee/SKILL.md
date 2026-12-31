@@ -80,9 +80,9 @@ Follow [Review](../review/SKILL.md) for an explicit code review and for every PR
 
 ## Check delivery
 
-For every interaction change, show the changed behaviour in a recording, preview or before-and-after comparison and wait for human review before merge. Continue independent work.
+Follow [Delivery](playbooks/delivery.md) for PR preparation, supervision, landing or deployment. For status alone, inspect and report without making changes. If the playbook is unavailable, disclose the gap, preserve human gates and verify final branch effects before claiming delivery.
 
-Track each PR's base through the stack. When a parent lands, check the remaining targets, retarget open children within your authority and review the resulting diffs and rerun affected checks. A merged child can still be stranded on its parent's branch. Verify the intended effects on the final integration branch before reporting final delivery. For a temporary backlog on an intermediate branch, follow the playbook’s handoff and cleanup rules. If a change is missing, identify the affected PR and propose or prepare a repair within scope.
+For every interaction change, show the changed behaviour in a recording, preview or before-and-after comparison and wait for human review before merge. Continue independent work.
 
 ## Communicate the decision
 
