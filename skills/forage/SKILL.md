@@ -22,6 +22,20 @@ Track the audience, problem, experience, constraints, assumptions and signs of s
 
 When a commitment conflicts with the goal, explain the consequence. Use [Poke holes](../poke-holes/SKILL.md) for a focused challenge. Use [Pollinate](../pollinate/SKILL.md) for independent alternatives when that would justify the extra work and the user has authorised delegation. Keep the discussion open to changing direction or dropping the idea.
 
+## Walk through the experience
+
+When shaping a product for a possible build, turn the main journeys into short user stories. Name the person, their situation, what they want to achieve and how they know it worked. Start with the first useful outcome. Keep later ideas separate.
+
+For a product with a UI, show the user the experience while it is still cheap to change. Start with the story most likely to expose a wrong assumption. Reuse existing material. Work through the decisions one at a time.
+
+- **Storyboard the journey.** Show a short sequence of frames from the user's point of view. Capture what prompts each action, what changes and what the person sees next. Include another perspective or an interruption when it could change the design.
+- **Wireframe the key moments.** Sketch the important states at the intended screen size. Show what must be visible together, which action takes priority and how the user moves on. Include a crowded, empty or recovery state when it tests the idea. A sequence of annotated wireframes can serve as the storyboard.
+- **Explore visual taste.** Use what the user has already shared about the desired feel. If it is unclear, invite them to describe it first. Show two or three meaningfully different visual directions for a comparable moment. Gather and cite relevant examples, generate original art or UI studies, or combine both. Start with references the user supplied. Reuse an agreed style or design system without reopening it.
+
+Point out what each direction changes for the user. Ask which qualities to keep or avoid. Refine a promising direction when the answer is mixed. Confirm the intended feel separately from the flow and layout. A preference for an illustration, palette or type treatment leaves sample menus, labels and controls open unless the user explicitly adopts them.
+
+Keep narrow discussions narrow. Respect limits on files, research, generation and cost. Sketch in chat when appropriate. If you cannot show visuals, request available references or flag the gap. Describing a style alone does not establish visual agreement. Mark deferred or delegated choices explicitly. Skip screen and style exploration for products without a UI.
+
 ## Learn enough to decide
 
 Choose the cheapest useful way to answer the question. Ask the user about preferences. Investigate factual uncertainty using available reliable sources and cite what informed the decision. Label guesses. For a question about demand, identify the real behaviour that would provide evidence. A working demo alone cannot establish demand.
@@ -40,4 +54,6 @@ Follow existing conventions. When asked to start a record without a convention, 
 
 For exploration, stop when the user has the insight they wanted. For a possible build, identify the next meaningful user outcome and a concrete example of success. Resolve or flag uncertainties that could invalidate that outcome or force expensive rework. Defer questions that only affect later increments. Avoid turning every discussion into a roadmap.
 
-If the user wants a handoff, give a fresh reader enough context to assess the outcome without the conversation. Identify any blocked decisions and what can proceed independently. Stop there. The user chooses whether to invoke Bee for engineering. Bee assesses the requirements independently.
+If the user wants a handoff, give a fresh reader enough context to assess the outcome without the conversation. Connect each agreed story to its key moments and an observable sign of success. For UI work, include accessible references where authorised and describe the agreed visual qualities, rejected traits and details left to the designer. Label illustrative sketches and unresolved choices. A handoff must remain useful after scratch files disappear.
+
+Identify any blocked decisions and what can proceed independently. Stop there. The user chooses whether to invoke Bee for engineering. Bee assesses the requirements independently.
