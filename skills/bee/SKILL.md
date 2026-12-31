@@ -48,8 +48,8 @@ Clear requirements do not prove that the behaviour can be checked. Apply Change 
 Route by the requested result, including when resuming work. A question about a bug does not authorise a fix.
 
 - For investigation, planning or review alone, stay read-only and stop after the requested result. Use [Slice](../slice/SKILL.md) for a plan and [Review](../review/SKILL.md) for a code review. Consult the [backlog](playbooks/backlog.md) read-only when relevant. Resuming an investigation alone never triggers Slice.
-- For sustained implementation across sessions with multiple owners, assess [Orchestrate](playbooks/orchestrate.md) before dispatch. Reassess after bootstrap or a material scope change. Recover an existing coordinator role on resume. If the playbook is missing, report the gap and preserve existing ownership.
-- To implement an agreed plan with multiple independently deliverable outcomes, work across PRs or sessions, or resume tracked implementation, follow [Execute plan](playbooks/execute-plan.md). If unavailable, disclose the gap, reconcile the backlog and use Slice to work sequentially from verified prerequisites. For a routine single change, use Slice only when explicitly asked to plan.
+- For sustained implementation, assess [Orchestrate](playbooks/orchestrate.md) from the requested outcomes before choosing PRs or assigning owners. Repeat after bootstrap and when scope changes. Recover an existing coordinator role on resume. If the playbook is missing, report the gap and preserve existing ownership.
+- To implement multiple independently deliverable outcomes, work across PRs or sessions, or resume tracked implementation, follow [Execute plan](playbooks/execute-plan.md). If unavailable, disclose the gap, reconcile the backlog and use Slice to work sequentially from verified prerequisites. For a routine single change, use Slice only when explicitly asked to plan.
 - For authorised implementation without a first runnable journey, follow [Bootstrap](playbooks/bootstrap.md) for that increment. Reuse an existing working path. A missing task-specific check alone does not trigger bootstrap.
 - For each authorised code change, follow [Change](playbooks/change.md) before editing or dispatching. Reassess dependencies and ownership if the scope grows. If Change is unavailable, disclose the gap and apply Prove it works before implementation or dispatch.
 - For writing alone, use the writing guidance above.
@@ -81,7 +81,9 @@ If comparison is unavailable, state the limitation. Continue independent work an
 
 Use [Swarm](../swarm/SKILL.md) when multiple ready tasks can produce independent results and parallel work would help. Keep coupled work with one owner. Skip Swarm for a single task, planning alone and the workers already managed by Review or Pollinate. If Swarm is missing, handle one assignment at a time and flag any lost coverage. Dedicated coordinators still delegate implementation.
 
-Bee owns the work plan and integration. Check returned changes against the current checkout before applying them and resolve conflicts within scope. In dedicated coordination, return all edits and conflict resolution to an owner.
+Bee owns the plan and integration. Check returned changes against the current checkout before applying them. For each delegated outcome, keep the implementer responsible through review, CI, rebases and conflicts, even after a single Swarm round. Pausing writes preserves responsibility for fixes.
+
+Return findings to that owner with the current base, candidate, affected scope and expected check. Confirm a single writer before resuming edits. Require a fresh candidate and paused writes before integrating again. If several outcomes share a PR, route by affected scope and assign one owner for coupled edits. If the owner cannot return, [recover or transfer ownership](playbooks/orchestrate.md#recover-from-stalls) explicitly. Bee may implement its own scope outside dedicated coordination. Dedicated coordinators delegate all product edits.
 
 ## Record design decisions
 
@@ -91,7 +93,7 @@ When an architectural choice settles or conflicts with an accepted decision, fol
 
 For every project change, including documentation and configuration, independently check the integrated candidate against the original requirement before PR review or reporting success. A worker's report alone cannot establish success. Use the project verifier when relevant. Otherwise use the project's own commands or a safe reproduction. For example, when editing a guide, check affected links and run the project's documentation build if that is how the site is verified.
 
-Investigate failures, repair in-scope defects and rerun affected checks after any edits, including review fixes. Missing tools grant no permission to install a verifier or relax acceptance criteria. State which claims remain open and give a reproducible next step.
+Investigate failures, have the responsible owner repair in-scope defects and rerun affected checks after any edits, including review fixes. Missing tools grant no permission to install a verifier or relax acceptance criteria. State which claims remain open and give a reproducible next step.
 
 ## Review the change
 
@@ -101,7 +103,7 @@ Follow [Review](../review/SKILL.md) for an explicit code review and for every PR
 
 Follow [Delivery](playbooks/delivery.md) for PR preparation, supervision, landing or deployment. For status alone, inspect and report without making changes. If the playbook is unavailable, disclose the gap, preserve human gates and verify final branch effects before claiming delivery.
 
-For every interaction change, show the changed behaviour in a recording, preview or before-and-after comparison and wait for human review before merge. Continue independent work.
+For visual changes, apply [the visual checks](../prove-it-works/SKILL.md#check-visual-requirements) before presenting the result. For every interaction change, show the changed behaviour in a recording, preview or before-and-after comparison and wait for human review before merge. Continue independent work.
 
 ## Communicate the decision
 

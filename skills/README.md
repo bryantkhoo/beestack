@@ -48,7 +48,7 @@ Try “Build the first playable path using the agreed stack. Two clients should 
 
 Use `/review` in Claude Code or `$review` in Codex with the full Bee installation. If your host intercepts the command, use `/bee` or `$bee` and ask for a code review. For example, “Review the changes since main against issue #42. A reconnecting player must keep their original seat.”
 
-[Review](review/SKILL.md) leaves the checkout unchanged. One reviewer checks behaviour and another checks the design. Bee also runs this review for each PR it prepares and handles fixes within the authorised scope. The report flags any missing independent checks.
+[Review](review/SKILL.md) leaves the checkout unchanged. One reviewer checks behaviour, including agreed visual requirements against actual renders. The other checks engineering quality. Bee also runs this review for each PR it prepares and handles fixes within the authorised scope. The report flags any missing independent checks.
 
 ## Deliver a change
 
@@ -58,13 +58,13 @@ Try “Fix duplicate loans and open a PR for my review. Leave merging to me.” 
 
 Ask `/bee` in Claude Code or `$bee` in Codex to “Resume the library rollout from SPEC.md. Check what landed and implement the next unblocked outcome.” For a status check alone, ask “What remains on the rollout? Leave everything unchanged.”
 
-[Slice](slice/SKILL.md) maps dependencies and details the next work. [Bee](bee/playbooks/backlog.md) maintains the existing tracker or a temporary `PLAN.md` on the working integration branch. It checks actual delivery when you resume. A task can be delivered on that branch while release to the final target is still pending.
+[Slice](slice/SKILL.md) maps dependencies and details the next work. When preparing PRs, Bee separates independently reviewable outcomes by default and explains any grouping. [Bee](bee/playbooks/backlog.md) maintains the existing tracker or a temporary `PLAN.md` on the working integration branch. It checks actual delivery when you resume. A task can be delivered on that branch while release to the final target is still pending.
 
 [Execute plan](bee/playbooks/execute-plan.md) schedules work as dependencies clear. Try “Implement the agreed multiplayer plan. Use up to two workers and prepare PRs for my review. You may stack changes on verified and independently reviewed parents. Leave merging to me.” A request for a plan alone stops before implementation.
 
 ## Coordinate a long-running project
 
-Try “Own the multiplayer rollout across sessions. Keep the two-worker limit and prepare the PRs for me to merge.” Bee uses [Orchestrate](bee/playbooks/orchestrate.md) when ongoing supervision warrants a dedicated coordinator. After verifying the first working journey, Bee assigns implementation to owners and independently checks their results. A fresh session can resume from the shared plan and evidence. Unattended work depends on the host keeping workers active.
+Try “Own the multiplayer rollout across sessions. Keep the two-worker limit and prepare the PRs for me to merge.” Bee uses [Orchestrate](bee/playbooks/orchestrate.md) when a sustained milestone has independently verifiable outcomes for multiple owners and the team can isolate work, recover state and exercise a working journey. Bee delegates implementation, even if the work could finish today. Owners handle their fixes through review and CI. Bee verifies the combined result. A fresh session can resume from the shared plan and evidence. Unattended work depends on the host keeping workers active.
 
 ## Pick up work across sessions
 
