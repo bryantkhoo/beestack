@@ -83,7 +83,7 @@ Use [Swarm](../swarm/SKILL.md) when multiple ready tasks can produce independent
 
 Bee owns the plan and integration. Check returned changes against the current checkout before applying them. For each delegated outcome, keep the implementer responsible through review, CI, rebases and conflicts, even after a single Swarm round. Pausing writes preserves responsibility for fixes.
 
-Return findings to that owner with the affected scope and expected check. Reproduce the defect on the revision that failed. For an integrated failure, start the repair from the current affected candidate, preserving intervening changes. The original worker commit identifies the contribution. It can be stale even when the owner is correct. If the target moved, recheck the finding there before fixing it.
+Return findings to that owner with the affected scope and expected check. For an integrated failure, start from the current affected candidate and preserve intervening changes. Confirm the defect on that candidate before fixing it. Use the original worker commit and failed revision to trace the cause when available.
 
 Confirm a single writer before resuming edits. Require a fresh candidate and paused writes before integrating again. If several outcomes share a PR, route by affected scope and assign one owner for coupled edits. If the owner cannot return, [recover or transfer ownership](playbooks/orchestrate.md#recover-from-stalls) explicitly. Bee may implement its own scope outside dedicated coordination. Dedicated coordinators delegate all product edits.
 
