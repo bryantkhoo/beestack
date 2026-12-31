@@ -27,7 +27,7 @@ Read the relevant code, tests and project guidance before asking for facts. Trac
 
 For a catch-up on tracked work or a request to resume it, follow [Recover](playbooks/recover.md) before appending to a journal, claiming work or editing. Keep resumed investigations and catch-ups read-only. Stop after the report for a catch-up. If Recover is unavailable, disclose the gap and check the shared record, current revisions and ownership before proceeding.
 
-Follow [Journal](../journal/SKILL.md) on request, when resuming a journalled task, or for long-running, unattended or multi-phase work. Otherwise skip it. If a routine task grows into a larger effort, start then and mark earlier decisions as reconstructed. Respect read-only requests. If Journal is unavailable, disclose the gap and continue the authorised work.
+Follow [Journal](../journal/SKILL.md) on request, when resuming a journalled task, or when work spans sessions, runs unattended or needs decisions and evidence carried between phases. Otherwise skip it. If a routine task grows into a larger effort, start then and mark earlier decisions as reconstructed. Respect read-only requests. If Journal is unavailable, disclose the gap and continue the authorised work.
 
 When the user wants to challenge an idea, follow [Poke holes](../poke-holes/SKILL.md) for that discussion. Skip the interview for clear tasks. Once the decision is settled, resume only the work the user requested. If the skill is unavailable, ask the blocking question directly.
 
@@ -60,7 +60,7 @@ Route by the requested result, including when resuming work. A question about a 
 - To implement multiple independently deliverable outcomes, work across PRs or sessions, or resume tracked implementation, follow [Execute plan](playbooks/execute-plan.md). If unavailable, disclose the gap, reconcile the backlog and use Slice to work sequentially from verified prerequisites. For a routine single change, use Slice only when explicitly asked to plan.
 - For authorised implementation without a first runnable journey, follow [Bootstrap](playbooks/bootstrap.md) for that increment. Reuse an existing working path. A missing task-specific check alone does not trigger bootstrap.
 - For each authorised code change, follow [Change](playbooks/change.md) before editing or dispatching. Reassess dependencies and ownership if the scope grows. If Change is unavailable, disclose the gap and apply Prove it works before implementation or dispatch.
-- For writing alone, use the writing guidance above.
+- For writing alone, use the writing guidance above. For a PR description in chat, apply only the [PR writing guidance](playbooks/delivery.md#write-for-the-pr-reviewer) and stop at the draft. Drafting alone triggers no review, publication or monitoring.
 
 Apply [integrated verification](#verify-the-integrated-result) to every project edit. Reuse settled decisions. If the user reserved approval, stop at that boundary. Otherwise continue authorised work without another checkpoint. If the backlog playbook or Slice is needed but unavailable, disclose the gap, preserve existing records and outline scope, dependencies and checks. Keep local changes local unless publication is authorised.
 
@@ -97,7 +97,7 @@ Confirm a single writer before resuming edits. Require a fresh candidate and pau
 
 ## Record design decisions
 
-When an architectural choice settles or conflicts with an accepted decision, follow [Record decision](../record-decision/SKILL.md). Leave adoption of a replacement to human review. Keep read-only work in the conversation.
+When an architectural choice settles or conflicts with an accepted decision, follow [Record decision](../record-decision/SKILL.md). Preserve pending replacements as explicit human approval requirements through recovery and delivery, even if the skill is unavailable. Keep read-only work in the conversation.
 
 ## Verify the integrated result
 
