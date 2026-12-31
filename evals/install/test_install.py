@@ -74,6 +74,27 @@ class Installation(unittest.TestCase):
         self.assertIn("modified", self.cli("doctor", ok=False))
         self.cli("update", ok=False)
 
+    def test_changed_active_snapshot(self):
+        self.cli("install")
+        original = self.bee.resolve()
+        (self.bee / "SKILL.md").write_text("local")
+        (self.repo / "skills/bee/SKILL.md").write_text("new")
+        self.commit()
+        for command in ("doctor", "update"):
+            self.assertIn("modified", self.cli(command, ok=False))
+        self.assertEqual(original, self.bee.resolve())
+
+    def test_obsolete_managed_link(self):
+        extra = self.repo / "skills/extra"
+        extra.mkdir()
+        (extra / "SKILL.md").write_text("optional")
+        self.commit()
+        self.cli("install")
+        for command in ("doctor", "update"):
+            error = self.cli(command, "--ref", "HEAD~", ok=False)
+            self.assertIn("Obsolete managed link", error)
+        self.assertTrue((self.bee.parent / "extra").is_dir())
+
     def test_incomplete_source(self):
         (self.repo / "skills/prose/SKILL.md").unlink()
         self.commit()

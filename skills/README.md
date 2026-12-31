@@ -33,7 +33,7 @@ python3 beestack.py update --root "$ROOT" --host both --ref origin/main
 python3 beestack.py doctor --root "$ROOT" --host both --ref origin/main
 ```
 
-Update also creates missing links. It switches one host at a time. After interruption, run doctor and repeat the update. For collisions, inspect the reported paths. Back up only confirmed old BeeStack entries outside the skill directories before retrying. Leave unrelated skills alone. If a snapshot was modified, preserve the damaged directory outside the cache before reinstalling that revision.
+Update also creates missing links. It switches one host at a time. After interruption, run doctor and repeat the update. For collisions, inspect the reported paths. Back up only confirmed old BeeStack entries outside the skill directories before retrying. If a target release drops a skill, move its reported obsolete managed link outside the host directory before switching. Leave unrelated skills alone. Keep both commits available locally so Doctor can verify the active and requested snapshots. If a snapshot was modified, preserve the damaged directory outside the cache before reinstalling that revision.
 
 Start a fresh host session after changes. Confirm the Bee path and revision there. Doctor cannot establish which instructions a running session loaded. For a manual installation, keep all sibling skill folders together and check their resolved checkout, commit and local changes yourself.
 

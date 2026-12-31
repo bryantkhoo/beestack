@@ -76,6 +76,7 @@ def manage(action, root, host, ref):
         print("Requested snapshot absent")
 
     problems, missing, switches = [], [], []
+    checked = {snapshot}
     for key, parent in HOSTS.items():
         if host not in (key, "both"):
             continue
@@ -92,6 +93,17 @@ def manage(action, root, host, ref):
         elif exists(current):
             raise ValueError(f"Occupied pointer {current}")
         print(f"{key} managed revision {old.name if old else 'none'}")
+        if old and old not in checked:
+            if old.is_symlink() or not old.is_dir():
+                raise ValueError(f"Invalid active snapshot {old}")
+            _, active_files, _ = release(old.name)
+            validate_tree(old, active_files)
+            checked.add(old)
+        if directory.is_dir():
+            for link in directory.iterdir():
+                if (link.name not in names and link.is_symlink()
+                        and os.readlink(link) == str(current / "skills" / link.name)):
+                    problems.append(f"Obsolete managed link {link}")
         if old != snapshot:
             if action == "doctor" or (old and action == "install"):
                 problems.append(f"{key} requires install or update")
