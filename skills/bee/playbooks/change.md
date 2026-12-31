@@ -4,7 +4,7 @@ Reuse the agreed outcome, constraints and any current evidence from planning. Fo
 
 ## Before editing or dispatching
 
-Apply [Prove it works](../../prove-it-works/SKILL.md) before implementation or dispatch. It defines the evidence required for defects, ordinary features and critical invariants. Identify who can run the check, where and with which inputs.
+Apply [Prove it works](../../prove-it-works/SKILL.md) before implementation or dispatch. It defines the evidence required for defects, ordinary features and critical invariants. Identify who can run each check, where, with which inputs and [which gate it controls](../../prove-it-works/SKILL.md#decide-when-evidence-is-due).
 
 Record the specific action and expected effect in the brief. Use the same capability check whether Bee implements directly or delegates.
 

@@ -47,7 +47,7 @@ Record what was checked, whether independent review ran and what remains open by
 
 ## Leave a resume point
 
-Append the outcome and any next step. The last `Status:` line governs discovery. Use `active` for ongoing work and `paused` for a handover or blocker. Retire with `completed` only after verifying the intended outcome on the final target, or `abandoned` on explicit instruction. Preserve the file.
+Append the outcome and any next step. The last `Status:` line governs discovery. Use `active` for ongoing work and `paused` for a handover or blocker. When the requested work ends at review-ready PRs, report that handoff as fulfilled and keep the delivery journal paused until landing is verified. Retire with `completed` only after verifying the intended outcome on the final target, or `abandoned` on explicit instruction. Preserve the file.
 
 Read back the last entry. If saving failed, report the gap and return the unsaved, sanitised details to the caller.
 
