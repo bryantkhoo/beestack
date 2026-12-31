@@ -14,13 +14,15 @@ Check the [technical contract](../SKILL.md#preserve-technical-contracts) in the 
 
 ## Write for the PR reviewer
 
-For each PR description, even a draft in chat or a child in a stack, follow [Technical writing](../../technical-writing/SKILL.md) and the project template. Keep simple changes brief. Use only links, identifiers, examples and evidence cleared for the audience. If reviewers need restricted details, flag the gap privately and keep readiness open.
+Use [Technical writing](../../technical-writing/SKILL.md) and its [PR guidance](../../technical-writing/references/pull-requests.md) for every body, including stack children and drafts in chat. Follow the project template. Use only audience-cleared details. If the writing guidance is missing, use the checks below on the draft. Check the draft against the available diff and [repeatable evidence](../../prove-it-works/SKILL.md#preserve-evidence-before-cleanup). For a draft-only request, disclose gaps and stop in chat.
 
-- Link the specific issue or requirement and the maintained technical specification where applicable. Name the tracked outcome and parent PRs. For combined changes, explain why they belong together and give the reading order and checks per outcome. Explain what changes against the immediate base, what stays outside scope and one acceptance example. If reviewers cannot access the requirement, include a self-contained summary.
-- Trace a concrete case through the implementation and tests. Explain the consequential choice and relevant failure behaviour. For documentation alone, explain the changed guidance and its consequences.
-- Link or include [repeatable evidence](../../prove-it-works/SKILL.md#preserve-evidence-before-cleanup) for consequential claims. Give the check and result on the tested revision, significant review findings and remaining gaps. For visual changes, identify the state and revision each preview shows.
+After authorised publication or updates, read back the actual body alongside the current base and head. Before reporting readiness, check it as a reviewer new to the change.
 
-Check the draft against the available diff and identify any missing evidence. Only after authorised publication, read back the published description against the current diff. Pin repository file links to the relevant revision and confirm each target exists. Give a path and heading when a URL cannot be verified. Explain how to generate local evidence when no shared copy exists. Correct stale details within scope or provide a local draft and disclose the gap.
+- Can they find the outcome, parent contributions, example and technical reasoning without the session history?
+- Are applicable requirement and contract links present, pinned and pointing to the intended sections? Check preview links and rendering where available. If links cannot be verified, give paths and headings. If sharing is unavailable, check the safe summary and local reproduction instructions.
+- Do checks, preview captions and review findings match the revisions they describe? Are outstanding decisions distinct from completed verification?
+
+Fix omissions within authority and recheck the published result. Otherwise provide a corrected draft privately. Keep readiness open if reviewers lack essential information. Report restricted gaps privately. Never expose sensitive evidence to satisfy a checklist.
 
 ## Follow checks and feedback
 
