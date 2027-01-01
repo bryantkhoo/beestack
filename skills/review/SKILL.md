@@ -22,7 +22,7 @@ Start two fresh reviewers in parallel when available. Give each the resolved pat
 
 Trace the requirement through a real caller. Look for missing behaviour, regressions, unintended changes and tests that would pass with a broken implementation. Use [Prove it works](../prove-it-works/SKILL.md). Give a reproduction with expected and actual results or a concrete counterexample traced through the code. Label what you ran. Flag any essential check you could not perform.
 
-For visual requirements, independently inspect the relevant rendered states against the brief using [Prove it works](../prove-it-works/SKILL.md#check-visual-requirements). Identify any mismatch by state and viewport. If a render is missing or stale, report the specific gap. Leave matters of taste to the human reviewer.
+For a new look, check the [source of visual direction](../bee/SKILL.md#check-the-specification-before-building). Flag an unresolved choice even when the rendering matches an agent’s own mockup. For visual requirements, independently inspect the relevant rendered states against the brief using [Prove it works](../prove-it-works/SKILL.md#check-visual-requirements). Identify any mismatch by state and viewport. If a render is missing or stale, report the specific gap. Leave matters of taste to the human reviewer.
 
 ### Engineering
 
