@@ -10,6 +10,8 @@ Choose the smallest user action that crosses the important boundaries and produc
 
 ## Build the walking skeleton
 
+For a new UI, check [visual direction](../SKILL.md#check-the-specification-before-building) before the first styled prototype.
+
 Follow [Change](change.md) for the first increment. Use the first-path rule in [Prove it works](../../prove-it-works/SKILL.md). Bee can implement this increment directly. Research, design and isolated verification setup can proceed in parallel. Hold dependent feature assignments until Bee has reproduced the journey.
 
 Use disposable inputs. Provide a reproducible local start, a readiness check that identifies the candidate, an automated check of the outcome and a repeatable way to exercise the public interface. One automated journey can cover both. Check the effect behind the response when they can disagree.
