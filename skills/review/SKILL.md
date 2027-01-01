@@ -1,6 +1,6 @@
 ---
 name: review
-description: Review a change for correctness and engineering quality in two independent passes. Use on explicit request or before Bee presents a PR.
+description: Review a change for correctness and engineering quality with independent coverage matched to risk. Use on explicit request or before Bee presents a PR.
 disable-model-invocation: true
 ---
 
@@ -10,13 +10,17 @@ Review the requested change and return findings to the caller. Direct invocation
 
 ## Fix the scope
 
-Identify the intended outcome, its source, the immediate base and the exact candidate. For a PR use its merge base and head. For local work include relevant staged, unstaged and new files. Give both reviewers the same snapshot. If it changes mid-review, identify and check the uncovered changes before claiming coverage.
+Identify the intended outcome, its source, the immediate base and the exact candidate. For a PR use its merge base and head. For local work include relevant staged, unstaged and new files. Give reviewers the same snapshot. If it changes mid-review, identify and check the uncovered changes before claiming coverage.
 
 Read the request, linked issue, accepted decisions and project guidance. If the requirement is missing, check what you can and mark intent unverified. Never infer the promised behaviour from the patch.
 
-## Get two independent readings
+## Choose independent coverage
 
-Start two fresh reviewers in parallel when available. Give each the resolved path to [worker.md](../bee/worker.md) to read first, the scope above, project instructions, read-only access and just its own brief below. Exclude the implementer's defence, conversation history and other findings. Keep probes isolated from the checkout and from each other.
+Follow stricter project or user requirements. Use two fresh reviewers for strict or two-pass reviews and high or uncertain risk. Separate correctness from engineering. Examples include permissions, private data, payments, durable writes, concurrent state and timing-sensitive gestures. Judge the possible failure across the whole diff.
+
+Otherwise use one independent reviewer covering both briefs. For purely mechanical or prose-only PRs Bee may check both directly only when behaviour, contracts, examples and operating instructions are unchanged and no higher coverage applies, including stack requirements. State the choice and why. Escalate when findings or edits raise risk.
+
+Run separate reviews concurrently when capacity permits. Give each the resolved path to [worker.md](../bee/worker.md) to read first, the scope above, project instructions, read-only access and its assigned brief or briefs below. Exclude the implementer's defence, conversation history and other findings. Keep probes isolated from the checkout and from each other.
 
 ### Correctness
 
@@ -42,8 +46,8 @@ Check each claim against the candidate. Rerun disputed reproductions where possi
 
 Bee decides what to fix and explains consequential rejections or deferrals. Resolve confirmed in-scope defects, unmet requirements and mandatory rule violations before calling the PR ready. If blocked, name what remains open. For design concerns, weigh the cost of fixing now against deferring and the agreed scope. Keep unrelated work separate.
 
-Route each accepted finding to the [responsible implementer](../bee/SKILL.md#coordinate-independent-work), including after integration. Bee verifies the integrated result. After any fix, compare the updated candidate with the last reviewed revision. Account for the entire intervening diff, including unrelated edits. Have both original reviewers apply their briefs to the changed lines and affected behaviour, including callers and adjacent cases. Recheck accepted findings against the updated candidate. For example, a duplicate-loan fix must still allow the first loan. Reuse prior findings for unaffected work. If the design changes materially, rerun both briefs across the affected scope.
+Send findings to the [owner](../bee/SKILL.md#coordinate-independent-work). Bee verifies the integrated fix. Reassess risk across the full candidate. Require a full reading for each newly required independent brief. Existing reviewers check the entire intervening diff, affected callers and adjacent cases. Reuse findings only for unchanged scope with the required independence. For a changed design recheck both briefs across its effects.
 
-Use a fresh independent reviewer for any unavailable reviewer or disclose the gap. If the prior revision cannot be established, review the full candidate. Repeat for subsequent edits. For recurring findings on the same evidence, apply [the continuation rules](../bee/playbooks/execute-plan.md#decide-whether-to-continue). Leave unresolved findings and unreviewed changes open.
+Replace unavailable reviewers or disclose the gap and hold readiness when independence is required. If the prior revision cannot be established, review the full candidate. Repeat for subsequent edits. For recurring findings on the same evidence, apply [the continuation rules](../bee/playbooks/execute-plan.md#decide-whether-to-continue). Leave unresolved findings and unreviewed changes open.
 
 In the PR, state what was reviewed and any gaps. Mention significant fixes with evidence, consequential tradeoffs and open concerns. A clean review needs one line. Keep detail in an existing journal when relevant. Create no separate review log.

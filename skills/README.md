@@ -73,7 +73,7 @@ Bee and Review use [engineering practice](bee/playbooks/engineering.md) for idio
 
 Use `/review` in Claude Code or `$review` in Codex with the full Bee installation. If your host intercepts the command, use `/bee` or `$bee` and ask for a code review. For example, “Review the changes since main against issue #42. A reconnecting player must keep their original seat.”
 
-[Review](review/SKILL.md) leaves the checkout unchanged. One reviewer checks behaviour, including agreed visual requirements against actual renders. The other checks engineering quality. Bee also runs this review for each PR it prepares and handles fixes within the authorised scope. The report flags any missing independent checks.
+[Review](review/SKILL.md) checks correctness and engineering quality without editing. Bee uses two independent reviewers for high or uncertain risk and strict review, one for bounded changes and direct checks for eligible mechanical PRs. It reports gaps and routes fixes to owners.
 
 ## Deliver a change
 
