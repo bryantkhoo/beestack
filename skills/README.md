@@ -89,7 +89,7 @@ Ask `/bee` in Claude Code or `$bee` in Codex to “Resume the library rollout fr
 
 ## Coordinate a long-running project
 
-Try “Own the multiplayer rollout across sessions. Keep the two-worker limit and prepare the PRs for me to merge.” Bee uses [Orchestrate](bee/playbooks/orchestrate.md) when a sustained milestone has independently verifiable outcomes for multiple owners and the team can isolate work, recover state and exercise a working journey. Bee delegates implementation, even if the work could finish today. Owners handle their fixes through review and CI. Bee verifies the combined result. A fresh session can resume from the shared plan and evidence. Unattended work depends on the host keeping workers active.
+Try “Own the multiplayer rollout across sessions. Keep the two-worker limit and prepare the PRs for me to merge.” Bee uses [Orchestrate](bee/playbooks/orchestrate.md) when a sustained milestone has independently verifiable outcomes for multiple owners and the team can isolate work, recover state and exercise a working journey or its independent first steps. Bee delegates implementation, even if the work could finish today. Owners handle their fixes through review and CI. Bee verifies the combined result. A fresh session can resume from the shared plan and evidence. Unattended work depends on the host keeping workers active.
 
 ## Pick up work across sessions
 
