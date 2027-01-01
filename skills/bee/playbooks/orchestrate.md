@@ -18,6 +18,8 @@ Once ready, record the switch and why in the shared plan or tracker used by the 
 
 For the rest of this objective, Bee coordinates even when only one task is ready. This overrides direct implementation and sequential fallbacks in Bee, Execute plan and Swarm. Bee never authors product edits, tests, fixes or conflict resolutions in this role. If worker access disappears, checkpoint, continue available coordination and report the blocked work.
 
+Keep the [specifications](../SKILL.md#preserve-technical-contracts) coherent across PRs. Assign shared index and architecture edits to one writer at a time in landing order. Delegate any corrections. Independent capability work can proceed in parallel.
+
 Use [Bee's worker instructions](../worker.md) for every owner. Dispatch a single owner directly or use [Swarm](../../swarm/SKILL.md) for independent assignments. Record the owner, branch, starting revision and current candidate in the existing tracker or plan. Require a candidate identifier and confirmation of paused writes in every implementation handoff. Provide the task brief, verified inputs, allowed files, acceptance checks, evidence to return and relevant decisions. Confirm the task-specific check before dispatch. Workers cannot expand scope, delegate or publish.
 
 Follow [Bee’s ownership rules](../SKILL.md#coordinate-independent-work) for each outcome, including work first implemented by Bee during bootstrap. At the switch, name an owner for follow-up on that work.
