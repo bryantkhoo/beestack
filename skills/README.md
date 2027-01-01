@@ -83,7 +83,7 @@ Try “Fix duplicate loans and open a PR for my review. Leave merging to me.” 
 
 Ask `/bee` in Claude Code or `$bee` in Codex to “Resume the library rollout from SPEC.md. Check what landed and implement the next unblocked outcome.” For a status check alone, ask “What remains on the rollout? Leave everything unchanged.”
 
-[Slice](slice/SKILL.md) maps dependencies and details the next work. When preparing PRs, Bee separates independently reviewable outcomes by default and explains any grouping. [Bee](bee/playbooks/backlog.md) maintains the existing tracker or a temporary `PLAN.md` on the working integration branch. It checks actual delivery when you resume. A task can be delivered on that branch while release to the final target is still pending.
+[Slice](slice/SKILL.md) maps dependencies and details the next work. When preparing PRs, Bee groups changes by what reviewers can accept and roll back together, explaining the split. [Bee](bee/playbooks/backlog.md) maintains the existing tracker or a temporary `PLAN.md` on the working integration branch. It checks actual delivery when you resume. A task can be delivered on that branch while release to the final target is still pending.
 
 [Execute plan](bee/playbooks/execute-plan.md) schedules work as dependencies clear. Try “Implement the agreed multiplayer plan. Use up to two workers and prepare PRs for my review. You may stack changes on verified and independently reviewed parents. Leave merging to me.” A request for a plan alone stops before implementation.
 
