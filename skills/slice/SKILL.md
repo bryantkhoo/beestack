@@ -14,15 +14,15 @@ Trace one case through project guidance, prior decisions, code and tests. Reuse 
 
 State the goal, exclusions and what must stay true. Pair each unresolved decision with the work it blocks. Keep independent work moving.
 
-Identify outcomes before counting PRs. When PRs are in scope, default to a separate PR for each outcome a reviewer can verify and accept independently on its proposed base. Keep changes together when they must land atomically, separate checks would mislead, or the user or project requires it. Explain the constraint. Shared timing or a shared milestone alone is insufficient. Keep tests and evidence with the behaviour they establish.
+Plan one coherent decision per PR. Keep the behaviour, specs, checks and evidence together. Group changes when a reviewer can accept and safely roll them back together and a split would duplicate the same contract or verification. Separate independent user goals, risks or rollback decisions. Respect explicit delivery limits.
 
 ## Recheck grouped changes
 
 Before dispatch, when interfaces settle and on the actual diff, check for multiple behaviours even with one owner. Inspect authored changes separately from generated output. Size prompts scrutiny and never forces a split.
 
-Remove each optional feature in turn on paper. If the remaining outcome still works and can be verified, plan the feature separately within delivery limits. For example, prove a playable table with default portraits before adding an avatar editor. Keep each outcome’s checks and specification with it.
+Try a split. A preference editor and its save acknowledgement share one correctness check. A separately useful avatar editor should not delay a playable table. Removability alone settles neither case.
 
-For a large change kept together, name a plausible split and what would break or which delivery constraint rules it out. An incompatible protocol switch may need both ends together. Give the reviewer a reading order and checks for each part.
+For large groups, compare the cost of the split with the risks of reviewing and reverting together. Explain the choice, reading order and checks for each part.
 
 ## Map the scope
 
