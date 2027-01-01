@@ -26,6 +26,8 @@ Keep IDs stable. Link to the current requirement. Add a worker reference when av
 - **In progress** means claimed or awaiting integration or verification. Record the working branch before dispatch. A green worker branch is still in progress.
 - **Delivered** means the outcome is present and verified on the named integration branch. End the active writing assignment. Retain the implementation owner, paused write status, handed-off revision and integrated revision for follow-up through review and landing. Respect tracker closure rules and outstanding human gates. This does not establish final delivery on another branch.
 
+For several branches, optionally pipe an existing plan’s temporary [status snapshot](../scripts/status.md) into the read-only helper. Reconcile changes instead of copying activity logs into the plan.
+
 ## Reconcile before dispatch
 
 On entry, compare requirements, ownership and actual revisions before selecting work. For an existing objective, use [Recover](recover.md) to reconcile outcomes. Reuse a current reconciliation from Bee. Apply the ownership checks below before writing or dispatching.

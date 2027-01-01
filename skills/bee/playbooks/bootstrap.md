@@ -26,7 +26,7 @@ Include the [documentation index, architecture overview and first capability spe
 
 Give maintainers one documented way to run the accumulated checks from a clean checkout. Reuse project commands and group fast, integration and end-to-end checks where their prerequisites differ. Document setup, expected results, evidence, cleanup and coverage gaps. Use project-native checks when no verifier skill exists. Use Create a verifier only when requested and available.
 
-Inspect existing automation, permissions and cost limits. When authorised and feasible within budget, include CI with the first working path. Extend the existing pipeline or add a minimal workflow. Run documented checks from a clean checkout with least privilege and no deployment. Match project triggers, including PRs targeting stack branches. If CI is unavailable, record the constraint, local substitute and what would enable CI.
+Separate preparing CI from running it. Check project policy, triggers, authorisation and budget. Extend existing CI or add a minimal least-privilege workflow with the first path when permitted. Match the delivery model, including stack targets for stacked PRs. Never deploy. If cost or execution authority is unclear, keep new triggers inert (for example, a manual workflow) and exercise the job commands locally. Avoid publishing changes that would trigger unauthorised runs. Report what is configured, locally verified, hosted and still required. Missing required CI holds readiness.
 
 For required cases, [enforce execution](../../prove-it-works/SKILL.md#check-the-result) in the workflow itself and exercise its failure paths.
 
