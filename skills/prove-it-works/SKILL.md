@@ -44,15 +44,25 @@ For example, a calendar promises side-by-side shifts during scheduling. A list s
 
 Use the project's verifier or the shortest reliable check through the relevant public interface. Confirm the candidate, starting state and identity. Use isolated data. Preserve the steps and sanitised result, then clean up what you created.
 
+Compare expected checks with the cases actually executed. Inspect skips, filters, empty suites and disabled jobs even after a successful exit. Distinguish passed and failed checks from skipped (excluded), blocked (a prerequisite is unavailable) and unverified (no reliable result). Name missing cases, the reason and how to run them. Hold the gate for any required observation still missing.
+
+For recurring omissions, use [engineering practice](../bee/playbooks/engineering.md) when available. Propose a check that rejects missing or skipped required cases and accepts an executed pass. Keep read-only assessments in chat.
+
 ## Preserve evidence before cleanup
 
-For each claim supporting a gate or consequential decision, make the check repeatable from the handoff. Link existing tests or durable, authorised artifacts. Include the tested revision, necessary setup, inputs (including seeds), command or manual steps, expected observation and sanitised result. For custom probes preserve the code or enough detail to recreate it. A count or a temporary path alone cannot support the claim.
+For each claim supporting a gate or consequential decision, make the check repeatable from the handoff. Link existing tests or durable, authorised artifacts. Include the tested revision and relevant base, environment, necessary setup, inputs (including seeds), command or manual steps, expected observation and sanitised result. For custom probes preserve the code or enough detail to recreate it. A count or a temporary path alone cannot support the claim.
 
 Before deleting the only copy, check that a fresh reviewer can recover the evidence without the worker, private journal or temporary plan. If evidence is lost, rerun or replace the check within scope. Otherwise mark the claim unverified and hold only the gate it controls. Label incidental observations separately. Never publish restricted material or require a new report for routine checks.
+
+## Reuse evidence
+
+Keep the check, outcome, evidence link and conditions that could invalidate it together in the existing record. On a new revision, compare the intervening changes, dependencies, inputs and environment. Reuse unaffected observations with their original revision and explain why they still apply. Rerun affected or uncertain checks. A colour change may preserve database recovery evidence. Changing snapshot decoding invalidates it. Always perform required current-revision checks, independent review and combined milestone verification.
 
 ## Judge the result
 
 Check each meaningful increment. Rerun the same reproduction against the fix and check the integrated result. A useful regression test catches the defect while allowing a different correct implementation. Avoid deriving the expected value with the code under test.
+
+For confirmed defects, including review findings, keep a regression test when practical. Show it fails for the expected reason on the broken revision and passes after the fix. Use an isolated copy if needed. If impractical, preserve the reproduction and explain the gap. For stateful logic, consider seeded replay, invariant checks or fuzzing where they expose risks missed by examples. Preserve failing inputs.
 
 - **Confirmed** means the required observations agree with the expectation on this candidate. Limit the claim to the cases exercised.
 - **Defect** means a reliable counterexample contradicts the requirement. One counterexample can settle that question even if other cases remain untested.

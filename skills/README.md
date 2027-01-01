@@ -65,6 +65,10 @@ Try “Build the first playable path using the agreed stack. Two clients should 
 
 For a browser product, a network probe alone leaves bootstrap open. Bee demonstrates a user action in the browser, then [prioritises the first usable milestone](bee/playbooks/execute-plan.md#protect-the-first-usable-milestone). Owners extend shared verification commands and preserve the agreed visual direction in the project. During a rollout, the plan tracks unfinished work and the [next eligible merge](bee/playbooks/delivery.md#hand-off-or-land). A stop leaves recovery details in chat.
 
+## Check engineering quality
+
+Bee and Review use [engineering practice](bee/playbooks/engineering.md) for idioms, types and comments. Go changes have [specific guidance](bee/playbooks/go.md). [Verification](prove-it-works/SKILL.md#check-the-result) distinguishes skipped checks from passing cases, records which evidence still applies and preserves regression examples. For example, a green suite that skipped the required restart test leaves recovery unverified.
+
 ## Review a change
 
 Use `/review` in Claude Code or `$review` in Codex with the full Bee installation. If your host intercepts the command, use `/bee` or `$bee` and ask for a code review. For example, “Review the changes since main against issue #42. A reconnecting player must keep their original seat.”

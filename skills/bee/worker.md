@@ -8,4 +8,6 @@ Check the actual candidate against the agreed outcome. Return the result, the ev
 
 For substantive changes, use [Technical writing](../technical-writing/SKILL.md) to create or update the [capability specification](SKILL.md#preserve-technical-contracts) alongside the implementation. Return its location and the example you checked. If the needed edit falls outside your brief, report it to Bee before handoff.
 
+Summarise checks actually run, gaps and decisions needed. Link reproducible evidence and keep large logs out of handoffs.
+
 For any edit, identify the exact candidate at handoff by commit or by base revision and immutable patch including new files. Pause writes, confirm that pause to the coordinator and wait for explicit reassignment before editing again.

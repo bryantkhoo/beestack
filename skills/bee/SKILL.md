@@ -80,6 +80,7 @@ Read applicable files relative to this skill. Report missing guidance and contin
 | Add a dependency, configuration, abstraction or shared code? | [Simplicity](../simplicity/SKILL.md) |
 | Choose an interface or decide who owns a repeated decision? | [Deep modules](../deep-modules/SKILL.md) |
 | Represent a business rule, identity or state transition? | [Domain modelling](../domain-modelling/SKILL.md) |
+| Write or review code, types or comments? | [Engineering practice](playbooks/engineering.md) |
 | Plan, implement or verify a behaviour change? | [Prove it works](../prove-it-works/SKILL.md) |
 
 Compare conflicting guidance on the same concrete change. Prefer the simplest idiomatic design that meets project constraints and agreed behaviour.
@@ -112,7 +113,7 @@ For new behaviour, have the implementation owner include applicable regression c
 
 Before PR review or claiming success, independently check every integrated edit against the requirement, including docs and configuration. Worker reports alone cannot prove success. Use the project verifier when relevant. Otherwise use project commands or a safe reproduction. For guides, check links and run any required documentation build.
 
-Investigate failures. Have the owner repair in-scope defects. Rerun affected checks after edits, including review fixes. Missing tools never authorise verifier installation or weaker criteria. Report open claims and a reproducible next step.
+Apply [Prove it works](../prove-it-works/SKILL.md#check-the-result) to check actual execution and decide what evidence still applies. Investigate failures. Have the owner repair in-scope defects. Rerun affected checks after edits, including review fixes. Missing tools never authorise verifier installation or weaker criteria. Report open claims and a reproducible next step.
 
 ## Review the change
 

@@ -26,6 +26,8 @@ Follow [Bee’s ownership rules](../SKILL.md#coordinate-independent-work) for ea
 
 Bee independently checks the actual candidate, arranges review and controls integration and authorised publication. Before moving a shared ref, confirm the owner has handed off the exact candidate, stopped writing and the expected base still matches. Integrate verified work without editing it. Return any necessary edits to an owner. Record the handoff before resuming writes. Only Bee updates shared progress.
 
+Keep the coordinator’s context focused on decisions. Reuse current project guidance and verified setup across briefs. Pass relevant excerpts and stable links accessible to each owner. Ask for concise outcomes, candidate identity, checks, gaps and decisions needed. Keep bulky logs in authorised artifacts. Inspect the source evidence for disputed claims, failures and independent verification.
+
 ## Recover from stalls
 
 Use [the continuation rules](execute-plan.md#decide-whether-to-continue) for stalled work. Where a new observation is possible, repair the verification environment through an owner, request independent diagnosis or reconsider the split. Never weaken acceptance to unblock a task.
