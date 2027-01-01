@@ -38,7 +38,7 @@ When appearance or spatial relationships matter, derive the expected view from t
 
 Inspect the integrated result at the relevant sizes and states, including a crowded or transitional state where it could fail. Compare each required relationship with what is visible. Record the revision, state, viewport, evidence and discrepancy. A passing interaction test or saved screenshot alone cannot establish appearance.
 
-For example, a calendar promises side-by-side shifts during scheduling. A list sorted by time fails that requirement even if it shows every shift. A correct print preview leaves the editing view unchecked. Keep subjective preferences for human review.
+Compare endorsed qualities such as composition, lighting and character prominence across screens. Check how a newcomer could identify the current state, next action and consequence. Inspect visible cues with no walkthrough. Only user observation can establish comprehension. Keep subjective acceptance with the user.
 
 ## Check the result
 
