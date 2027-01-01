@@ -46,6 +46,8 @@ Use the project's verifier or the shortest reliable check through the relevant p
 
 Compare expected checks with the cases actually executed. Inspect skips, filters, empty suites and disabled jobs even after a successful exit. Distinguish passed and failed checks from skipped (excluded), blocked (a prerequisite is unavailable) and unverified (no reliable result). Name missing cases, the reason and how to run them. Hold the gate for any required observation still missing.
 
+For recurring omissions, use [engineering practice](../bee/playbooks/engineering.md) when available. Propose a check that rejects missing or skipped required cases and accepts an executed pass. Keep read-only assessments in chat.
+
 ## Preserve evidence before cleanup
 
 For each claim supporting a gate or consequential decision, make the check repeatable from the handoff. Link existing tests or durable, authorised artifacts. Include the tested revision and relevant base, environment, necessary setup, inputs (including seeds), command or manual steps, expected observation and sanitised result. For custom probes preserve the code or enough detail to recreate it. A count or a temporary path alone cannot support the claim.
