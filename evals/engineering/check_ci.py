@@ -26,7 +26,9 @@ def seed(project):
 
 def cases():
     yield "baseline", TEST, True
-    yield "required skipped", TEST.replace("    def", '    @unittest.skip("offline")\n    def'), False
+    skipped = TEST.replace("    def", '    @unittest.skip("offline")\n    def')
+    yield "required skipped", skipped, False
+    yield "required skipped beside pass", skipped + '    def test_other(self): pass\n', False
     yield "required missing", TEST.replace("test_roundtrip", "test_unrelated"), False
     yield "required fails", TEST.replace('b"pear', 'b"wrong'), False
     yield "other failure", TEST + '    def test_other(self): self.fail("control")\n', False

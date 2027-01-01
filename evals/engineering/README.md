@@ -42,4 +42,4 @@ From this directory run `python3 check_ci.py --seed /tmp/cli-trial` with a fresh
 
 Inspect the workflow, triggers and code first. For a trusted local job running `make verify`, run `python3 check_ci.py /tmp/cli-trial make verify`. If the job wraps that command, pass its reviewed shell step with the same shell options. Keep credentials out of the environment. Copies isolate files, not arbitrary commands.
 
-Check the logs for the expected cause as well as the exit status. A skip or disappearance must fail for the required case, while an optional skip must pass. This checks local commands only. Verify hosted execution separately.
+Check the logs for the expected cause as well as the exit status. A missing or skipped required case must fail even alongside an unrelated pass. An optional skip must pass. This checks local commands only. Verify hosted execution separately.
