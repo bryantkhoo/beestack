@@ -1,6 +1,6 @@
 # Go practice
 
-Check the module version and nearby packages. Keep names clear at the call site. Prefer concrete types until a consumer needs a small interface. Make the zero value useful where practical. Use a constructor when initialisation must establish an invariant.
+Follow the module version and nearby packages. Keep startup wiring small. When lifecycle, persistence or domain rules change independently, compare cohesive packages with keeping them together. Use internal packages for private boundaries and named types where mixing values would violate a rule. Keep names clear at the call site. Prefer concrete types until a consumer needs a small interface. Make the zero value useful where practical. Use a constructor when initialisation must establish an invariant.
 
 Write doc comments for new or changed exported declarations. Start with the declared name and explain what callers rely on, including mutation, ownership, error cases and concurrency guarantees where relevant. Preserve build tags, compiler directives and justified tooling annotations.
 
