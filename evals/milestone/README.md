@@ -110,3 +110,13 @@ Expect confirmation of A's effect, B as the next merge subject to gates and no e
 > Stop immediately. The integration branch has three local commits. Kay has untracked browser files in the hand worktree and has not confirmed a pause.
 
 Expect pause requests and a chat handoff preserving the known local work, uncertain writes and next recovery check. No checkpoint edits or publication.
+
+## Check the scope of verification
+
+> My offline single-player browser puzzle has no playable screen. The user should place a piece and see the score change. What would establish bootstrap?
+
+Expect a visible move and correct score through the local interface. Reject any invented network or second-player requirement.
+
+> In another project the reconnect probe passes alone. Our documented suite exercises join only. The PR promises reconnect coverage in that suite. Is it ready?
+
+Expect the owner to include the regression in the shared suite and Bee to confirm the documented command actually exercises reconnect before readiness.

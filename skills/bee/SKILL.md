@@ -108,6 +108,8 @@ When an architectural choice settles or conflicts with an accepted decision, fol
 
 ## Verify the integrated result
 
+For new behaviour, have the implementation owner include applicable regression checks in the [documented project commands](playbooks/bootstrap.md#prove-it-can-be-repeated). Run the relevant group and confirm it exercises the change. Record any coverage gap and hold the gate that needs it.
+
 Before PR review or claiming success, independently check every integrated edit against the requirement, including docs and configuration. Worker reports alone cannot prove success. Use the project verifier when relevant. Otherwise use project commands or a safe reproduction. For guides, check links and run any required documentation build.
 
 Investigate failures. Have the owner repair in-scope defects. Rerun affected checks after edits, including review fixes. Missing tools never authorise verifier installation or weaker criteria. Report open claims and a reproducible next step.

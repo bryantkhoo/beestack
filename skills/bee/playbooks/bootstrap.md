@@ -14,7 +14,7 @@ Follow [Change](change.md) for the first increment. Use the first-path rule in [
 
 Use disposable inputs. Provide a reproducible local start, a readiness check that identifies the candidate, an automated check of the outcome and a repeatable way to exercise the public interface. One automated journey can cover both. Check the effect behind the response when they can disagree.
 
-Match the demonstration to the requested surface. For a browser game, two socket clients joining proves connectivity. Keep product bootstrap open until two isolated browsers render the shared table, one player takes a legal action and both see the server-confirmed change. A minimal rendering suffices. This still leaves a full playable hand to verify. For an API-only objective, stop at the agreed API boundary.
+Demonstrate the agreed user action through the requested interface. For example, in a multiplayer browser game, a socket probe proves connectivity. To demonstrate shared play, have two isolated browsers render the table, let one player make a legal move and confirm both see the server-authorised change. A minimal rendering suffices. This still leaves a full playable hand to verify. For an API-only objective, stop at the agreed API boundary.
 
 Include the [documentation index, architecture overview and first capability specification](../SKILL.md#preserve-technical-contracts) with the first working path. Trace the real journey through the components and link the repeatable check. Leave future capabilities out until work starts.
 
