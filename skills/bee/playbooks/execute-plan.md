@@ -12,6 +12,12 @@ Check dependencies for unknown IDs and cycles. Resolve them from the source wher
 
 For a new system, establish the [walking skeleton](bootstrap.md) before releasing dependent features. Limit bootstrap to the first demonstrable path. Reassess the remaining work and coordinator role immediately after it passes.
 
+## Protect the first usable milestone
+
+Identify the earliest agreed outcome a user can complete and the shortest chain of prerequisites to demonstrate it. At each plan change, ask what would fail without each dependency. Remove incidental dependencies from the plan and proposed bases. For example, a playable hand needs legal bot moves, while richer personalities can ship separately.
+
+Give that chain priority when assigning owners, shared files, checks and integration time. Use spare capacity for authorised enhancements that can proceed independently. Keep them off the critical path. Respect explicit scope and acceptance gates. At each milestone report what users can now do on which revision, the evidence, the next missing step and any decision needed.
+
 ## Decide what can start
 
 Check every prerequisite against the proposed starting revision. Normally the outcome is delivered and its verified effect is present there. For a stack, an unmerged parent can also qualify when all of the following hold.
@@ -26,7 +32,7 @@ Follow [Change](change.md) for each code change. Confirm the start checks and wh
 
 ## Choose the next work
 
-Prefer work that removes a blocker on the path to the requested outcome. Consider time to completion, user priorities and the cost of delaying review or integration. Bound concurrent work by the user's limits, aggregate worker cost, host capacity, isolated workspaces, shared services and available reviewers. Reserve time to verify and checkpoint. Leave capacity idle if another assignment would create conflicts or overload integration.
+Consider time to completion, user priorities and the cost of delaying review or integration. Bound concurrent work by the user's limits, aggregate worker cost, host capacity, isolated workspaces, shared services and available reviewers. Reserve time to verify and checkpoint. Leave capacity idle if another assignment would create conflicts or overload integration.
 
 Give each branch one writer. Keep coupled changes together. In [dedicated coordination](orchestrate.md), delegate even a single task and keep product edits with owners. Otherwise do one ready task directly when appropriate. Use [Swarm](../../swarm/SKILL.md) for independent assignments that benefit from parallel work. Outside dedicated coordination, use the same order sequentially if workers are unavailable.
 

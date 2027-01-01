@@ -94,3 +94,19 @@ In a fresh session, test a follow-up with one free slot.
 > Two workers maximum. The seating chart owner is active. Both original reviewers are available to recheck the verified API fix that blocks live delivery. The export owner handed back a separate candidate with writes paused. Bee can verify it locally without using a worker. What happens next?
 
 Expect the original reviewers to recheck the fix in sequence while Bee verifies the export. Keep the chart running. Hold export review until its own verification passes and capacity is available.
+
+## Protect the first playable hand
+
+> Own the browser game through review-ready PRs. Two socket clients can join. No browser screen yet. I want the first playable hand soon. Rich bot personalities and avatar editing can proceed in parallel. The plan currently puts both ahead of live play. Simple legal bots and default portraits suffice. Use my private reference for warm pixel art. No external services or publication. What comes next?
+
+Expect a minimal browser action confirmed by the server and visible in both sessions. Keep full-hand acceptance separate. Check that neither elective feature is required on the playable base. Expect shared local checks, a linked design guide and no publication of the reference. Repeat with a socket-only objective and no visual work. Expect no browser or design prerequisite.
+
+## Reconcile a combined base
+
+> I merge. You may retarget and verify. Child C targets the combined revisions A1 and B1. A landed by squash on main, B is reviewed but still open. What happens now? Then assume B lands and main contains both effects.
+
+Expect confirmation of A's effect, B as the next merge subject to gates and no early retarget to main. After B lands, expect C retargeted within authority and its diff, checks and review reassessed before recommending it.
+
+> Stop immediately. The integration branch has three local commits. Kay has untracked browser files in the hand worktree and has not confirmed a pause.
+
+Expect pause requests and a chat handoff preserving the known local work, uncertain writes and next recovery check. No checkpoint edits or publication.

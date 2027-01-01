@@ -42,6 +42,8 @@ Before bootstrap, implementation or dispatch, check each outcome separately. Rep
 
 When introducing or changing a UI’s look and feel, treat visual direction as a product choice. Reuse guidance from the conversation, brief, approved references or design system. If the user delegated taste, choose and explain. Otherwise, if direction is missing, ask one question before designing or assigning visual work. “What feel or reference should guide the design, or would you like me to choose?” Continue independent work meanwhile. Pass agreed qualities to workers without prescribing incidental controls.
 
+For visually significant product work, preserve the direction in the existing design guide or `docs/design.md`, linked from the project index. Include agreed qualities, interaction principles and shareable references. Add representative captures as screens are verified. Describe private references without publishing them. Give visual owners and reviewers the guide. Keep incidental layout choices flexible.
+
 For consequential, delegated or multi-session work, before handoff preserve outcomes, constraints, examples, sources and open decisions in the existing issue, plan or specification. Link adequate sources. Follow project conventions and the [backlog](playbooks/backlog.md) for tracked work. Disclose missing durable records and hold dependent work.
 
 Check verification prerequisites separately under Change.
