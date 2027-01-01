@@ -10,6 +10,8 @@ When asked to open a PR, follow it through the initial checks and feedback avail
 
 Record the immediate base, final target, exact head and tested revision. Inspect the actual diff for unrelated changes and [recheck grouped changes](../../slice/SKILL.md#recheck-grouped-changes) before review. Follow [Bee's verification and review steps](../SKILL.md#verify-the-integrated-result) before presenting a PR. Apply [Bee's interaction review gate](../SKILL.md#check-delivery) before merging.
 
+Resolve grouping findings before publication. Verify and review each split against its own base. Explain retained groupings in the PR.
+
 After cleanup, follow the project index to each [specification](../SKILL.md#preserve-technical-contracts) created or updated for this PR. Link each directly in the PR description. Hold substantive changes from readiness until the owner fixes missing updates, stale documentation or unreachable specifications. Open or update only the authorised PR. If publication is needed to run CI, show which checks are pending. Use a draft where appropriate.
 
 ## Write for the PR reviewer

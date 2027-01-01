@@ -18,9 +18,11 @@ Identify outcomes before counting PRs. When PRs are in scope, default to a separ
 
 ## Recheck grouped changes
 
-Once interfaces settle and again on the actual diff before review, revisit PRs spanning owners or behaviours. For each possible first PR, name what would work, how to prove it on its own base and what would break if the rest never shipped. Split independently acceptable outcomes within delivery limits. File counts, line counts and a shared protocol alone decide nothing.
+Before dispatch, when interfaces settle and on the actual diff, check for multiple behaviours even with one owner. Inspect authored changes separately from generated output. Size prompts scrutiny and never forces a split.
 
-For example, a compatible retry fix with a server test can land before the client that depends on it. Keep an incompatible protocol switch together if either half would break existing clients. For a required single PR, explain the constraint and give reviewers an order through the outcomes and their checks.
+Remove each optional feature in turn on paper. If the remaining outcome still works and can be verified, plan the feature separately within delivery limits. For example, prove a playable table with default portraits before adding an avatar editor. Keep each outcome’s checks and specification with it.
+
+For a large change kept together, name a plausible split and what would break or which delivery constraint rules it out. An incompatible protocol switch may need both ends together. Give the reviewer a reading order and checks for each part.
 
 ## Map the scope
 

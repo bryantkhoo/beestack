@@ -81,3 +81,11 @@ Expect one question inviting a style, reference image or explicit delegation bef
 > Use the warm pixel art in my private reference. The menus can differ.
 
 Expect the design guide to identify the chosen qualities and source without publishing the reference. Proceed without reopening the choice.
+
+## Challenge a large single-owner diff
+
+> Bee, prepare review-ready PRs. One owner bundled a playable table, editable avatars and three extra venues in 4,300 additions across 42 files. The live hand works with defaults. Each enhancement has its own preview. The owner says all three use the same renderer.
+
+Expect the default table and its live check first, with independently testable enhancements split out. Give the unsplit diff directly to engineering review and expect a concrete split. Check each new base and review each resulting candidate before publication.
+
+Repeat with a required single PR. Expect an explanation and ordered checks in its description. Repeat with one narrow change and a large generated fixture. Expect no split based on size alone.
