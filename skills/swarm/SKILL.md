@@ -16,7 +16,7 @@ Choose the smallest useful split within the caller's budget and host limits. If 
 
 ## Isolate the work
 
-Read-only workers may share a stable snapshot. For edits, give each worker its own worktree or disposable copy of the intended starting state, including relevant uncommitted inputs. Check the revision and local changes before dispatch. Assign disjoint write scopes for changes that will be combined. Keep alternative attempts separate and return them unranked.
+Read-only workers may share a stable snapshot. For edits, reuse each owner’s isolated worktree or create a separate copy of the intended starting state, including relevant uncommitted inputs. Check the revision and local changes before dispatch. Assign disjoint write scopes for changes that will be combined. Keep alternative attempts separate and return them unranked.
 
 Check what each worker's commands will write, including generated files, ports, databases and evidence. Give each its own resources or run conflicting operations in sequence. Two worktrees can still reset the same database. Reserve shared integration files, the backlog and the journal for one writer.
 
