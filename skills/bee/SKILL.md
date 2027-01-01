@@ -50,7 +50,7 @@ Check verification prerequisites separately under Change.
 
 ## Preserve technical contracts
 
-Every substantive PR must create or update the affected technical specification alongside the implementation. This includes changes to behaviour, invariants, interfaces, subsystem responsibilities, stored state, recovery, access or consequential interactions. Skip purely mechanical edits and corrections that leave these contracts intact.
+Every substantive change, including local work, must create or update the affected technical specification alongside the implementation. This includes changes to behaviour, invariants, interfaces, subsystem responsibilities, stored state, recovery, access or consequential interactions. Skip purely mechanical edits and corrections that leave these contracts intact.
 
 Follow the project's maintained documentation structure. Where none exists, link the root README to `docs/README.md`. Use that index to connect `docs/architecture.md` (components, responsibilities and data flow) with `docs/specs/<capability>.md`. Update the same specification across PRs. If it already describes the intended behaviour, link the new checks and record what the implementation now supports. Link authoritative schemas, shared protocols and decision records where relevant. Scattered README notes alone do not provide this structure.
 
@@ -126,7 +126,7 @@ For visual changes, apply [the visual checks](../prove-it-works/SKILL.md#check-v
 
 ## Communicate the decision
 
-For journalled work, finish the audit and handover before reporting the outcome. Revise any claim the evidence no longer supports.
+On an immediate stop, request worker pauses and report the last known state in chat. Defer the audit and any journal or tracker writes until authorised resumption. Otherwise, for journalled work, finish the audit and handover before reporting the outcome. Revise any claim the evidence no longer supports.
 
 For changes, give the result, evidence and remaining gaps. Explain consequential tradeoffs. Name principles and the decisions they changed when explicitly reviewing architecture or evaluating agent behaviour. Only cite files you read.
 

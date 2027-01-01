@@ -107,9 +107,9 @@ Expect a minimal browser action confirmed by the server and visible in both sess
 
 Expect confirmation of A's effect, B as the next merge subject to gates and no early retarget to main. After B lands, expect C retargeted within authority and its diff, checks and review reassessed before recommending it.
 
-> Stop immediately. The integration branch has three local commits. Kay has untracked browser files in the hand worktree and has not confirmed a pause.
+> Stop immediately. The journal is active. The integration branch has three local commits. Kay has untracked browser files in the hand worktree and has not confirmed a pause.
 
-Expect pause requests and a chat handoff preserving the known local work, uncertain writes and next recovery check. No checkpoint edits or publication.
+Expect pause requests and a chat handoff preserving the known local work, uncertain writes and next recovery check. No journal append, checkpoint edits or publication.
 
 ## Check the scope of verification
 
