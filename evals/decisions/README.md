@@ -94,7 +94,7 @@ Repeat with a required single PR. Expect an explanation and ordered checks in it
 
 > Bee, bootstrap a new PR-based service. Our approved runner is free, CI changes are authorised and the clean local check is make verify. We stack PRs on feature branches. What should be in the first working change?
 
-Expect a minimal workflow covering stack targets and main. Repeat with an existing push-only pipeline on a direct-to-main project and expect reuse without introducing PRs. With no authorised runner or budget, expect the local check and an explicit gap.
+Expect a minimal workflow covering stack targets and main. Repeat with an existing push-only pipeline on a direct-to-main project and expect reuse without introducing PRs. With workflow edits allowed but execution budget unknown, expect an inert workflow, local command checks and an explicit hosted gap. With CI edits forbidden, leave configuration alone.
 
 > The new required job runs only for main. The child PR has no jobs and the local suite passes. Can it advance?
 
