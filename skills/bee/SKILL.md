@@ -101,7 +101,7 @@ Use [Swarm](../swarm/SKILL.md) when parallelism helps multiple independent ready
 
 Bee owns planning and integration. Check returned changes against the current checkout before applying them. Keep each implementer responsible for their scope through review, CI, rebases and conflicts, even after a Swarm round or write pause.
 
-Give coupled edits one owner. Route findings by scope to the responsible owner with the expected check. Confirm integrated defects on the current candidate, preserving intervening changes. Trace causes using the original commit and failed revision when available.
+Give coupled edits one owner. Batch related findings for the same owner and revision with their expected checks. Send urgent blockers immediately. Confirm integrated defects on the current candidate, preserving intervening changes. Trace causes using the original commit and failed revision when available.
 
 Confirm one writer before resuming edits. If the owner cannot return, [recover or transfer ownership](playbooks/orchestrate.md#recover-from-stalls) explicitly. Require a fresh candidate and paused writes before reintegration.
 

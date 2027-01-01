@@ -20,11 +20,11 @@ For the rest of this objective, Bee coordinates even when only one task is ready
 
 Keep the [specifications](../SKILL.md#preserve-technical-contracts) coherent across PRs. Assign shared index and architecture edits to one writer at a time in landing order. Delegate any corrections. Independent capability work can proceed in parallel.
 
-Use [Bee's worker instructions](../worker.md) for every owner. Dispatch a single owner directly or use [Swarm](../../swarm/SKILL.md) for independent assignments. Record the owner, branch, starting revision and current candidate in the existing tracker or plan. Require a candidate identifier and confirmation of paused writes in every implementation handoff. Provide the task brief, verified inputs, allowed files, acceptance checks, evidence to return and relevant decisions. Confirm the task-specific check before dispatch. Workers cannot expand scope, delegate or publish.
+Assign [one owner](../worker.md) through implementation, specs, tests, review fixes and CI. Use [Swarm](../../swarm/SKILL.md) for concurrent assignments. Confirm start checks and give each owner the agreed inputs, files, branch, base, checks and authority. Keep that worktree through follow-up. Record the owner and revisions in the shared plan. Workers cannot expand scope, delegate or publish.
 
 Follow [Bee’s ownership rules](../SKILL.md#coordinate-independent-work) for each outcome, including work first implemented by Bee during bootstrap. At the switch, name an owner for follow-up on that work.
 
-Bee independently checks the actual candidate, arranges review and controls integration and authorised publication. Before moving a shared ref, confirm the owner has handed off the exact candidate, stopped writing and the expected base still matches. Integrate verified work without editing it. Return any necessary edits to an owner. Record the handoff before resuming writes. Only Bee updates shared progress.
+Verify and review the handed-off commit in place or in a detached worktree. Reuse it for publication when the intended base matches. Rebuild only for a concrete integration or isolation need. Before moving a shared ref, check the base, exact candidate and confirmed pause. Bee integrates without editing. Only Bee updates shared progress.
 
 Keep the coordinator’s context focused on decisions. Reuse current project guidance and verified setup across briefs. Pass relevant excerpts and stable links accessible to each owner. Ask for concise outcomes, candidate identity, checks, gaps and decisions needed. Keep bulky logs in authorised artifacts. Inspect the source evidence for disputed claims, failures and independent verification.
 

@@ -10,4 +10,4 @@ For substantive changes, use [Technical writing](../technical-writing/SKILL.md) 
 
 Summarise checks actually run, gaps and decisions needed. Link reproducible evidence and keep large logs out of handoffs.
 
-For any edit, identify the exact candidate at handoff by commit or by base revision and immutable patch including new files. Pause writes, confirm that pause to the coordinator and wait for explicit reassignment before editing again.
+Keep your branch through review and CI. Fix and retest within scope before handing off a commit or immutable patch against a named base, including new files. Confirm writes paused. Resume only on the coordinator’s explicit request against the current revision. Return the updated candidate and affected checks together.
