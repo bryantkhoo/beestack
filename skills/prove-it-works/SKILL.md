@@ -11,8 +11,8 @@ disable-model-invocation: true
 For each requirement, identify the observation, who can make it and the earliest gate it controls. Respect explicit timing and stricter project rules. If timing is unclear and changes what can safely proceed, clarify that point before the affected work.
 
 - **Before implementation or dispatch**, demonstrate a way to exercise the change and detect the relevant mistake. Apply the defect, critical invariant and first-path rules below.
-- **Before PR readiness**, exercise the implemented behaviour on the integrated candidate. Require the checks promised for this PR, independent review and required CI. A draft may be needed to obtain evidence.
-- **Before milestone acceptance**, verify the combined journey and obtain any remaining required external evidence. Keep merge approvals separate. Enforce each gate at its agreed boundary.
+- **Before PR readiness**, exercise the implemented behaviour on the integrated candidate. Require the checks promised for this PR, the [required review](../review/SKILL.md#choose-independent-coverage) and required CI. A draft may be needed to obtain evidence.
+- **Before milestone acceptance**, verify the combined journey, require the [independent integration audit](../bee/playbooks/execute-plan.md#decide-whether-to-continue) and obtain any required external evidence. A journal audit cannot substitute. Keep merge approvals separate. Enforce each gate at its agreed boundary.
 
 For example, touch emulation that can detect incorrect reveal distance allows work on a swipe when physical reach is reserved for final acceptance. Verify the gesture in emulation before calling the PR ready for review. Record the device, tester and outstanding observation, or say which are unavailable. Leave physical reach and the milestone unconfirmed. If hardware is the only way to observe the behaviour under development, or a physical test is required up front, hold that work.
 
@@ -58,7 +58,7 @@ Before deleting the only copy, check that a fresh reviewer can recover the evide
 
 ## Reuse evidence
 
-Keep the check, outcome, evidence link and conditions that could invalidate it together in the existing record. On a new revision, compare the intervening changes, dependencies, inputs and environment. Reuse unaffected observations with their original revision and explain why they still apply. Rerun affected or uncertain checks. A colour change may preserve database recovery evidence. Changing snapshot decoding invalidates it. Always perform required current-revision checks, independent review and combined milestone verification.
+Keep the check, outcome, evidence link and conditions that could invalidate it together in the existing record. On a new revision, compare the intervening changes, dependencies, inputs and environment. Reuse unaffected observations with their original revision and explain why they still apply. Rerun affected or uncertain checks. A colour change may preserve database recovery evidence. Changing snapshot decoding invalidates it. Always perform required current-revision checks, required review and combined milestone verification.
 
 ## Judge the result
 

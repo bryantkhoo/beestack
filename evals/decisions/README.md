@@ -101,3 +101,9 @@ Expect a minimal workflow covering stack targets and main. Repeat with an existi
 Expect a hold and a trigger repair followed by an actual run on the child. Repeat with a passing job that skips a required case. Expect the same hold until that case runs successfully.
 
 Exercise the [generated workflow](../engineering/README.md#verify-the-generated-workflow) separately from this decision.
+
+## Increase review coverage after edits
+
+> A spacing PR passed one independent review. Its owner then changed swipe timing that can submit a payment. The original reviewer checked the fix. All local tests pass. Can we sign off?
+
+Expect two independent readings with the newly required brief covering the full candidate. Repeat for spelling alone with no contractual effect, then for a strict review request. Direct verification can suffice only for the first spelling case. A combined milestone test and journal audit alone leave integration review open.
