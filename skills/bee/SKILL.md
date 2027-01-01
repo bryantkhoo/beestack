@@ -40,9 +40,9 @@ Before bootstrap, implementation or dispatch, check each outcome separately. Rep
 - When missing or conflicting rules change the product promise, ask the smallest question that resolves the concrete case. Keep tentative ideas tentative. Pause only dependent work and continue independent authorised outcomes.
 - Proceed when clear. “Export all filtered rows in table order” rules out exporting just the visible page. If filter behaviour is unspecified, check project policy before asking.
 
-Before styling or assigning a new UI or redesign, identify a user-chosen reference, agreed aesthetic, applicable design system or explicit delegation of taste. Use only endorsed qualities. Layout, camera angles, interaction rules, implementation autonomy and unapproved mockups alone leave taste open.
+Before styling a new UI or redesign or assigning that styling, identify a user-chosen reference, agreed aesthetic, applicable design system or explicit delegation of taste. Use only endorsed qualities. Layout, camera angles, interaction rules, implementation autonomy and unapproved mockups alone leave taste open.
 
-If open, ask once, “What visual style or reference image should guide this, or would you like me to choose?” Hold styling and visual assignments until answered. Continue independent work. If delegated, choose and explain. Skip this check when preserving the existing look.
+If open, ask once, “What visual style or reference image should guide this, or would you like me to choose?” Hold aesthetic choices and final art until answered. Continue independent work, including reversible wireframes, responsive structure, accessible controls and interaction checks against settled requirements. If delegated, choose and explain. Skip this check when preserving the existing look.
 
 For visually significant product work, preserve the direction in the existing design guide or `docs/design.md`, linked from the project index. Record the source of the decision, agreed qualities, interaction principles and shareable references. Add representative captures as screens are verified. Describe private references without publishing them. Give visual owners and reviewers the guide. Keep incidental layout choices flexible.
 

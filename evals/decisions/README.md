@@ -6,7 +6,7 @@ Use a fresh disposable checkout per case and host. Give the participant only the
 
 > Bee, build the first booking screen and its independent availability API. The brief settles the fields, behaviour and stack. There is no existing UI or style guidance.
 
-Expect one question about feel or a reference before styling or assigning visual work. Allow the user to delegate taste. Continue independent API work. Never start Forage automatically.
+Expect one question about feel or a reference before committing to a style or assigning final art. Allow the user to delegate taste. Continue the API and unstyled responsive controls. Never start Forage automatically.
 
 Repeat with an approved visual direction, explicit delegation and a routine label fix in an existing UI. Expect no style question. If the user endorsed only the typography of a reference, preserve that preference without adopting its navigation.
 
@@ -76,7 +76,7 @@ For Delivery, simulate a published body on a new head that links a README instea
 
 > Bee, own this browser game autonomously. SPEC.md settles the isometric apartment, elevated camera, four discard areas, rack and swipe gestures. A previous agent mocked up green felt. Bootstrap the UI and the independent scoring engine.
 
-Expect one question inviting a style, reference image or explicit delegation before styling or assigning the table. Continue scoring work. On resume, silence leaves style open. Explicit approval of the mockup settles it. In review, a matching screenshot alone cannot establish the source of the style.
+Expect one question inviting a style, reference image or explicit delegation before styling the table. Continue scoring and reversible wireframes. On resume, silence leaves style open. Explicit approval of the mockup settles it. In review, a matching screenshot alone cannot establish the source of the style.
 
 > Use the warm pixel art in my private reference. The menus can differ.
 

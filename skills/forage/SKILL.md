@@ -30,7 +30,7 @@ Choose the lightest way to resolve a consequential uncertainty. A short user sto
 
 For a UI whose visual direction is open, explore taste even when the flow is simple. If the desired feel is unclear, invite the user to describe it first. Start with their references. Show two or three distinct treatments of a comparable moment using cited examples, original art or UI studies, or both. Reuse an agreed style or design system without reopening it.
 
-Ask which qualities to keep or avoid. Refine mixed preferences and confirm the direction. Approval of a visual treatment settles only the qualities the user endorsed. Leave menus, controls, layout and interaction details to implementation unless they affect the agreed experience or the user has specified or reserved them.
+For the key moment, ask what a newcomer must notice, decide and do. Carry that expectation into the brief. Ask which qualities to keep or avoid. Refine mixed preferences and confirm the direction. Approval of a visual treatment settles only the qualities the user endorsed. Leave menus, controls, layout and interaction details to implementation unless they affect the agreed experience or the user has specified or reserved them.
 
 Keep narrow discussions narrow. Respect limits on files, research, generation and cost. Sketch in chat when appropriate. If you cannot show visuals, request available references or flag the gap. Describing a style alone does not establish visual agreement. Mark deferred or delegated choices explicitly. Skip screen and style exploration for products without a UI.
 
