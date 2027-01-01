@@ -26,6 +26,8 @@ For a new look, check the [source of visual direction](../bee/SKILL.md#check-the
 
 ### Engineering
 
+For a large or mixed diff, independently [challenge the grouping](../slice/SKILL.md#recheck-grouped-changes). Name an independently verifiable split or explain why the change must stay together. Respect explicit delivery limits.
+
 For each substantive change, follow the project documentation entry point to the [specification](../bee/SKILL.md#preserve-technical-contracts) created or updated in the diff. Check that the architecture overview still agrees. Flag missing updates and broken or absent links. Independently compare an example and a relevant boundary case with code and tests. Report missing coverage, stale claims or a contract lost during cleanup. Distinguish unverified claims from demonstrated errors.
 
 For code, apply [engineering practice](../bee/playbooks/engineering.md) to the changed surface. Check the changed boundaries against project rules and relevant principles. Cite the rule and location for a mandatory breach. For a judgement call, trace a real caller or agreed change, show the cost this design imposes and describe a smaller remedy and its tradeoff. Skip speculative extensions, unrelated cleanup and stylistic preferences.
