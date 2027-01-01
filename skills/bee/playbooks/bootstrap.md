@@ -14,13 +14,13 @@ Follow [Change](change.md) for the first increment. Use the first-path rule in [
 
 Use disposable inputs. Provide a reproducible local start, a readiness check that identifies the candidate, an automated check of the outcome and a repeatable way to exercise the public interface. One automated journey can cover both. Check the effect behind the response when they can disagree.
 
-For example, have two isolated clients join a room through the server. Check that both see the same two distinct players. A successful join response alone could hide a stale first client. This exercise says nothing about reconnecting after a dropped connection.
+Demonstrate the agreed user action through the requested interface. For example, in a multiplayer browser game, a socket probe proves connectivity. To demonstrate shared play, have two isolated browsers render the table, let one player make a legal move and confirm both see the server-authorised change. A minimal rendering suffices. This still leaves a full playable hand to verify. For an API-only objective, stop at the agreed API boundary.
 
 Include the [documentation index, architecture overview and first capability specification](../SKILL.md#preserve-technical-contracts) with the first working path. Trace the real journey through the components and link the repeatable check. Leave future capabilities out until work starts.
 
 ## Prove it can be repeated
 
-Keep setup, commands, expected results, evidence collection and cleanup in the project's existing verifier or development guide. Include essential constraints and uncovered behaviour. Use project-native checks when no verifier skill exists. Use Create a verifier only when requested and available. Its scope stays separate from product edits.
+Give maintainers one documented way to run the accumulated checks from a clean checkout. Reuse project commands and group fast, integration and end-to-end checks where their prerequisites differ. Include setup, expected results, evidence collection and cleanup. Run suitable checks in CI when useful, feasible and authorised. Otherwise document the local equivalent and any gap. Include essential constraints and uncovered behaviour. Use project-native checks when no verifier skill exists. Use Create a verifier only when requested and available. Its scope stays separate from product edits.
 
 Bee follows the written steps from clean state on the integrated candidate. Record the revision or build identity, expected and actual outcomes, and sanitised evidence. Clean up the resources created for the trial. A failed or inconclusive run keeps dependent work on hold. Repair the setup or implementation within scope and retry. Leave unrelated work moving.
 

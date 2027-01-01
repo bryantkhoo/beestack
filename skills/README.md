@@ -63,6 +63,8 @@ Try “Build the first playable path using the agreed stack. Two clients should 
 
 [Bootstrap](bee/playbooks/bootstrap.md) guides Bee through that first journey and leaves repeatable checks in the project. Bee can use existing project tools without installing a verifier skill. For later work, Bee checks what each task needs. Seeing both players join leaves reconnection untested.
 
+For a browser product, a network probe alone leaves bootstrap open. Bee demonstrates a user action in the browser, then [prioritises the first usable milestone](bee/playbooks/execute-plan.md#protect-the-first-usable-milestone). Owners extend shared verification commands and preserve the agreed visual direction in the project. During a rollout, the plan tracks unfinished work and the [next eligible merge](bee/playbooks/delivery.md#hand-off-or-land). A stop leaves recovery details in chat.
+
 ## Review a change
 
 Use `/review` in Claude Code or `$review` in Codex with the full Bee installation. If your host intercepts the command, use `/bee` or `$bee` and ask for a code review. For example, “Review the changes since main against issue #42. A reconnecting player must keep their original seat.”

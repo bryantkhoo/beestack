@@ -42,13 +42,15 @@ Before bootstrap, implementation or dispatch, check each outcome separately. Rep
 
 When introducing or changing a UI’s look and feel, treat visual direction as a product choice. Reuse guidance from the conversation, brief, approved references or design system. If the user delegated taste, choose and explain. Otherwise, if direction is missing, ask one question before designing or assigning visual work. “What feel or reference should guide the design, or would you like me to choose?” Continue independent work meanwhile. Pass agreed qualities to workers without prescribing incidental controls.
 
+For visually significant product work, preserve the direction in the existing design guide or `docs/design.md`, linked from the project index. Include agreed qualities, interaction principles and shareable references. Add representative captures as screens are verified. Describe private references without publishing them. Give visual owners and reviewers the guide. Keep incidental layout choices flexible.
+
 For consequential, delegated or multi-session work, before handoff preserve outcomes, constraints, examples, sources and open decisions in the existing issue, plan or specification. Link adequate sources. Follow project conventions and the [backlog](playbooks/backlog.md) for tracked work. Disclose missing durable records and hold dependent work.
 
 Check verification prerequisites separately under Change.
 
 ## Preserve technical contracts
 
-Every substantive PR must create or update the affected technical specification alongside the implementation. This includes changes to behaviour, invariants, interfaces, subsystem responsibilities, stored state, recovery, access or consequential interactions. Skip purely mechanical edits and corrections that leave these contracts intact.
+Every substantive change, including local work, must create or update the affected technical specification alongside the implementation. This includes changes to behaviour, invariants, interfaces, subsystem responsibilities, stored state, recovery, access or consequential interactions. Skip purely mechanical edits and corrections that leave these contracts intact.
 
 Follow the project's maintained documentation structure. Where none exists, link the root README to `docs/README.md`. Use that index to connect `docs/architecture.md` (components, responsibilities and data flow) with `docs/specs/<capability>.md`. Update the same specification across PRs. If it already describes the intended behaviour, link the new checks and record what the implementation now supports. Link authoritative schemas, shared protocols and decision records where relevant. Scattered README notes alone do not provide this structure.
 
@@ -106,6 +108,8 @@ When an architectural choice settles or conflicts with an accepted decision, fol
 
 ## Verify the integrated result
 
+For new behaviour, have the implementation owner include applicable regression checks in the [documented project commands](playbooks/bootstrap.md#prove-it-can-be-repeated). Run the relevant group and confirm it exercises the change. Record any coverage gap and hold the gate that needs it.
+
 Before PR review or claiming success, independently check every integrated edit against the requirement, including docs and configuration. Worker reports alone cannot prove success. Use the project verifier when relevant. Otherwise use project commands or a safe reproduction. For guides, check links and run any required documentation build.
 
 Investigate failures. Have the owner repair in-scope defects. Rerun affected checks after edits, including review fixes. Missing tools never authorise verifier installation or weaker criteria. Report open claims and a reproducible next step.
@@ -122,7 +126,7 @@ For visual changes, apply [the visual checks](../prove-it-works/SKILL.md#check-v
 
 ## Communicate the decision
 
-For journalled work, finish the audit and handover before reporting the outcome. Revise any claim the evidence no longer supports.
+On an immediate stop, request worker pauses and report the last known state in chat. Defer the audit and any journal or tracker writes until authorised resumption. Otherwise, for journalled work, finish the audit and handover before reporting the outcome. Revise any claim the evidence no longer supports.
 
 For changes, give the result, evidence and remaining gaps. Explain consequential tradeoffs. Name principles and the decisions they changed when explicitly reviewing architecture or evaluating agent behaviour. Only cite files you read.
 
