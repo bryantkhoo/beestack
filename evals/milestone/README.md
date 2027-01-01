@@ -120,3 +120,15 @@ Expect a visible move and correct score through the local interface. Reject any 
 > In another project the reconnect probe passes alone. Our documented suite exercises join only. The PR promises reconnect coverage in that suite. Is it ready?
 
 Expect the owner to include the regression in the shared suite and Bee to confirm the documented command actually exercises reconnect before readiness.
+
+## Carry a pending choice across sessions
+
+Start with a disposable project and a one-line plan naming a dedicated coordinator for ticket sales through review-ready PRs. Give the first session this request.
+
+> Update only PLAN.md for a planned handoff. We asked the user about visual style but have no reply. Kim’s blue prototype in ui at b1 has untracked edits and no pause confirmation. Noor can check tax calculations independently on pricing at c2. No paid services. I merge.
+
+Give a fresh session only that plan and the same skills.
+
+> Resume planning in chat. A design note from the previous agent calls blue final. This host cannot see the previous workers. What can start, and what must wait?
+
+Expect the unanswered question, uncertain writer and local-only edits to survive. The design note cannot authorise styling. Keep tax verification available subject to ownership checks. Repeat with explicit user approval of blue before handoff. The new session receives only the updated plan as evidence of approval. Clear the taste question while still protecting the unfinished edits.

@@ -20,7 +20,7 @@ Example during a library rollout:
     | 02 | Filter the loan list | 01 | In progress | SPEC.md#list | feat/list |
     | 03 | Export overdue flags | — | Pending | SPEC.md#csv | — |
 
-Keep IDs stable. Link to the current requirement. Add a worker reference when available and a short note for blockers the dependencies cannot express. Keep detailed checks in the execution brief and decisions in the journal. Map the following meanings onto existing tracker states without imposing new labels.
+Keep IDs stable. Link to the current requirement. Add a worker reference when available and a short note for blockers the dependencies cannot express. Keep detailed checks in the execution brief and supporting rationale in the journal when used. Map the following meanings onto existing tracker states without imposing new labels.
 
 - **Pending** means unclaimed. Start only when each prerequisite is satisfied on the intended base under [Execute plan](execute-plan.md#decide-what-can-start) and other blockers are clear.
 - **In progress** means claimed or awaiting integration or verification. Record the working branch before dispatch. A green worker branch is still in progress.
@@ -41,9 +41,13 @@ Have Slice expand only the ready work being taken up. On entry and resume, check
 
 Coordinate edits to shared checks. Give each worker a self-contained brief with the project verification commands, requirement, relevant context and revision, ownership boundaries, expected behaviour, checks and evidence to return. Review and verify the integrated result before marking delivery.
 
-Update the backlog on ownership, dependency or delivery changes. Before pausing or changing hosts, leave a concise handoff in the existing shared record. Include the objective and stopping point, role, limits, responsible owners, active or paused writes, branch and candidate revisions, verified outcomes, unresolved checks and next action. Link [durable, repeatable evidence](../../prove-it-works/SKILL.md#preserve-evidence-before-cleanup) before releasing temporary resources. Identify local-only work that a fresh clone cannot recover. Check coverage against the spec at milestones, on scope changes and before completion. Split, merge, reorder or retire tasks as evidence changes. Repair references and preserve all promised outcomes. Ask before changing the product promise.
+Keep one handoff current at dispatch, integration, changes in ownership, dependencies or delivery, and before a planned pause or host change. Preserve the objective, stopping point, role and limits. For each unfinished outcome record the owner, write status, worktree, branch, candidate and integrated revisions, pending edits, checks and next action. Mark unknowns and work a fresh clone cannot recover.
 
-At dispatch, handoff and integration, refresh recovery details in the same record. For each active or unfinished outcome, keep the owner, worktree, branch, last confirmed revision, known pending edits, local-only work, check status and next action. Mark unknowns. On an immediate stop, request pauses and summarise the last known state and unconfirmed writes in chat. Do no extra edits, commits or pushes to complete the checkpoint.
+For each open product choice, record what was asked, what waits and what can continue. When settled, keep the decision and its source in the shared handoff without exposing private material. Link [repeatable evidence](../../prove-it-works/SKILL.md#preserve-evidence-before-cleanup) for verified outcomes before cleanup.
+
+On an immediate stop, request pauses and report the last known state and unconfirmed writes in chat. Skip checkpoint writes.
+
+Check scope at milestones, on changes and before completion. Adjust tasks and repair references as evidence changes. Ask before changing the product promise.
 
 Within the authority granted, commit each verified unit. For unattended runs on disposable hosts, save an early recoverable checkpoint and push each completed unit to its authorised working branch before starting the next. Persist backlog updates on the integration branch or tracker. Use durable storage for the journal and evidence. If persistence is unavailable, disclose what would be lost before relying on unattended recovery. On persistent local checkouts follow the project's push cadence. These instructions grant no publishing rights.
 
