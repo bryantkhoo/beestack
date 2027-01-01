@@ -10,7 +10,7 @@ Use [Slice](../../slice/SKILL.md) to check the split against the agreed outcomes
 
 Check dependencies for unknown IDs and cycles. Resolve them from the source where possible. Otherwise hold the affected outcomes and their dependants, explain the missing decision and keep independent work moving.
 
-For a new system, establish the [walking skeleton](bootstrap.md) before releasing dependent features. Limit bootstrap to the first demonstrable path. Reassess the remaining work and coordinator role immediately after it passes.
+For a new system, establish the [walking skeleton](bootstrap.md) before releasing dependent features. Parallelise independently testable parts of that path. Reassess coordination as soon as contracts and checks are ready and dependencies when the journey passes.
 
 ## Protect the first usable milestone
 

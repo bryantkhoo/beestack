@@ -8,7 +8,7 @@ Assess the agreed scope before deciding how to package it. When the user entrust
 
 Outside that scope, keep single-owner changes and short parallel assignments in the usual workflow. Respect limits on delegation and publication. A request for one PR constrains delivery, even when several owners contribute.
 
-If already coordinating this objective, retain that role on resume. For a new switch, confirm the team can assign isolated work, recover its state and exercise a real end-to-end path. Reuse current evidence. For a new project Bee may build and verify the [walking skeleton](bootstrap.md) directly first. Research and verification setup can proceed earlier.
+Retain the role on resume. To switch, confirm isolated ownership, recoverable state and either a demonstrated journey or independently testable parts of the [first path](bootstrap.md#build-the-walking-skeleton). If neither is ready, Bee can establish the missing capability directly before switching.
 
 If workers are unavailable or forbidden before the switch, explain the limit and proceed sequentially where authorised. Record any unmet prerequisite and reassess after bootstrap, at milestones and when capabilities change. Never claim independent coverage from a single agent.
 

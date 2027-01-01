@@ -12,7 +12,9 @@ Choose the smallest user action that crosses the important boundaries and produc
 
 For a new UI, check [visual direction](../SKILL.md#check-the-specification-before-building) before the first styled prototype.
 
-Follow [Change](change.md) for the first increment. Use the first-path rule in [Prove it works](../../prove-it-works/SKILL.md). Bee can implement this increment directly. Research, design and isolated verification setup can proceed in parallel. Hold dependent feature assignments until Bee has reproduced the journey.
+Apply [Change](change.md) and the [first-path checks](../../prove-it-works/SKILL.md#before-implementation). Agree the smallest shared interface, an example input and expected result, and one owner per file. Dispatch independent parts concurrently as soon as each has an exercised check against that contract. For example, the rules owner can test a deal while the client renders a fixed seat view and the server exercises message delivery. If the contract changes, recheck affected consumers.
+
+Before the [coordinator switch](orchestrate.md#decide-when-to-switch), Bee may implement directly. Afterwards delegate edits. Fixtures establish only local behaviour. Hold dependent features until Bee reproduces the real journey.
 
 Use disposable inputs. Provide a reproducible local start, a readiness check that identifies the candidate, an automated check of the outcome and a repeatable way to exercise the public interface. One automated journey can cover both. Check the effect behind the response when they can disagree.
 
