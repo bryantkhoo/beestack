@@ -20,6 +20,7 @@ After authorised publication or updates, read back the actual body alongside the
 
 - Can they find the outcome, parent contributions, example and technical reasoning without the session history?
 - Are applicable requirement and contract links present, pinned and pointing to the intended sections? Check preview links and rendering where available. If links cannot be verified, give paths and headings. If sharing is unavailable, check the safe summary and local reproduction instructions.
+- Which promised checks actually ran? Identify skipped, blocked or unverified cases and hold readiness for missing required evidence.
 - Do checks, preview captions and review findings match the revisions they describe? Are outstanding decisions distinct from completed verification?
 
 Fix omissions within authority and recheck the published result. Otherwise provide a corrected draft privately. Keep readiness open if reviewers lack essential information. Report restricted gaps privately. Never expose sensitive evidence to satisfy a checklist.

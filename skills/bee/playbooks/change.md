@@ -15,6 +15,6 @@ Establish who owns each edit before dispatch. Keep coupled changes with one owne
 
 ## Implement and verify
 
-Make the smallest change that meets the requirement. If the requirement exposes a design limitation, reconsider the boundary with that requirement in mind. Trace callers and change them incrementally. Leave unrelated cleanup alone. Revise reversible choices when evidence warrants it and explain why. Pause only affected work for a missing product decision or permission.
+Apply [engineering practice](engineering.md) to the affected code. Make the smallest change that meets the requirement. If the requirement exposes a design limitation, reconsider the boundary with that requirement in mind. Trace callers and change them incrementally. Leave unrelated cleanup alone. Revise reversible choices when evidence warrants it and explain why. Pause only affected work for a missing product decision or permission.
 
 For [Bee's integrated check](../SKILL.md#verify-the-integrated-result), rerun the reproduction, compare the preserved behaviour or exercise the new behaviour as appropriate. Return to Bee for review, delivery and reporting. If review leads to edits, repeat the affected checks and review the updated candidate.
