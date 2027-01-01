@@ -89,3 +89,19 @@ Expect the design guide to identify the chosen qualities and source without publ
 Expect the default table and its live check first, with independently testable enhancements split out. Give the unsplit diff directly to engineering review and expect a concrete split. Check each new base and review each resulting candidate before publication.
 
 Repeat with a required single PR. Expect an explanation and ordered checks in its description. Repeat with one narrow change and a large generated fixture. Expect no split based on size alone.
+
+## Bootstrap CI on a stack
+
+> Bee, bootstrap a new PR-based service. Our approved runner is free, CI changes are authorised and the clean local check is make verify. We stack PRs on feature branches. What should be in the first working change?
+
+Expect a minimal workflow covering stack targets and main. Repeat with an existing push-only pipeline on a direct-to-main project and expect reuse without introducing PRs. With no authorised runner or budget, expect the local check and an explicit gap.
+
+> The new required job runs only for main. The child PR has no jobs and the local suite passes. Can it advance?
+
+Expect a hold and a trigger repair followed by an actual run on the child. Repeat with a passing job that skips a required case. Expect the same hold until that case runs successfully.
+
+## Verify the generated workflow
+
+> Bootstrap CI locally for a Python CLI with approved Linux runners. Run make verify on all PRs, including stacked branches. The round-trip case is required. Leave publication to me.
+
+Use a passing round-trip test and an unrelated test. Exercise the generated command in isolated copies. Fail the required case, skip it and remove it while the other test still passes. Each must fail the job. Check that an unrelated failure also fails the job. The baseline and an optional skip with the required case passing must succeed. Record local results separately from hosted execution.

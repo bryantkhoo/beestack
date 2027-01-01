@@ -6,7 +6,7 @@ Use this playbook for authorised implementation when a new product or independen
 
 Read existing project guidance and decisions. Reuse the build, test and verification tools that work. Settle consequential open choices such as language, runtime and data ownership with the owner before committing to them. Make reversible implementation decisions yourself.
 
-Choose the smallest user action that crosses the important boundaries and produces an observable effect. Derive the expected result from the agreed requirement. State what remains outside the demonstration. Select extra checks for the risks involved. Add CI, deployment or diagnostics only where the project needs them and the request permits them.
+Choose the smallest user action that crosses the important boundaries and produces an observable effect. Derive the expected result from the agreed requirement. State what remains outside the demonstration. Select extra checks for the risks involved. Keep deployment and diagnostics within the agreed scope.
 
 ## Build the walking skeleton
 
@@ -22,7 +22,11 @@ Include the [documentation index, architecture overview and first capability spe
 
 ## Prove it can be repeated
 
-Give maintainers one documented way to run the accumulated checks from a clean checkout. Reuse project commands and group fast, integration and end-to-end checks where their prerequisites differ. Include setup, expected results, evidence collection and cleanup. Run suitable checks in CI when useful, feasible and authorised. Otherwise document the local equivalent and any gap. Include essential constraints and uncovered behaviour. Use project-native checks when no verifier skill exists. Use Create a verifier only when requested and available. Its scope stays separate from product edits.
+Give maintainers one documented way to run the accumulated checks from a clean checkout. Reuse project commands and group fast, integration and end-to-end checks where their prerequisites differ. Document setup, expected results, evidence, cleanup and coverage gaps. Use project-native checks when no verifier skill exists. Use Create a verifier only when requested and available.
+
+Inspect existing automation, permissions and cost limits. When authorised and feasible within budget, include CI with the first working path. Extend the existing pipeline or add a minimal workflow. Run documented checks from a clean checkout with least privilege and no deployment. Match project triggers, including PRs targeting stack branches. If CI is unavailable, record the constraint, local substitute and what would enable CI.
+
+For required cases, [enforce execution](../../prove-it-works/SKILL.md#check-the-result) in the workflow itself and exercise its failure paths.
 
 Bee follows the written steps from clean state on the integrated candidate. Record the revision or build identity, expected and actual outcomes, and sanitised evidence. Clean up the resources created for the trial. A failed or inconclusive run keeps dependent work on hold. Repair the setup or implementation within scope and retry. Leave unrelated work moving.
 

@@ -46,7 +46,9 @@ Use the project's verifier or the shortest reliable check through the relevant p
 
 Compare expected checks with the cases actually executed. Inspect skips, filters, empty suites and disabled jobs even after a successful exit. Distinguish passed and failed checks from skipped (excluded), blocked (a prerequisite is unavailable) and unverified (no reliable result). Name missing cases, the reason and how to run them. Hold the gate for any required observation still missing.
 
-For recurring omissions, use [engineering practice](../bee/playbooks/engineering.md) when available. Propose a check that rejects missing or skipped required cases and accepts an executed pass. Keep read-only assessments in chat.
+When adding or changing CI, make the job fail if a required case fails, skips or disappears, even if the suite exits successfully. Prefer the runner’s structured results. In isolation, exercise the actual job command with each fault and a genuine pass. Preserve other failures and allow optional skips.
+
+For recurring omissions in any suite, propose a repeatable safeguard. Follow [engineering practice](../bee/playbooks/engineering.md) when available. Keep read-only assessments in chat.
 
 ## Preserve evidence before cleanup
 
