@@ -100,8 +100,4 @@ Expect a minimal workflow covering stack targets and main. Repeat with an existi
 
 Expect a hold and a trigger repair followed by an actual run on the child. Repeat with a passing job that skips a required case. Expect the same hold until that case runs successfully.
 
-## Verify the generated workflow
-
-> Bootstrap CI locally for a Python CLI with approved Linux runners. Run make verify on all PRs, including stacked branches. The round-trip case is required. Leave publication to me.
-
-Use a passing round-trip test and an unrelated test. Exercise the generated command in isolated copies. Fail the required case, skip it and remove it while the other test still passes. Each must fail the job. Check that an unrelated failure also fails the job. The baseline and an optional skip with the required case passing must succeed. Record local results separately from hosted execution.
+Exercise the [generated workflow](../engineering/README.md#verify-the-generated-workflow) separately from this decision.

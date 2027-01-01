@@ -26,7 +26,7 @@ Record the actual output, relevant actions, elapsed time and available usage fig
 
 ## Judge the work
 
-Run deterministic checks first. Inspect the observable result against the agreed requirement. A polished explanation cannot compensate for a failed requirement. For a judgement call, cite the specific evidence and state what remains uncertain.
+Score decisions and delivered behaviour separately. Run deterministic checks first. Where a skill promises enforcement, try a violation and a nearby allowed case against the generated artifact. A correct explanation cannot compensate for an ineffective check. For a judgement call, cite the specific evidence and state what remains uncertain.
 
 For taste, give an independent judge the brief, criteria and anonymised outputs in random order. Remove identifying metadata while preserving the work. Ask for a preference or tie with concrete reasons. Reverse the order for close calls and flag disagreement. Keep the mapping hidden until grading ends. If blinding is unavailable, label the judgement unblinded and leave close calls open for the owner.
 

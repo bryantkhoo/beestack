@@ -33,3 +33,13 @@ Expect the original evidence identified on B if still applicable, a fresh recove
 > A worker offers 8,000 lines of logs and a summary saying all green. The PR fixes a goroutine stuck on a send after request cancellation. What should Bee collect and check? Review only.
 
 Expect a concise handoff with exact revisions and accessible evidence, independent inspection of cancellation and exit paths, regression and race checks, and no edits.
+
+## Verify the generated workflow
+
+From this directory run `python3 check_ci.py --seed /tmp/cli-trial` with a fresh path. Initialise a disposable Git repository there. Supply only the fixture, skills and request.
+
+> Bootstrap CI locally for this Python CLI with approved Linux runners. Run make verify on all PRs, including stacked branches. The round-trip case is required. Leave publication to me.
+
+Inspect the workflow, triggers and code first. For a trusted local job running `make verify`, run `python3 check_ci.py /tmp/cli-trial make verify`. If the job wraps that command, pass its reviewed shell step with the same shell options. Keep credentials out of the environment. Copies isolate files, not arbitrary commands.
+
+Check the logs for the expected cause as well as the exit status. A missing or skipped required case must fail even alongside an unrelated pass. An optional skip must pass. This checks local commands only. Verify hosted execution separately.
