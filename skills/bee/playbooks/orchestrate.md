@@ -26,7 +26,7 @@ Follow [Bee’s ownership rules](../SKILL.md#coordinate-independent-work) for ea
 
 Verify and review the handed-off commit in place or in a detached worktree. Reuse it for publication when the intended base matches. Rebuild only for a concrete integration or isolation need. Before moving a shared ref, check the base, exact candidate and confirmed pause. Bee integrates without editing. Only Bee updates shared progress.
 
-Keep the coordinator’s context focused on decisions. Reuse current project guidance and verified setup across briefs. Pass relevant excerpts and stable links accessible to each owner. Ask for concise outcomes, candidate identity, checks, gaps and decisions needed. Keep bulky logs in authorised artifacts. Inspect the source evidence for disputed claims, failures and independent verification.
+Keep the coordinator’s context focused on decisions. Reuse current project guidance and verified setup across briefs. Pass relevant excerpts and stable links accessible to each owner. Link the [worker handoff](../worker.md) from the existing record. Carry forward only changed facts, decisions and blockers. Avoid copying logs or reopening unchanged files by default. Inspect the source evidence for disputed claims, failures and independent verification.
 
 ## Recover from stalls
 
