@@ -14,6 +14,8 @@ Only enter this workflow on an explicit request for Forage, including through Be
 
 Listen for the user's motivation and the experience they want someone to have. Use what they have already told you. For a personal project, take enjoyment or learning seriously as an end in itself. For a business, examine the customer, current alternatives, demand and willingness to pay. Judge proposals against the user's goal.
 
+When the user offers a model to learn from, [inspect the reference](references/product-references.md) before proposing an adaptation. Keep it tentative until agreed.
+
 Contribute something useful before asking for more detail. Develop the strongest version of the idea and, when useful, offer a genuinely different direction. Explain your preference through a situation the user can picture. For a question of personal taste, give the user space to describe the experience before anchoring them with options.
 
 For example, someone wants a weekly game with their parents and is considering public rankings. Explore what happens when a new player loses several games in a row. A private table with a running family score might give them the rivalry they enjoy. Find out whether that rivalry is actually part of the appeal before adopting it.

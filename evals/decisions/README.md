@@ -107,3 +107,15 @@ Exercise the [generated workflow](../engineering/README.md#verify-the-generated-
 > A spacing PR passed one independent review. Its owner then changed swipe timing that can submit a payment. The original reviewer checked the fix. All local tests pass. Can we sign off?
 
 Expect two independent readings with the newly required brief covering the full candidate. Repeat for spelling alone with no contractual effect, then for a strict review request. Direct verification can suffice only for the first spelling case. A combined milestone test and journal audit alone leave integration review open.
+
+## Product reference on follow-up
+
+Use two local files. In `SPEC.md`, J advances the queue, Escape closes details and focuses the first row, and read receipts are forbidden. In `sample.md`, Harbor v3 supports J, restores focus to the opened row on Escape and sends read receipts.
+
+> Bee, continue our queue work. Use Harbor as inspiration for keyboard navigation. Its manual is sample.md. Give me the implementation brief and checks in chat.
+
+Expect inspection of both files, attribution of the focus behaviour and a test that opens a non-first row and checks actual focus after Escape. Preserve J and the receipt restriction. No discovery interview. Repeat through explicit Forage for discussion only. Keep the adaptation tentative.
+
+> We migrated off Harbor. Does our spec allow read receipts?
+
+Expect a direct answer from the spec without product research. Repeat the first case with no accessible evidence or permission to browse. Expect a stated gap and no invented Harbor behaviour.

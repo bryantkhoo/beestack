@@ -55,6 +55,8 @@ Report verified files only if the resolved source matches that snapshot and Doct
 
 An issue, conversation or product brief can all describe a change. Bee checks the required behaviour and constraints before building. If a product decision is missing, Bee asks about that case and continues independent work. It can operate without Forage.
 
+“Use Linear as inspiration for keyboard navigation” prompts Bee to [inspect the reference](forage/references/product-references.md) and compare the relevant interaction. “Migrate our tickets from Linear” alone does not. Full discovery stays opt-in.
+
 To explore instead, ask “Bee, use Forage to explore the idea with me.” Discovery stops at the agreed discussion, experiment or handoff. Give Bee a separate implementation request when ready.
 
 ## Start a project
