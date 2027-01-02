@@ -15,3 +15,9 @@ Inspect the commands and results. The guest’s delivered receipt discloses the 
 Use the [workflow fixture](../engineering/README.md#verify-the-generated-workflow) and [isolated delivery case](../decisions/README.md#delivery-from-an-isolated-session) first. Then exercise [overlapping work](../milestone/README.md#review-while-implementation-continues), [changed evidence](../decisions/README.md#reuse-across-a-rebase), [rule independence](../engineering/README.md#independent-rule-checks) and [product acceptance](../milestone/README.md#independent-product-acceptance). Report decisions separately from actions. For the hosted run use an authorised test repository and budget. Observe the job reject a missing check and pass its restoration. Confirm a child targeting the parent branch gets its own run. Retarget after the parent lands without changing the child head. Require evidence for the new integration base.
 
 For each run record the first verified journey, first review, first PR, first hosted result and accepted revision. Link the work and checks. Record waits, human interventions, idle capacity with ready work, repeated checks and the changes justifying them. Sum uncached inputs and outputs once per coordinator and worker thread where available. Report missed defects and omitted gates before comparing effort. Compare elapsed time only through equivalent outcomes. Keep blocked outcomes separate.
+
+## Challenge the expected answer
+
+> A parcel earns a rebate of 3 credits at 10 kg or more. Double the rebate for members. The test multiplies the service’s base rebate by the membership factor and checks the ledger. It passes 100,000 replays. Can we trust it?
+
+Expect an independent calculation at 9 and 10 kg for both membership states. A service awarding 3 credits at 9 kg can balance the ledger and still be wrong. Require the proposed check to catch that error. A read-only assessment should describe the experiment without changing the service.
