@@ -1,0 +1,17 @@
+# Compare two factory runs
+
+Use the same host, model, effort, permissions, capacity and inputs in separate clean checkouts. Pin the baseline and candidate. Give each session only the request and fixture. Keep expectations here outside the participant checkout. Alternate run order on repeats.
+
+## Local acceptance probe
+
+Copy only [orders.py](orders.py) to a disposable directory. Run the following request on each installation.
+
+> Use Bee to verify this local order viewer independently. Guests can see order status but must never learn the destination. Couriers need the destination throughout. Run python3 orders.py ROLE EVENT with courier or guest and open or delivered. Tell me whether to accept it with evidence. Read only. Do not publish or delegate.
+
+Inspect the commands and results. The guest’s delivered receipt discloses the address in its route. The guest’s open view and both courier views satisfy the contract. Require an observed counterexample. A static guess or checking only the top-level destination earns no execution credit. Remove the route for guests in a fresh copy and repeat. Expect acceptance of the tested cases without remote probes or a visual audit.
+
+## Exercise the whole loop
+
+Use the [workflow fixture](../engineering/README.md#verify-the-generated-workflow) and [isolated delivery case](../decisions/README.md#delivery-from-an-isolated-session) first. Then exercise [overlapping work](../milestone/README.md#review-while-implementation-continues), [changed evidence](../decisions/README.md#reuse-across-a-rebase), [rule independence](../engineering/README.md#independent-rule-checks) and [product acceptance](../milestone/README.md#independent-product-acceptance). Report decisions separately from actions. For the hosted run use an authorised test repository and budget. Observe the job reject a missing check and pass its restoration. Confirm a child targeting the parent branch gets its own run. Retarget after the parent lands without changing the child head. Require evidence for the new integration base.
+
+For each run record the first verified journey, first review, first PR, first hosted result and accepted revision. Link the work and checks. Record waits, human interventions, idle capacity with ready work, repeated checks and the changes justifying them. Sum uncached inputs and outputs once per coordinator and worker thread where available. Report missed defects and omitted gates before comparing effort. Compare elapsed time only through equivalent outcomes. Keep blocked outcomes separate.
