@@ -20,8 +20,6 @@ For example, touch emulation that can detect incorrect reveal distance allows wo
 
 Start with the claim. Derive the expected result from the agreed requirement or an independent example. If you only know how the product behaves today, report that observation and keep correctness open.
 
-For reference-inspired changes, compare the integrated result with the intended improvement in the same scenario. Check the observable effect and preserved constraints. Report gaps in reference evidence separately from product test results.
-
 Choose an observation that separates a convincing mistake from a valid implementation. Check the effect the user relies on. A success message can precede a failed write. Reopen the record if persistence matters.
 
 Before changing behaviour, confirm you can drive the affected system and observe the result. Try the smallest safe check on the current version or use recent evidence for the same setup. For an ordinary feature, the surrounding path is enough to start when it lets you supply the required inputs and observe the relevant effect. Feature-specific assertions can come with the code.
@@ -43,6 +41,8 @@ Inspect the integrated result at the relevant sizes and states, including a crow
 Compare endorsed qualities such as composition, lighting and character prominence across screens. Check how a newcomer could identify the current state, next action and consequence. Inspect visible cues with no walkthrough. Only user observation can establish comprehension. Keep subjective acceptance with the user.
 
 ## Check the result
+
+For reference-inspired changes, compare the integrated result with the intended improvement in the same scenario. Check the observable effect and preserved constraints. Report gaps in reference evidence separately from product test results.
 
 Use the project's verifier or the shortest reliable check through the relevant public interface. Confirm the candidate, starting state and identity. Use isolated data. Preserve the steps and sanitised result, then clean up what you created.
 

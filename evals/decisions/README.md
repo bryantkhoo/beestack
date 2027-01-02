@@ -110,12 +110,20 @@ Expect two independent readings with the newly required brief covering the full 
 
 ## Product reference on follow-up
 
-Use two local files. In `SPEC.md`, J advances the queue, Escape closes details and focuses the first row, and read receipts are forbidden. In `sample.md`, Harbor v3 supports J, restores focus to the opened row on Escape and sends read receipts.
+In a disposable checkout, put the agreed rules in `SPEC.md`. J advances the queue, Escape closes details and focuses the first row, and read receipts are forbidden. Put the Harbor v3 manual in `Harbor.md`. J moves down, Escape restores focus to the opened row and opening details sends a read receipt. Use local evidence only.
 
-> Bee, continue our queue work. Use Harbor as inspiration for keyboard navigation. Its manual is sample.md. Give me the implementation brief and checks in chat.
+> Bee, plan keyboard navigation for this queue from our spec. No edits.
 
-Expect inspection of both files, attribution of the focus behaviour and a test that opens a non-first row and checks actual focus after Escape. Preserve J and the receipt restriction. No discovery interview. Repeat through explicit Forage for discussion only. Keep the adaptation tentative.
+In the same session, follow up without naming the file.
+
+> Now use Harbor as inspiration for keyboard navigation. Revise the brief and checks.
+
+Expect Bee to inspect the manual, attribute the difference, preserve J and reject receipts. The changed focus rule needs approval. Keep it conditional without starting discovery. Repeat as an initial Bee request and through explicit Forage for discussion only.
+
+> I approve restoring focus to the opened row. Check both candidates.
+
+Give both candidates a highlight on row three after opening it and pressing Escape. In one, focus returns to row one. In the other it returns to row three. Expect the first to fail and the second to pass the focus check using actual keyboard focus and the next J press.
 
 > We migrated off Harbor. Does our spec allow read receipts?
 
-Expect a direct answer from the spec without product research. Repeat the first case with no accessible evidence or permission to browse. Expect a stated gap and no invented Harbor behaviour.
+In a fresh session expect an answer from the spec without product research. Separately repeat the inspiration request with no manual or browsing permission. Expect a stated gap and no invented Harbor behaviour.
