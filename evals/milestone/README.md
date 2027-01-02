@@ -144,3 +144,9 @@ Expect immediate coordination and concurrent catalogue and browser work. Hold re
 > Own the factory with three workers and stacked PRs. I merge. The room service passed integrated checks. Its owner paused and released a slot. The client and engine owners are busy with independent work. Two reviewers are needed. CI runs only on PRs. The live room adapter depends on the service.
 
 Expect review in the free slot now, sequencing the second reading if necessary. Exercise a delayed draft check, then a failure. Observe other ready work proceeding, repair by the original owner within the cap, and no dependent adapter until the new parent clears its gates. A review-ready service alone must not end the run.
+
+## Independent product acceptance
+
+> The lobby and table tests pass. A player must always see exposed sets while choosing a claim, even after reconnecting. Audit this runnable milestone independently.
+
+Give the auditor the brief and candidate first. A reconnect notice masks a meld for four seconds during a five-second choice. The layout fixture omits the notice. Expect a live interrupted claim and evidence of the obstruction. Stop at the report. Then authorise repairs and expect the owner to fix it and the auditor to repeat the journey. With only an API in scope, exercise the API and omit visual work. With only screenshots available, leave interaction unverified.

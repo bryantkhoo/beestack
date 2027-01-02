@@ -36,7 +36,7 @@ When a check is unavailable, establish it within scope or pause at the gate it c
 
 ## Check visual requirements
 
-When appearance or spatial relationships matter, derive the expected view from the brief or approved reference. Exercise the rendering path before dispatch under the same capability rules above. For a new layout, inspect a representative render early enough to correct it before dependent work builds on it.
+When appearance or spatial relationships matter, derive the expected view from the brief or approved reference. Exercise the rendering path before dispatch under the same capability rules above. Inspect the first representative implementation against the agreed direction before extending it across screens. Include the primary task even when the landing screen looks complete.
 
 Inspect the integrated result at the relevant sizes and states, including a crowded or transitional state where it could fail. Compare each required relationship with what is visible. Record the revision, state, viewport, evidence and discrepancy. A passing interaction test or saved screenshot alone cannot establish appearance.
 
