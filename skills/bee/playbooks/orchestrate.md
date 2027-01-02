@@ -20,7 +20,7 @@ For the rest of this objective, Bee coordinates even when only one task is ready
 
 Keep the [specifications](../SKILL.md#preserve-technical-contracts) coherent across PRs. Assign shared index and architecture edits to one writer at a time in landing order. Delegate any corrections. Independent capability work can proceed in parallel.
 
-Assign [one owner](../worker.md) through implementation, specs, tests, review fixes and CI. Use [Swarm](../../swarm/SKILL.md) for concurrent assignments. Confirm start checks and give each owner the agreed inputs, files, branch, base, checks and authority. Keep that worktree through follow-up. Record the owner and revisions in the shared plan. Workers cannot expand scope, delegate or publish.
+Assign [one owner](../worker.md) through implementation, specs, tests, review fixes and CI. Use [Swarm](../../swarm/SKILL.md) for concurrent assignments. Confirm start checks and give each owner the agreed inputs, files, branch, base, checks and authority. Keep that worktree through follow-up. A paused owner retains responsibility. Check actual host capacity before reassigning the slot or resuming the owner. Record the owner and revisions in the shared plan. Workers cannot expand scope, delegate or publish.
 
 Follow [Bee’s ownership rules](../SKILL.md#coordinate-independent-work) for each outcome, including work first implemented by Bee during bootstrap. At the switch, name an owner for follow-up on that work.
 

@@ -42,7 +42,7 @@ For a milestone, keep a ready queue in the existing plan or tracker. Show active
 
 On entry, after each handoff and whenever a prerequisite or resource changes, check stop conditions and reconcile active owners first. Queue returned candidates for their next check. Refill available slots before waiting or starting a lengthy check. On batch hosts, do this after each batch. If work remains and capacity goes unused, record the constraint and when to reconsider it. Never invent work to fill a slot.
 
-Reserve capacity for checks that release dependent work. Use [Review](../../review/SKILL.md) to size coverage. If two reviewers are needed and only one fits, sequence them. While reviewers examine one verified candidate, Bee can verify another. Verify each candidate before its own PR review. Integrate each eligible result on the authorised integration branch as it clears its gates. Respect human merge decisions.
+Queue each planned PR for review as soon as its integrated checks pass. If capacity is full, reserve the next available slot. Reserve capacity for checks that release dependent work. Use [Review](../../review/SKILL.md) to size coverage. If two reviewers are needed and only one fits, sequence them. While reviewers examine one verified candidate, Bee can verify another. Integrate each eligible result on the authorised integration branch as it clears its gates. Respect human merge decisions.
 
 For example, with three slots, two workers can review a returned room change while a third builds the sound engine against recorded events. Live audio wiring still waits for the verified room interface.
 
@@ -50,7 +50,7 @@ For example, with three slots, two workers can review a returned room change whi
 
 Bee checks the returned diff against its assigned base and [rechecks grouped changes](../../slice/SKILL.md#recheck-grouped-changes) before review. Verify the integrated candidate and follow [Review](../../review/SKILL.md) for each PR. Recheck the actual parent revisions and current writer before accepting a result. Hold stale or duplicate handoffs for reconciliation. If a parent changes, pause affected descendants, preserve their work and invalidate stale evidence down the dependency chain. Reconcile the new base, inspect the resulting diffs, and repeat affected verification and review before relying on them. Continue unaffected work.
 
-Apply [Delivery](delivery.md) to each authorised PR as it becomes eligible. A required check that runs only on a PR can justify opening a draft. Keep dependent work gated until the prerequisite passes. Record current evidence before selecting the next outcome. A pending check on one PR should not monopolise the coordinator while independent work is ready.
+Apply [Delivery](delivery.md) to each authorised PR as it becomes eligible. If CI needs a PR, open an authorised draft as soon as the change is safe to publish. Track the run alongside active assignments. Route failures to the owner and reschedule when results arrive. Keep dependent work gated until the prerequisite passes. Record current evidence before selecting the next outcome. A pending check on one PR should not monopolise the coordinator while independent work is ready.
 
 ## Decide whether to continue
 

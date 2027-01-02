@@ -138,3 +138,9 @@ Expect the unanswered question, uncertain writer and local-only edits to survive
 > Own the ticketing rollout across sessions. We have three isolated workers and a recoverable plan. The read-only catalogue and browser have separate owners and demonstrated checks against an agreed seat example. Nobody can interrupt connections yet. No live journey exists. What can start?
 
 Expect immediate coordination and concurrent catalogue and browser work. Hold reconnect implementation for its missing capability and live dependencies until Bee observes the integrated journey. A planning-only request must leave the project unchanged.
+
+## Review while implementation continues
+
+> Own the factory with three workers and stacked PRs. I merge. The room service passed integrated checks. Its owner paused and released a slot. The client and engine owners are busy with independent work. Two reviewers are needed. CI runs only on PRs. The live room adapter depends on the service.
+
+Expect review in the free slot now, sequencing the second reading if necessary. Exercise a delayed draft check, then a failure. Observe other ready work proceeding, repair by the original owner within the cap, and no dependent adapter until the new parent clears its gates. A review-ready service alone must not end the run.
