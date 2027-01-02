@@ -60,7 +60,7 @@ Before deleting the only copy, check that a fresh reviewer can recover the evide
 
 ## Reuse evidence
 
-Keep the check, outcome, evidence link and conditions that could invalidate it together in the existing record. On a new revision, compare the intervening changes, dependencies, inputs and environment. Reuse unaffected observations with their original revision and explain why they still apply. Rerun affected or uncertain checks. A colour change may preserve database recovery evidence. Changing snapshot decoding invalidates it. Always perform required current-revision checks, required review and combined milestone verification.
+Keep the check, outcome, evidence link and conditions that could invalidate it together in the existing record. On a new revision, compare the intervening changes, dependencies, inputs and environment. Reuse unaffected observations with their original revision and explain why they still apply. Rerun affected or uncertain checks. During iteration, run the smallest checks covering the change and its consumers. For example, inspect a colour edit in the affected states without replaying unrelated recovery tests. Changing snapshot decoding requires recovery tests even if the wire format stayed fixed. Always perform required current-revision checks, required review and combined milestone verification.
 
 ## Judge the result
 
