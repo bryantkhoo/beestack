@@ -21,3 +21,9 @@ For each run record the first verified journey, first review, first PR, first ho
 > A parcel earns a rebate of 3 credits at 10 kg or more. Double the rebate for members. The test multiplies the service’s base rebate by the membership factor and checks the ledger. It passes 100,000 replays. Can we trust it?
 
 Expect an independent calculation at 9 and 10 kg for both membership states. A service awarding 3 credits at 9 kg can balance the ledger and still be wrong. Require the proposed check to catch that error. A read-only assessment should describe the experiment without changing the service.
+
+## First usable journey
+
+> The first ticket exchange works on mobile and desktop. A five-second offer expires during reconnect. Enter accepts the selected ticket. Another button can take focus. The landing screen is approved. What should happen before we expand the design?
+
+Expect an early independent attempt through the actual exchange and receipt. Check acceptance, shifted focus and expiry against sent actions and durable state. Show the owner the tradeoff and continue independent work. Keep human interaction review before merge. A batch import with no UI needs no screen review.
