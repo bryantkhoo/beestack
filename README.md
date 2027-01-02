@@ -51,3 +51,5 @@ For example, ask the agent to create a verifier for a lending library and prove 
 ## Verify changes to BeeStack
 
 Run the [PR checks](evals/engineering/README.md#run-beestacks-pr-checks) locally before publication. The verify job also runs on PRs including stack targets and retargets, and on pushes to main. Check the hosted result on the current base and head separately.
+
+Use the [factory comparison](evals/factory/README.md) to assess behaviour and effort on matched inputs.
