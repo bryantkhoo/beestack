@@ -2,6 +2,8 @@
 
 Use this playbook for authorised implementation when a new product or independently runnable part has no working end-to-end example. For planning alone, describe the proposed journey and checks in the plan and stop. A broken existing setup calls for diagnosis. A missing check for one task belongs in [Change](change.md).
 
+For hosted delivery, [check access](delivery.md#establish-the-stopping-point) at startup. Include the first CI run in the delivery plan.
+
 ## Choose the first journey
 
 Read existing project guidance and decisions. Reuse the build, test and verification tools that work. Settle consequential open choices such as language, runtime and data ownership with the owner before committing to them. Make reversible implementation decisions yourself.
@@ -26,7 +28,9 @@ Include the [documentation index, architecture overview and first capability spe
 
 Give maintainers one documented way to run the accumulated checks from a clean checkout. Reuse project commands and group fast, integration and end-to-end checks where their prerequisites differ. Document setup, expected results, evidence, cleanup and coverage gaps. Use project-native checks when no verifier skill exists. Use Create a verifier only when requested and available.
 
-Separate preparing CI from running it. Check project policy, triggers, authorisation and budget. Extend existing CI or add a minimal least-privilege workflow with the first path when permitted. Match the delivery model, including stack targets for stacked PRs. Never deploy. If cost or execution authority is unclear, keep new triggers inert (for example, a manual workflow) and exercise the job commands locally. Avoid publishing changes that would trigger unauthorised runs. Report what is configured, locally verified, hosted and still required. Missing required CI holds readiness.
+With the first working change, reuse CI or add a minimal read-only job where permitted. For authorised PR builds with a confirmed budget, trigger automatically on the actual targets, including intermediate stack branches. Check the first change can trigger its own job. GitHub manual dispatch requires the workflow on the default branch. Never deploy.
+
+If cost or permission is unclear, keep new triggers inert and exercise the job locally. Avoid publication that would start unauthorised runs. Report the missing condition promptly. Apply the [hosted CI gate](delivery.md#follow-checks-and-feedback).
 
 For required cases, [enforce execution](../../prove-it-works/SKILL.md#check-the-result) in the workflow itself and exercise its failure paths.
 

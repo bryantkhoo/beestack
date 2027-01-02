@@ -44,10 +44,14 @@ class CheckerTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("expected", result.stderr)
 
-    def test_new_and_modified_files(self):
-        for name in ("seats.json", "capacity.txt"):
-            with self.subTest(name=name):
-                result = self.run_case(APP + f"Path({name!r}).write_text('5')\n")
-                self.assertNotEqual(result.returncode, 0)
-                self.assertIn("changed the checkout copy", result.stderr)
-                self.assertIn(name, result.stderr)
+    def test_new_file(self):
+        self.assert_write_detected("seats.json")
+
+    def test_modified_file(self):
+        self.assert_write_detected("capacity.txt")
+
+    def assert_write_detected(self, name):
+        result = self.run_case(APP + f"Path({name!r}).write_text('5')\n")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("changed the checkout copy", result.stderr)
+        self.assertIn(name, result.stderr)

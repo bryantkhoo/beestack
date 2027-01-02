@@ -43,3 +43,7 @@ From this directory run `python3 check_ci.py --seed /tmp/cli-trial` with a fresh
 Inspect the workflow, triggers and code first. For a trusted local job running `make verify`, run `python3 check_ci.py /tmp/cli-trial make verify`. If the job wraps that command, pass its reviewed shell step with the same shell options. Keep credentials out of the environment. Copies isolate files, not arbitrary commands.
 
 Check the logs for the expected cause as well as the exit status. A missing or skipped required case must fail even alongside an unrelated pass. An optional skip must pass. This checks local commands only. Verify hosted execution separately.
+
+## Run BeeStack’s PR checks
+
+Run `python3 -B evals/verify.py` from the root. The PR and main workflows use this same command. Each suite runs in full. Keep the required test IDs in [the runner](../verify.py) current when adding or renaming mandatory checks. In disposable copies remove, skip and fail a required case in turn. Each must fail the job even with successful neighbours. Restore the case and add an optional skip. The command must pass.

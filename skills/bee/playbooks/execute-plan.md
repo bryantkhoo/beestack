@@ -4,6 +4,8 @@ Use this loop for authorised implementation. A request to plan, inspect progress
 
 ## Reconcile the objective
 
+For authorised hosted PRs, [check access](delivery.md#establish-the-stopping-point) on entry. Even for an existing product, check the first PR can run its required jobs. If coverage is missing, apply the [CI setup rules](bootstrap.md#prove-it-can-be-repeated) to the existing verification command.
+
 Start with the agreed outcomes, exclusions and acceptance checks. Reuse the project's plan. Follow the [backlog](backlog.md) on entry, handoff and every change of ownership or delivery. Keep one coordinator responsible for that record. Compare the actual branch tips, work in progress and evidence with the plan before selecting work.
 
 Use [Slice](../../slice/SKILL.md) to check the split against the agreed outcomes, including when the existing plan proposes one PR. Respect agreed delivery limits and preserve work in flight. For a milestone, scan the whole scope on entry and whenever interfaces settle. Separate work that can be exercised against a stable fixture from wiring that needs a live dependency. Detail only the next assignments. Before dispatch, record each selected outcome’s requirement, acceptance example, owner, base, branch and intended PR or local handoff in the existing record. Explain any grouping. When interfaces settle, [recheck the split](../../slice/SKILL.md#recheck-grouped-changes). If it changes, coordinate with owners before moving work. Preserve edits, update dependencies and bases, and apply the same start and review gates to the new candidates. Never rewrite published history without authority.
