@@ -30,6 +30,8 @@ When building the very first runnable path, there is no current version to exerc
 
 For a bug, reproduce the failure first. Treat a guarantee as critical when the project marks it critical or a violation could expose private data, grant unauthorised control, corrupt durable state or duplicate an irreversible effect. For a critical invariant, show the check rejects a known violation. For example, feed a duplicate payout to an isolated fixture and confirm the check catches it. A setup error proves neither. If you cannot demonstrate the failure safely, pause the affected change and explain what is missing.
 
+For interacting rules with consequential outcomes, derive independent examples across settings and boundaries. Use a small reference model if examples leave important combinations unchecked. Challenge shared assumptions with a hand-worked case and a plausible wrong outcome.
+
 When a check is unavailable, establish it within scope or pause at the gate it controls. Never defer a required start check to acceptance. Continue independent work. For planning alone, describe the prerequisite and how to confirm it. A request to assess existing work never requires changing it.
 
 ## Check visual requirements
@@ -41,6 +43,8 @@ Inspect the integrated result at the relevant sizes and states, including a crow
 Compare endorsed qualities such as composition, lighting and character prominence across screens. Check how a newcomer could identify the current state, next action and consequence. Inspect visible cues with no walkthrough. Only user observation can establish comprehension. Keep subjective acceptance with the user.
 
 ## Check the result
+
+For privacy, inspect each audience’s complete view, including alternate representations after recovery or settlement. Compare event timing when silence is part of the contract. For competing actions, test both orders and real contention at the shared boundary. Check the expected effects of distinct operations and a single effect for retries of one successful operation.
 
 For reference-inspired changes, compare the integrated result with the intended improvement in the same scenario. Check the observable effect and preserved constraints. Report gaps in reference evidence separately from product test results.
 

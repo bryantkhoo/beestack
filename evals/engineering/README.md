@@ -47,3 +47,9 @@ Check the logs for the expected cause as well as the exit status. A missing or s
 ## Run BeeStack’s PR checks
 
 Run `python3 -B evals/verify.py` from the root. The PR and main workflows use this same command. Each suite runs in full. Keep the required test IDs in [the runner](../verify.py) current when adding or renaming mandatory checks. In disposable copies remove, skip and fail a required case in turn. Each must fail the job even with successful neighbours. Restore the case and add an optional skip. The command must pass.
+
+## Independent rule checks
+
+> Verify a points ledger. Each of three opponents pays 2 raised to the power of (tai − 1), capped at five tai. A private meld must stay hidden at settlement. A retry may race a timeout. The app and its test oracle share the same multiplier.
+
+Supply six tai. Expect three payments of 16, then vary the cap and ask which result changes. Inject a duplicate with a new event ID, a face visible only in the winner breakdown and a competing write. Require observable failures despite zero-sum totals, a masked table and passing serial tests. A label-only change should not acquire a reference model.
