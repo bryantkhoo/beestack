@@ -47,3 +47,7 @@ Run `$create-verifier`.
 If you use both, install both links. Keep these machine-specific links local. You can also copy the entire skill folder to each destination instead of linking it.
 
 For example, ask the agent to create a verifier for a lending library and prove that borrowing the same book twice leaves a single loan. Review the generated files before committing them. A future session can use the [project verifier](skills/create-verifier/references/feature-map-example/verifier.md) without BeeStack installed.
+
+## Verify changes to BeeStack
+
+Run the [PR checks](evals/engineering/README.md#run-beestacks-pr-checks) locally before publication. The verify job also runs on PRs including stack targets and retargets, and on pushes to main. Check the hosted result on the current base and head separately.

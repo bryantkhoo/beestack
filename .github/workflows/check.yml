@@ -1,0 +1,23 @@
+name: BeeStack checks
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: beestack-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event.action != 'edited' || github.event.changes.base != null }}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -B evals/verify.py
