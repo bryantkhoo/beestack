@@ -44,6 +44,8 @@ On entry, after each handoff and whenever a prerequisite or resource changes, ch
 
 At the first usable UI journey, have a fresh reviewer try the primary task unaided, including a difficult choice and its consequence. Reuse a scheduled reviewer when independent. Show the owner the actual flow and any unresolved design tradeoff while changes are still cheap. Continue independent work and keep the [human merge gate](../SKILL.md#check-delivery).
 
+During repairs, identify which prior results the delta invalidates. Share the failing case, affected consumers and revision with the owner. Reuse one in-flight check for the same revision, inputs and scope where independence permits. Run focused checks during iteration and all [required checks](../../prove-it-works/SKILL.md#reuse-evidence) at their gates.
+
 Queue each planned PR for review as soon as its integrated checks pass. If capacity is full, reserve the next available slot. Reserve capacity for checks that release dependent work. Use [Review](../../review/SKILL.md) to size coverage. If two reviewers are needed and only one fits, sequence them. While reviewers examine one verified candidate, Bee can verify another. Integrate each eligible result on the authorised integration branch as it clears its gates. Respect human merge decisions.
 
 For example, with three slots, two workers can review a returned room change while a third builds the sound engine against recorded events. Live audio wiring still waits for the verified room interface.
