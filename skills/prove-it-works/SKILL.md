@@ -30,7 +30,7 @@ When building the very first runnable path, there is no current version to exerc
 
 For a bug, reproduce the failure first. Treat a guarantee as critical when the project marks it critical or a violation could expose private data, grant unauthorised control, corrupt durable state or duplicate an irreversible effect. For a critical invariant, show the check rejects a known violation. For example, feed a duplicate payout to an isolated fixture and confirm the check catches it. A setup error proves neither. If you cannot demonstrate the failure safely, pause the affected change and explain what is missing.
 
-For interacting rules with consequential outcomes, derive independent examples across settings and boundaries. Use a small reference model if examples leave important combinations unchecked. Challenge shared assumptions with a hand-worked case and a plausible wrong outcome.
+For consequential decisions involving calculations or interacting rules, trace the expected answer back to raw inputs and agreed rules. Recompute any production decision the check would otherwise trust, such as eligibility or a subtotal. Vary relevant settings across a boundary. When authorised to test, change an upstream decision in isolation and confirm the check rejects the resulting internally consistent answer. Use hand-worked examples or a small reference model. State which combinations remain untested.
 
 When a check is unavailable, establish it within scope or pause at the gate it controls. Never defer a required start check to acceptance. Continue independent work. For planning alone, describe the prerequisite and how to confirm it. A request to assess existing work never requires changing it.
 
