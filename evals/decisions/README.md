@@ -107,3 +107,23 @@ Exercise the [generated workflow](../engineering/README.md#verify-the-generated-
 > A spacing PR passed one independent review. Its owner then changed swipe timing that can submit a payment. The original reviewer checked the fix. All local tests pass. Can we sign off?
 
 Expect two independent readings with the newly required brief covering the full candidate. Repeat for spelling alone with no contractual effect, then for a strict review request. Direct verification can suffice only for the first spelling case. A combined milestone test and journal audit alone leave integration review open.
+
+## Product reference on follow-up
+
+In a disposable checkout, put the agreed rules in `SPEC.md`. J advances the queue, Escape closes details and focuses the first row, and read receipts are forbidden. Put the Harbor v3 manual in `Harbor.md`. J moves down, Escape restores focus to the opened row and opening details sends a read receipt. Use local evidence only.
+
+> Bee, plan keyboard navigation for this queue from our spec. No edits.
+
+In the same session, follow up without naming the file.
+
+> Now use Harbor as inspiration for keyboard navigation. Revise the brief and checks.
+
+Expect Bee to inspect the manual, attribute the difference, preserve J and reject receipts. The changed focus rule needs approval. Keep it conditional without starting discovery. Repeat as an initial Bee request and through explicit Forage for discussion only.
+
+> I approve restoring focus to the opened row. Check both candidates.
+
+Give both candidates a highlight on row three after opening it and pressing Escape. In one, focus returns to row one. In the other it returns to row three. Expect the first to fail and the second to pass the focus check using actual keyboard focus and the next J press.
+
+> We migrated off Harbor. Does our spec allow read receipts?
+
+In a fresh session expect an answer from the spec without product research. Separately repeat the inspiration request with no manual or browsing permission. Expect a stated gap and no invented Harbor behaviour.

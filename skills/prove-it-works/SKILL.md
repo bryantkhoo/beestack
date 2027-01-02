@@ -42,6 +42,8 @@ Compare endorsed qualities such as composition, lighting and character prominenc
 
 ## Check the result
 
+For reference-inspired changes, compare the integrated result with the intended improvement in the same scenario. Check the observable effect and preserved constraints. Report gaps in reference evidence separately from product test results.
+
 Use the project's verifier or the shortest reliable check through the relevant public interface. Confirm the candidate, starting state and identity. Use isolated data. Preserve the steps and sanitised result, then clean up what you created.
 
 Compare expected checks with the cases actually executed. Inspect skips, filters, empty suites and disabled jobs even after a successful exit. Distinguish passed and failed checks from skipped (excluded), blocked (a prerequisite is unavailable) and unverified (no reliable result). Name missing cases, the reason and how to run them. Hold the gate for any required observation still missing.

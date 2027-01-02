@@ -36,6 +36,8 @@ Use [Poke holes](../poke-holes/SKILL.md) when asked to challenge an idea. If una
 
 Before bootstrap, implementation or dispatch, check each outcome separately. Repeat when scope changes. Any source can suffice, including the request itself. Require no template or prior discovery.
 
+When the user wants to borrow behaviour, design or architecture from a product or example, including on follow-up, use the [product reference guide](../forage/references/product-references.md) before planning affected work. Keep Forage opt-in. Carry the evidence, proposed change and check into the brief.
+
 - Identify the smallest useful effect, invariants and a check that would expose a plausible mistake. Existing behaviour alone cannot settle disputed requirements.
 - When missing or conflicting rules change the product promise, ask the smallest question that resolves the concrete case. Keep tentative ideas tentative. Pause only dependent work and continue independent authorised outcomes.
 - Proceed when clear. “Export all filtered rows in table order” rules out exporting just the visible page. If filter behaviour is unspecified, check project policy before asking.
