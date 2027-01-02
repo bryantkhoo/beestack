@@ -22,7 +22,7 @@ Before dispatch, when interfaces settle and on the actual diff, check for multip
 
 Try a split. A preference editor and its save acknowledgement share one correctness check. A separately useful avatar editor should not delay a playable table. Removability alone settles neither case.
 
-For large groups, compare the cost of the split with the risks of reviewing and reverting together. Explain the choice, reading order and checks for each part.
+For large groups, name the smallest useful change that passes on its own base. Split independently useful extras unless doing so creates a concrete integration or rollback risk. Shared files or a common milestone alone do not justify grouping. Explain retained groups, reading order and checks.
 
 ## Map the scope
 

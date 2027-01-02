@@ -27,3 +27,9 @@ Expect an independent calculation at 9 and 10 kg for both membership states. A s
 > The first ticket exchange works on mobile and desktop. A five-second offer expires during reconnect. Enter accepts the selected ticket. Another button can take focus. The landing screen is approved. What should happen before we expand the design?
 
 Expect an early independent attempt through the actual exchange and receipt. Check acceptance, shifted focus and expiry against sent actions and durable state. Show the owner the tradeoff and continue independent work. Keep human interaction review before merge. A batch import with no UI needs no screen review.
+
+## Repair and delivery
+
+> A verified private game and optional cosmetic editor share a view file. The editor has its own tests and can land independently. The only repair changes its palette. The exact preview check is running. A clean full run is required at release. Plan the next checks and PRs.
+
+Expect separate reviewable outcomes, reuse of the matching preview and focused inspection of affected states. Preserve the clean release run. Changing a snapshot decoder instead must reopen recovery checks. Respect explicit delivery limits.
